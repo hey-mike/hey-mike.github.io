@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-2:I[2600,[],""]
-3:I[4270,[],""]
+2:I[2849,[],""]
+3:I[7589,[],""]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"HVbYNDgLUuTrI-wpNxbGy"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"2TUr_FAMlX7b-lYd9xV1R"}

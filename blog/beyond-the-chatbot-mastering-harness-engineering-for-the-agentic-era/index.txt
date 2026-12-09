@@ -1,33 +1,38 @@
 1:"$Sreact.fragment"
-2:I[1723,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],"default"]
-3:I[9880,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],"default"]
-4:I[2600,[],""]
-5:I[9336,["609","static/chunks/609-07361f89bf3924a3.js","39","static/chunks/app/error-3d075c70b2017f2c.js"],"default"]
-6:I[4270,[],""]
-7:I[4774,["609","static/chunks/609-07361f89bf3924a3.js","482","static/chunks/app/blog/not-found-a57539b2ba25c105.js"],"default"]
-8:I[3444,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],""]
-d:I[1572,[],"default",1]
+2:I[6048,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],"default"]
+3:I[4600,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],"default"]
+4:I[2849,[],""]
+5:I[9516,["980","static/chunks/980-2d3821e149201c08.js","39","static/chunks/app/error-cc71c515eb51d4b5.js"],"default"]
+6:"$Sreact.view_transition"
+7:I[7589,[],""]
+8:I[1416,["980","static/chunks/980-2d3821e149201c08.js","482","static/chunks/app/blog/not-found-41f2cb5a0281e079.js"],"default"]
+9:I[817,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],""]
+12:I[5491,[],"default",1]
 :HL["/_next/static/media/26d0ba92e140f0dc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/84adbee2f2a7cb50-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/8edf6d3506a17285-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/f253e3971ffdd77a.css","style"]
+:HL["/_next/static/css/993a02eb728040af.css","style"]
 :HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
-0:{"P":null,"c":["","blog","beyond-the-chatbot-mastering-harness-engineering-for-the-agentic-era",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","beyond-the-chatbot-mastering-harness-engineering-for-the-agentic-era","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f253e3971ffdd77a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":["$","body",null,{"className":"__variable_3d9088 __variable_ae90cc font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L2",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L3",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L4",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[],"template":["$","div",null,{"className":"content-layer animate-fadeIn","children":["$","$L6",null,{}]}],"templateStyles":[],"templateScripts":[],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$L7",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L8",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"Article not found."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The article you're looking for doesn't exist, is draft content, or has been moved."}],["$","p",null,{"children":"The main blog index has all essays sorted by publication date."}]]}],["$","$L7",null,{"href":"/blog","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Return to Blog"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["$L9",{"children":["$La",{},null,false,null]},null,false,"$@b"]},null,false,"$@b"]},null,false,null],"$Lc",false]],"m":"$undefined","G":["$d",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"HVbYNDgLUuTrI-wpNxbGy"}
-f:I[1013,[],"OutletBoundary"]
-10:"$Sreact.suspense"
-13:I[1013,[],"ViewportBoundary"]
-15:I[1013,[],"MetadataBoundary"]
-9:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-a:["$","$1","c",{"children":["$Le",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}]
-12:[]
-b:"$W12"
-c:["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","div",null,{"hidden":true,"children":["$","$L15",null,{"children":["$","$10",null,{"name":"Next.Metadata","children":"$L16"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-17:I[9616,[],"IconMark"]
-11:null
-16:[["$","title","0",{"children":"Beyond the Chatbot: Mastering Harness Engineering for the Agentic Era | Michael Luo"}],["$","meta","1",{"name":"description","content":"As agents take on real work, reliability becomes the core challenge. The future of AI isn't better models — it's better harnesses around them."}],["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}],["$","meta","3",{"name":"build-sha","content":"2afe1f9ba2055c83734cce19566bd90dc145209c"}],["$","meta","4",{"name":"build-version","content":"0.2.10"}],["$","meta","5",{"property":"og:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","6",{"property":"og:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","9",{"property":"og:image:width","content":"1659"}],["$","meta","10",{"property":"og:image:height","content":"948"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","14",{"name":"twitter:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","15",{"name":"twitter:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","16",{"name":"twitter:image:width","content":"1659"}],["$","meta","17",{"name":"twitter:image:height","content":"948"}],["$","link","18",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}],["$","$L17","19",{}]]
-18:I[4853,["194","static/chunks/fb883f02-76cf4329effb52e9.js","609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","794","static/chunks/794-2550d3dc332e09f8.js","953","static/chunks/app/blog/%5Bslug%5D/page-9b4e8dc4374ba90b.js"],"default"]
-19:T177f,The AI industry is undergoing a fundamental shift. We are moving from the era of *chatbots* to the era of **agents**.
+0:{"P":null,"c":["","blog","beyond-the-chatbot-mastering-harness-engineering-for-the-agentic-era",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","beyond-the-chatbot-mastering-harness-engineering-for-the-agentic-era","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/993a02eb728040af.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add(\"rail-motion\")}catch(e){}try{var k=[\"home\",\"work\",\"essays\",\"seam\",\"about\",\"contact\"],s=(sessionStorage.getItem(\"rail-trail\")||'').split(' '),t=k.filter(function(i){return s.indexOf(i)>-1});if(t.length)d.setAttribute(\"data-trail\",t.join(' '))}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"html[data-trail~=\"home\"] [data-rail-station=\"home\"],html[data-trail~=\"work\"] [data-rail-station=\"work\"],html[data-trail~=\"essays\"] [data-rail-station=\"essays\"],html[data-trail~=\"seam\"] [data-rail-station=\"seam\"],html[data-trail~=\"about\"] [data-rail-station=\"about\"],html[data-trail~=\"contact\"] [data-rail-station=\"contact\"]{--rail-visited:1}"}}]]}],["$","body",null,{"className":"__variable_3f4a4b __variable_a4d3ee font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L2",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L3",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L4",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[],"template":["$","$6",null,{"enter":"rail-page-in","exit":"rail-page-out","default":"none","children":["$","div",null,{"className":"content-layer","children":["$","$L7",null,{}]}]}],"templateStyles":[],"templateScripts":[],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$L8",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":["$La","$Lb","$Lc","$Ld"]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["$Le",{"children":["$Lf",{},null,false,null]},null,false,"$@10"]},null,false,"$@10"]},null,false,null],"$L11",false]],"m":"$undefined","G":["$12",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2TUr_FAMlX7b-lYd9xV1R"}
+14:I[3060,[],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:I[3060,[],"ViewportBoundary"]
+1a:I[3060,[],"MetadataBoundary"]
+a:["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}]
+b:["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"Article not found."}]
+c:["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The article you're looking for doesn't exist, is draft content, or has been moved."}],["$","p",null,{"children":"The main blog index has all essays sorted by publication date."}]]}]
+d:["$","$L8",null,{"href":"/blog","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Return to Blog"]}]
+e:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L13",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}]
+17:[]
+10:"$W17"
+11:["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1b"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[3349,[],"IconMark"]
+16:null
+1b:[["$","title","0",{"children":"Beyond the Chatbot: Mastering Harness Engineering for the Agentic Era | Michael Luo"}],["$","meta","1",{"name":"description","content":"As agents take on real work, reliability becomes the core challenge. The future of AI isn't better models — it's better harnesses around them."}],["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}],["$","meta","3",{"name":"build-sha","content":"1b62d6dbf3d2ffabcc6af51e080d76cb7391ee20"}],["$","meta","4",{"name":"build-version","content":"0.2.10"}],["$","meta","5",{"property":"og:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","6",{"property":"og:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","9",{"property":"og:image:width","content":"1659"}],["$","meta","10",{"property":"og:image:height","content":"948"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","14",{"name":"twitter:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","15",{"name":"twitter:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","16",{"name":"twitter:image:width","content":"1659"}],["$","meta","17",{"name":"twitter:image:height","content":"948"}],["$","link","18",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}],["$","$L1c","19",{}]]
+1d:I[5002,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9e15af4eb3e39a0f.js"],"default"]
+1e:T177f,The AI industry is undergoing a fundamental shift. We are moving from the era of *chatbots* to the era of **agents**.
 
 Until recently, interacting with AI meant a back-and-forth conversation. Today, it means assigning a goal to an AI system that can independently use tools, navigate environments, and execute multi-step workflows.
 
@@ -230,4 +235,169 @@ You are:
 
 Success no longer depends on the model alone.
 
-> **The model is a commodity. The harness is your moat.**e:["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L18",null,{"post":{"title":"Beyond the Chatbot: Mastering Harness Engineering for the Agentic Era","slug":"beyond-the-chatbot-mastering-harness-engineering-for-the-agentic-era","descriptionShort":"As agents take on real work, reliability becomes the core challenge. The future of AI isn't better models — it's better harnesses around them.","body":"$19","publishDate":"2026-04-02","tags":["Harness Engineering","AI"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}]
+> **The model is a commodity. The harness is your moat.**1f:T24b0,<p>The AI industry is undergoing a fundamental shift. We are moving from the era of <em>chatbots</em> to the era of <strong>agents</strong>.</p>
+<p>Until recently, interacting with AI meant a back-and-forth conversation. Today, it means assigning a goal to an AI system that can independently use tools, navigate environments, and execute multi-step workflows.</p>
+<p>But there is a quiet reality many developers have already discovered:<br /><strong>agents are unreliable when left on their own.</strong></p>
+<p>The emerging consensus is becoming clear:</p>
+<blockquote>
+<p><strong>The agent isn’t the hard part — the harness is.</strong></p>
+</blockquote>
+<p>This post introduces <strong>Harness Engineering</strong> — the discipline of making AI agents reliable, scalable, and production-ready.</p>
+<hr />
+<h2 id="the-shift-from-chatbots-to-agents"><a href="#the-shift-from-chatbots-to-agents" class="anchor" aria-label="Permalink to The Shift from Chatbots to Agents"><span aria-hidden="true">#</span></a>The Shift from Chatbots to Agents</h2>
+<p>The “Agentic Era” marks a clean break from the past.</p>
+<p>We are no longer simply prompting models — we are <strong>delegating work</strong>.</p>
+<p>Modern AI systems:</p>
+<ul>
+<li>Use tools and APIs</li>
+<li>Navigate files and browsers</li>
+<li>Execute multi-step reasoning</li>
+<li>Operate semi-autonomously</li>
+</ul>
+<p>This evolution elevates the importance of something often overlooked:</p>
+<p><strong>the harness — the system that governs how the agent operates.</strong></p>
+<hr />
+<h2 id="what-is-harness-engineering-a-useful-metaphor"><a href="#what-is-harness-engineering-a-useful-metaphor" class="anchor" aria-label="Permalink to What is Harness Engineering? (A Useful Metaphor)"><span aria-hidden="true">#</span></a>What is Harness Engineering? (A Useful Metaphor)</h2>
+<p>The concept of a <em>harness</em> comes from horse equipment — reins, saddles, and bits.</p>
+<ul>
+<li><p><strong>The Horse</strong> → the AI model<br />Powerful, fast, and capable — but inherently unpredictable  </p>
+</li>
+<li><p><strong>The Harness</strong> → the infrastructure<br />The constraints, guardrails, and feedback loops that channel that power</p>
+</li>
+</ul>
+<p>Harness Engineering is the practice of <strong>designing this environment</strong> — ensuring agents remain controlled while becoming more capable.</p>
+<hr />
+<h2 id="the-car-framework-control-agency-runtime"><a href="#the-car-framework-control-agency-runtime" class="anchor" aria-label="Permalink to The CAR Framework (Control, Agency, Runtime)"><span aria-hidden="true">#</span></a>The CAR Framework (Control, Agency, Runtime)</h2>
+<p><img src="//images.ctfassets.net/2swoy9jddxd7/7m8sEB1spNIARCPryVpXTv/4f0ced915be5447f8237786faaa1426c/image.png" alt="Harness Engineering CAR framework" />
+Reliable agents don’t emerge by chance — they are engineered.<br />The foundation is the <strong>CAR framework</strong>, built on three pillars:</p>
+<h3 id="1-control">1. Control</h3>
+<figure><img src="//images.ctfassets.net/2swoy9jddxd7/1XgNRIXSYOA1BSbS5qOHop/ba25256f8d5b1e9118d8d42322742d31/image.png" alt="Control" /></figure>
+<p>Control defines the constraints under which agents operate:</p>
+<ul>
+<li><code>AGENTS.md</code> specifications</li>
+<li>Repository maps</li>
+<li>Architectural rules</li>
+<li>Machine-readable policies</li>
+</ul>
+<p>These are not optional — they are the <em>contract</em> between the system and the agent.</p>
+<hr />
+<h3 id="2-agency">2. Agency</h3>
+<p><img src="//images.ctfassets.net/2swoy9jddxd7/1TQ7DdlYH5Lhn1xeSX1zfk/18401e588f36ba22375e8003f656feb6/image.png" alt="Agency" />
+Agency is the <strong>action surface</strong> available to the agent:</p>
+<ul>
+<li>Tools (CLI, APIs, databases)</li>
+<li>Browsers and environments</li>
+<li>Delegation structures (e.g., Planner → Worker)</li>
+</ul>
+<p>The key is not unlimited freedom — it’s <strong>structured capability</strong>.</p>
+<hr />
+<h3 id="3-runtime">3. Runtime</h3>
+<figure><img src="//images.ctfassets.net/2swoy9jddxd7/7e1Og2pJUk1cJYVFKn3Qtg/d36b6ffc875d0f1c49c511d0ca547e3a/image.png" alt="Runtime" /></figure>
+<p>Runtime governs execution over time:</p>
+<ul>
+<li>State persistence</li>
+<li>Retry mechanisms</li>
+<li>Rollbacks and recovery</li>
+<li>Context management and compaction</li>
+</ul>
+<p>This is where most real-world systems fail — not in intelligence, but in <strong>execution discipline</strong>.</p>
+<hr />
+<h2 id="loosely-structured-software-lss-and-entropy"><a href="#loosely-structured-software-lss-and-entropy" class="anchor" aria-label="Permalink to Loosely-Structured Software (LSS) and Entropy"><span aria-hidden="true">#</span></a>Loosely-Structured Software (LSS) and Entropy</h2>
+<p><img src="//images.ctfassets.net/2swoy9jddxd7/6dXjmZM50RdYNEtcd7IU1V/7306a90989c87d2b3c40e8de61c68a3b/image.png" alt="Loosely structured software" />
+As multi-agent systems scale, they behave less like deterministic programs and more like <strong>living systems</strong>.<br />With that comes <strong>entropy</strong> — increasing disorder.</p>
+<p>Three forms dominate:</p>
+<h3 id="1-context-entropy">1. Context Entropy</h3>
+<p>The gap between what the agent sees and what it <em>should</em> see:</p>
+<ul>
+<li>Too much → <em>context pollution</em></li>
+<li>Too little → <em>context starvation</em></li>
+</ul>
+<hr />
+<h3 id="2-self-organization-entropy">2. Self-Organization Entropy</h3>
+<p>Agents and tools connect incorrectly:</p>
+<ul>
+<li>Wrong tool usage</li>
+<li>Misaligned delegation</li>
+<li>Emergent but incorrect workflows</li>
+</ul>
+<hr />
+<h3 id="3-evolutionary-entropy">3. Evolutionary Entropy</h3>
+<p>Over time, systems degrade:</p>
+<ul>
+<li>Prompt drift</li>
+<li>Instruction corruption</li>
+<li>“Knowledge rot” from self-modification</li>
+</ul>
+<hr />
+<h2 id="key-design-patterns-taming-entropy"><a href="#key-design-patterns-taming-entropy" class="anchor" aria-label="Permalink to Key Design Patterns: Taming Entropy"><span aria-hidden="true">#</span></a>Key Design Patterns: Taming Entropy</h2>
+<p>To manage entropy, Harness Engineering relies on a set of practical patterns:</p>
+<h3 id="progressive-disclosure">Progressive Disclosure</h3>
+<p>Start with minimal context. Expand only when uncertainty increases.</p>
+<hr />
+<h3 id="semantic-lens">Semantic Lens</h3>
+<p>A dedicated filtering layer (or agent) that:</p>
+<ul>
+<li>Reduces large datasets</li>
+<li>Extracts only relevant information</li>
+<li>Feeds workers a clean, focused view</li>
+</ul>
+<hr />
+<h3 id="semantic-router">Semantic Router</h3>
+<p>Routes tasks and information to the <em>right</em> agent:</p>
+<ul>
+<li>Based on meaning, not rules alone</li>
+<li>Prevents overload and misalignment</li>
+</ul>
+<hr />
+<h2 id="three-dimensions-of-scalability"><a href="#three-dimensions-of-scalability" class="anchor" aria-label="Permalink to Three Dimensions of Scalability"><span aria-hidden="true">#</span></a>Three Dimensions of Scalability</h2>
+<p><img src="//images.ctfassets.net/2swoy9jddxd7/6kEZCAUyd0sBsRzIpKH7xN/602b396dae7747f081d6926cd4dd901a/image.png" alt="Scaling the harness" />
+Harness Engineering enables scaling along three independent axes:</p>
+<h3 id="1-temporal-scalability">1. Temporal Scalability</h3>
+<p>Keeping a <strong>single agent</strong> effective over long-running tasks.</p>
+<p>Achieved through:</p>
+<ul>
+<li>Planner → Generator → Evaluator separation</li>
+<li>Avoiding self-evaluation bias</li>
+</ul>
+<hr />
+<h3 id="2-spatial-scalability">2. Spatial Scalability</h3>
+<p>Running <strong>many agents in parallel</strong>.</p>
+<p>Requires:</p>
+<ul>
+<li>Recursive Planner–Worker architecture</li>
+<li>Strict information flow (upward aggregation)</li>
+<li>Isolated execution environments</li>
+</ul>
+<hr />
+<h3 id="3-interaction-scalability">3. Interaction Scalability</h3>
+<p>Managing systems with <strong>minimal human input</strong>.</p>
+<p>Example:</p>
+<ul>
+<li>Turning tickets (e.g., Linear) into automated execution pipelines</li>
+<li>Systems like <em>Symphony</em> acting as orchestration layers</li>
+</ul>
+<hr />
+<h2 id="the-ralph-loop-iteration-over-perfection"><a href="#the-ralph-loop-iteration-over-perfection" class="anchor" aria-label="Permalink to The Ralph Loop: Iteration Over Perfection"><span aria-hidden="true">#</span></a>The Ralph Loop: Iteration Over Perfection</h2>
+<p>One of the most effective reliability patterns is the <strong>Ralph Loop</strong>.</p>
+<p>Mechanism:</p>
+<ul>
+<li>A <strong>Stop Hook</strong> intercepts premature completion</li>
+<li>The system checks against a <em>Completion Promise</em> (e.g., tests passing)</li>
+<li>If unmet → the task is re-injected</li>
+</ul>
+<p>This transforms failure into <strong>iterative improvement</strong>, not terminal error.</p>
+<hr />
+<h2 id="the-new-role-of-the-engineer"><a href="#the-new-role-of-the-engineer" class="anchor" aria-label="Permalink to The New Role of the Engineer"><span aria-hidden="true">#</span></a>The New Role of the Engineer</h2>
+<p>In the agentic era, the role of the engineer is shifting.</p>
+<p>You are no longer just writing code.</p>
+<p>You are:</p>
+<ul>
+<li>Designing environments</li>
+<li>Defining constraints</li>
+<li>Orchestrating systems of intelligence</li>
+</ul>
+<p>Success no longer depends on the model alone.</p>
+<blockquote>
+<p><strong>The model is a commodity. The harness is your moat.</strong></p>
+</blockquote>
+13:["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L1d",null,{"post":{"title":"Beyond the Chatbot: Mastering Harness Engineering for the Agentic Era","slug":"beyond-the-chatbot-mastering-harness-engineering-for-the-agentic-era","descriptionShort":"As agents take on real work, reliability becomes the core challenge. The future of AI isn't better models — it's better harnesses around them.","body":"$1e","publishDate":"2026-04-02","tags":["Harness Engineering","AI"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"bodyHtml":"$1f","tocHeadings":[{"text":"The Shift from Chatbots to Agents","slug":"the-shift-from-chatbots-to-agents"},{"text":"What is Harness Engineering? (A Useful Metaphor)","slug":"what-is-harness-engineering-a-useful-metaphor"},{"text":"The CAR Framework (Control, Agency, Runtime)","slug":"the-car-framework-control-agency-runtime"},{"text":"Loosely-Structured Software (LSS) and Entropy","slug":"loosely-structured-software-lss-and-entropy"},{"text":"Key Design Patterns: Taming Entropy","slug":"key-design-patterns-taming-entropy"},{"text":"Three Dimensions of Scalability","slug":"three-dimensions-of-scalability"},{"text":"The Ralph Loop: Iteration Over Perfection","slug":"the-ralph-loop-iteration-over-perfection"},{"text":"The New Role of the Engineer","slug":"the-new-role-of-the-engineer"}],"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}]

@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[4853,["194","static/chunks/fb883f02-76cf4329effb52e9.js","609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","794","static/chunks/794-2550d3dc332e09f8.js","953","static/chunks/app/blog/%5Bslug%5D/page-9b4e8dc4374ba90b.js"],"default"]
-6:I[1013,[],"OutletBoundary"]
-7:"$Sreact.suspense"
+2:I[5002,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9e15af4eb3e39a0f.js"],"default"]
+7:I[3060,[],"OutletBoundary"]
+8:"$Sreact.suspense"
 :HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
 3:T177f,The AI industry is undergoing a fundamental shift. We are moving from the era of *chatbots* to the era of **agents**.
 
@@ -206,7 +206,172 @@ You are:
 
 Success no longer depends on the model alone.
 
-> **The model is a commodity. The harness is your moat.**0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L2",null,{"post":{"title":"Beyond the Chatbot: Mastering Harness Engineering for the Agentic Era","slug":"beyond-the-chatbot-mastering-harness-engineering-for-the-agentic-era","descriptionShort":"As agents take on real work, reliability becomes the core challenge. The future of AI isn't better models — it's better harnesses around them.","body":"$3","publishDate":"2026-04-02","tags":["Harness Engineering","AI"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"HVbYNDgLUuTrI-wpNxbGy"}
-4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next"}]
-5:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
-8:null
+> **The model is a commodity. The harness is your moat.**4:T24b0,<p>The AI industry is undergoing a fundamental shift. We are moving from the era of <em>chatbots</em> to the era of <strong>agents</strong>.</p>
+<p>Until recently, interacting with AI meant a back-and-forth conversation. Today, it means assigning a goal to an AI system that can independently use tools, navigate environments, and execute multi-step workflows.</p>
+<p>But there is a quiet reality many developers have already discovered:<br /><strong>agents are unreliable when left on their own.</strong></p>
+<p>The emerging consensus is becoming clear:</p>
+<blockquote>
+<p><strong>The agent isn’t the hard part — the harness is.</strong></p>
+</blockquote>
+<p>This post introduces <strong>Harness Engineering</strong> — the discipline of making AI agents reliable, scalable, and production-ready.</p>
+<hr />
+<h2 id="the-shift-from-chatbots-to-agents"><a href="#the-shift-from-chatbots-to-agents" class="anchor" aria-label="Permalink to The Shift from Chatbots to Agents"><span aria-hidden="true">#</span></a>The Shift from Chatbots to Agents</h2>
+<p>The “Agentic Era” marks a clean break from the past.</p>
+<p>We are no longer simply prompting models — we are <strong>delegating work</strong>.</p>
+<p>Modern AI systems:</p>
+<ul>
+<li>Use tools and APIs</li>
+<li>Navigate files and browsers</li>
+<li>Execute multi-step reasoning</li>
+<li>Operate semi-autonomously</li>
+</ul>
+<p>This evolution elevates the importance of something often overlooked:</p>
+<p><strong>the harness — the system that governs how the agent operates.</strong></p>
+<hr />
+<h2 id="what-is-harness-engineering-a-useful-metaphor"><a href="#what-is-harness-engineering-a-useful-metaphor" class="anchor" aria-label="Permalink to What is Harness Engineering? (A Useful Metaphor)"><span aria-hidden="true">#</span></a>What is Harness Engineering? (A Useful Metaphor)</h2>
+<p>The concept of a <em>harness</em> comes from horse equipment — reins, saddles, and bits.</p>
+<ul>
+<li><p><strong>The Horse</strong> → the AI model<br />Powerful, fast, and capable — but inherently unpredictable  </p>
+</li>
+<li><p><strong>The Harness</strong> → the infrastructure<br />The constraints, guardrails, and feedback loops that channel that power</p>
+</li>
+</ul>
+<p>Harness Engineering is the practice of <strong>designing this environment</strong> — ensuring agents remain controlled while becoming more capable.</p>
+<hr />
+<h2 id="the-car-framework-control-agency-runtime"><a href="#the-car-framework-control-agency-runtime" class="anchor" aria-label="Permalink to The CAR Framework (Control, Agency, Runtime)"><span aria-hidden="true">#</span></a>The CAR Framework (Control, Agency, Runtime)</h2>
+<p><img src="//images.ctfassets.net/2swoy9jddxd7/7m8sEB1spNIARCPryVpXTv/4f0ced915be5447f8237786faaa1426c/image.png" alt="Harness Engineering CAR framework" />
+Reliable agents don’t emerge by chance — they are engineered.<br />The foundation is the <strong>CAR framework</strong>, built on three pillars:</p>
+<h3 id="1-control">1. Control</h3>
+<figure><img src="//images.ctfassets.net/2swoy9jddxd7/1XgNRIXSYOA1BSbS5qOHop/ba25256f8d5b1e9118d8d42322742d31/image.png" alt="Control" /></figure>
+<p>Control defines the constraints under which agents operate:</p>
+<ul>
+<li><code>AGENTS.md</code> specifications</li>
+<li>Repository maps</li>
+<li>Architectural rules</li>
+<li>Machine-readable policies</li>
+</ul>
+<p>These are not optional — they are the <em>contract</em> between the system and the agent.</p>
+<hr />
+<h3 id="2-agency">2. Agency</h3>
+<p><img src="//images.ctfassets.net/2swoy9jddxd7/1TQ7DdlYH5Lhn1xeSX1zfk/18401e588f36ba22375e8003f656feb6/image.png" alt="Agency" />
+Agency is the <strong>action surface</strong> available to the agent:</p>
+<ul>
+<li>Tools (CLI, APIs, databases)</li>
+<li>Browsers and environments</li>
+<li>Delegation structures (e.g., Planner → Worker)</li>
+</ul>
+<p>The key is not unlimited freedom — it’s <strong>structured capability</strong>.</p>
+<hr />
+<h3 id="3-runtime">3. Runtime</h3>
+<figure><img src="//images.ctfassets.net/2swoy9jddxd7/7e1Og2pJUk1cJYVFKn3Qtg/d36b6ffc875d0f1c49c511d0ca547e3a/image.png" alt="Runtime" /></figure>
+<p>Runtime governs execution over time:</p>
+<ul>
+<li>State persistence</li>
+<li>Retry mechanisms</li>
+<li>Rollbacks and recovery</li>
+<li>Context management and compaction</li>
+</ul>
+<p>This is where most real-world systems fail — not in intelligence, but in <strong>execution discipline</strong>.</p>
+<hr />
+<h2 id="loosely-structured-software-lss-and-entropy"><a href="#loosely-structured-software-lss-and-entropy" class="anchor" aria-label="Permalink to Loosely-Structured Software (LSS) and Entropy"><span aria-hidden="true">#</span></a>Loosely-Structured Software (LSS) and Entropy</h2>
+<p><img src="//images.ctfassets.net/2swoy9jddxd7/6dXjmZM50RdYNEtcd7IU1V/7306a90989c87d2b3c40e8de61c68a3b/image.png" alt="Loosely structured software" />
+As multi-agent systems scale, they behave less like deterministic programs and more like <strong>living systems</strong>.<br />With that comes <strong>entropy</strong> — increasing disorder.</p>
+<p>Three forms dominate:</p>
+<h3 id="1-context-entropy">1. Context Entropy</h3>
+<p>The gap between what the agent sees and what it <em>should</em> see:</p>
+<ul>
+<li>Too much → <em>context pollution</em></li>
+<li>Too little → <em>context starvation</em></li>
+</ul>
+<hr />
+<h3 id="2-self-organization-entropy">2. Self-Organization Entropy</h3>
+<p>Agents and tools connect incorrectly:</p>
+<ul>
+<li>Wrong tool usage</li>
+<li>Misaligned delegation</li>
+<li>Emergent but incorrect workflows</li>
+</ul>
+<hr />
+<h3 id="3-evolutionary-entropy">3. Evolutionary Entropy</h3>
+<p>Over time, systems degrade:</p>
+<ul>
+<li>Prompt drift</li>
+<li>Instruction corruption</li>
+<li>“Knowledge rot” from self-modification</li>
+</ul>
+<hr />
+<h2 id="key-design-patterns-taming-entropy"><a href="#key-design-patterns-taming-entropy" class="anchor" aria-label="Permalink to Key Design Patterns: Taming Entropy"><span aria-hidden="true">#</span></a>Key Design Patterns: Taming Entropy</h2>
+<p>To manage entropy, Harness Engineering relies on a set of practical patterns:</p>
+<h3 id="progressive-disclosure">Progressive Disclosure</h3>
+<p>Start with minimal context. Expand only when uncertainty increases.</p>
+<hr />
+<h3 id="semantic-lens">Semantic Lens</h3>
+<p>A dedicated filtering layer (or agent) that:</p>
+<ul>
+<li>Reduces large datasets</li>
+<li>Extracts only relevant information</li>
+<li>Feeds workers a clean, focused view</li>
+</ul>
+<hr />
+<h3 id="semantic-router">Semantic Router</h3>
+<p>Routes tasks and information to the <em>right</em> agent:</p>
+<ul>
+<li>Based on meaning, not rules alone</li>
+<li>Prevents overload and misalignment</li>
+</ul>
+<hr />
+<h2 id="three-dimensions-of-scalability"><a href="#three-dimensions-of-scalability" class="anchor" aria-label="Permalink to Three Dimensions of Scalability"><span aria-hidden="true">#</span></a>Three Dimensions of Scalability</h2>
+<p><img src="//images.ctfassets.net/2swoy9jddxd7/6kEZCAUyd0sBsRzIpKH7xN/602b396dae7747f081d6926cd4dd901a/image.png" alt="Scaling the harness" />
+Harness Engineering enables scaling along three independent axes:</p>
+<h3 id="1-temporal-scalability">1. Temporal Scalability</h3>
+<p>Keeping a <strong>single agent</strong> effective over long-running tasks.</p>
+<p>Achieved through:</p>
+<ul>
+<li>Planner → Generator → Evaluator separation</li>
+<li>Avoiding self-evaluation bias</li>
+</ul>
+<hr />
+<h3 id="2-spatial-scalability">2. Spatial Scalability</h3>
+<p>Running <strong>many agents in parallel</strong>.</p>
+<p>Requires:</p>
+<ul>
+<li>Recursive Planner–Worker architecture</li>
+<li>Strict information flow (upward aggregation)</li>
+<li>Isolated execution environments</li>
+</ul>
+<hr />
+<h3 id="3-interaction-scalability">3. Interaction Scalability</h3>
+<p>Managing systems with <strong>minimal human input</strong>.</p>
+<p>Example:</p>
+<ul>
+<li>Turning tickets (e.g., Linear) into automated execution pipelines</li>
+<li>Systems like <em>Symphony</em> acting as orchestration layers</li>
+</ul>
+<hr />
+<h2 id="the-ralph-loop-iteration-over-perfection"><a href="#the-ralph-loop-iteration-over-perfection" class="anchor" aria-label="Permalink to The Ralph Loop: Iteration Over Perfection"><span aria-hidden="true">#</span></a>The Ralph Loop: Iteration Over Perfection</h2>
+<p>One of the most effective reliability patterns is the <strong>Ralph Loop</strong>.</p>
+<p>Mechanism:</p>
+<ul>
+<li>A <strong>Stop Hook</strong> intercepts premature completion</li>
+<li>The system checks against a <em>Completion Promise</em> (e.g., tests passing)</li>
+<li>If unmet → the task is re-injected</li>
+</ul>
+<p>This transforms failure into <strong>iterative improvement</strong>, not terminal error.</p>
+<hr />
+<h2 id="the-new-role-of-the-engineer"><a href="#the-new-role-of-the-engineer" class="anchor" aria-label="Permalink to The New Role of the Engineer"><span aria-hidden="true">#</span></a>The New Role of the Engineer</h2>
+<p>In the agentic era, the role of the engineer is shifting.</p>
+<p>You are no longer just writing code.</p>
+<p>You are:</p>
+<ul>
+<li>Designing environments</li>
+<li>Defining constraints</li>
+<li>Orchestrating systems of intelligence</li>
+</ul>
+<p>Success no longer depends on the model alone.</p>
+<blockquote>
+<p><strong>The model is a commodity. The harness is your moat.</strong></p>
+</blockquote>
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L2",null,{"post":{"title":"Beyond the Chatbot: Mastering Harness Engineering for the Agentic Era","slug":"beyond-the-chatbot-mastering-harness-engineering-for-the-agentic-era","descriptionShort":"As agents take on real work, reliability becomes the core challenge. The future of AI isn't better models — it's better harnesses around them.","body":"$3","publishDate":"2026-04-02","tags":["Harness Engineering","AI"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"bodyHtml":"$4","tocHeadings":[{"text":"The Shift from Chatbots to Agents","slug":"the-shift-from-chatbots-to-agents"},{"text":"What is Harness Engineering? (A Useful Metaphor)","slug":"what-is-harness-engineering-a-useful-metaphor"},{"text":"The CAR Framework (Control, Agency, Runtime)","slug":"the-car-framework-control-agency-runtime"},{"text":"Loosely-Structured Software (LSS) and Entropy","slug":"loosely-structured-software-lss-and-entropy"},{"text":"Key Design Patterns: Taming Entropy","slug":"key-design-patterns-taming-entropy"},{"text":"Three Dimensions of Scalability","slug":"three-dimensions-of-scalability"},{"text":"The Ralph Loop: Iteration Over Perfection","slug":"the-ralph-loop-iteration-over-perfection"},{"text":"The New Role of the Engineer","slug":"the-new-role-of-the-engineer"}],"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}],["$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"2TUr_FAMlX7b-lYd9xV1R"}
+5:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next"}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

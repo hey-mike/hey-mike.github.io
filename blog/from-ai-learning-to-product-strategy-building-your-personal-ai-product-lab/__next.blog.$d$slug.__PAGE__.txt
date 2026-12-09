@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[4853,["194","static/chunks/fb883f02-76cf4329effb52e9.js","609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","794","static/chunks/794-2550d3dc332e09f8.js","953","static/chunks/app/blog/%5Bslug%5D/page-9b4e8dc4374ba90b.js"],"default"]
-6:I[1013,[],"OutletBoundary"]
-7:"$Sreact.suspense"
+2:I[5002,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9e15af4eb3e39a0f.js"],"default"]
+7:I[3060,[],"OutletBoundary"]
+8:"$Sreact.suspense"
 :HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
 3:T57cb,AI is no longer just something to study. It is something to build with.
 
@@ -575,7 +575,397 @@ Not just experiments.
 Not just prompts.
 
 A system for turning ideas into products.
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L2",null,{"post":{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","descriptionShort":"Turn passive AI learning into shipped products. A personal AI Product Lab converts concepts into hypotheses, MVPs, pricing models, and launch plans.","body":"$3","publishDate":"2026-05-15","tags":["AI","Product Strategy","SaaS","Product Management","Technology","RAG"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"recentPosts":[{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"},{"title":"From Workflows to Agents: The Modern Architecture of Agentic AI","slug":"from-workflows-to-agents-modern-architecture-agentic-ai","publishDate":"2026-05-14"}]}]}],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"HVbYNDgLUuTrI-wpNxbGy"}
-4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next"}]
-5:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
-8:null
+4:T6e16,<p>AI is no longer just something to study. It is something to build with.</p>
+<p>Many people are learning modern AI through articles, videos, newsletters, courses, and tool experiments. They learn about large language models, prompt engineering, RAG, agents, MCP, evals, tool calling, and multi-agent systems. That learning is valuable, but it often remains passive.</p>
+<p>You may understand the concepts, but still struggle to answer the more important question:</p>
+<p><strong>What can I actually build with this?</strong></p>
+<p>That is where an <strong>AI Product Lab</strong> becomes useful.</p>
+<p>An AI Product Lab is a structured workspace for converting AI learning into product opportunities. It helps you move from:</p>
+<blockquote>
+<p>"I understand this technology."</p>
+</blockquote>
+<p>to:</p>
+<blockquote>
+<p>"I know what problem it solves, who would pay for it, what MVP I could build, how it would work technically, and how I could take it to market."</p>
+</blockquote>
+<p>It is not a physical lab. It is not just a notes folder. It is not simply a list of startup ideas.</p>
+<p>It is a personal product-building operating system.</p>
+<p>At its simplest, an AI Product Lab helps you move through this chain:</p>
+<blockquote>
+<p><strong>AI concept → user problem → product idea → MVP → architecture → pricing → launch plan → roadmap</strong></p>
+</blockquote>
+<p>For example, if you learn about AI agents, you do not just write a note saying, "AI agents can plan, reason, and use tools." You ask a more product-focused question: <strong>could an AI agent help engineering managers prepare delivery risk reports automatically?</strong></p>
+<p>That one question can become a product hypothesis. The agent could monitor Jira, Confluence, GitHub, Slack, and incident data. It could identify project risks, summarise blockers, prepare leadership updates, and recommend next actions before a delivery meeting.</p>
+<p>Then you ask:</p>
+<ul>
+<li>Who would use this?</li>
+<li>What pain does it solve?</li>
+<li>What would the MVP look like?</li>
+<li>What data does it need?</li>
+<li>How would it be priced?</li>
+<li>How would it be evaluated?</li>
+<li>How would it reach users?</li>
+</ul>
+<p>That is the mindset of an AI Product Lab.</p>
+<p>The goal is not only to learn modern AI. The goal is to learn AI in a way that helps you build. The source framework behind this article describes the lab as an end-to-end workspace for turning AI learning into tangible product strategies, MVP concepts, pricing models, launch strategies, and product roadmaps.</p>
+<hr />
+<h2 id="why-passive-ai-learning-is-not-enough"><a href="#why-passive-ai-learning-is-not-enough" class="anchor" aria-label="Permalink to Why Passive AI Learning Is Not Enough"><span aria-hidden="true">#</span></a>Why Passive AI Learning Is Not Enough</h2>
+<p>The modern AI landscape moves too quickly for passive learning alone.</p>
+<p>You can spend months learning about large language models, vector databases, prompt engineering, MCP, RAG, autonomous agents, tool calling, and multi-agent systems. But without a product lens, that knowledge can remain abstract.</p>
+<p>You may know what the technology does, but not what it is good for.</p>
+<p>That is the gap the AI Product Lab solves.</p>
+<p>Instead of only asking:</p>
+<ul>
+<li>What is RAG?</li>
+<li>What is MCP?</li>
+<li>How do agents work?</li>
+<li>What is the best model?</li>
+</ul>
+<p>You start asking:</p>
+<ul>
+<li>What workflow could this improve?</li>
+<li>What manual process could this remove?</li>
+<li>What decision could this make easier?</li>
+<li>What expensive business problem could this reduce?</li>
+<li>What would someone pay for?</li>
+<li>What would make this product defensible?</li>
+</ul>
+<p>This is the difference between learning AI as a consumer and learning AI as a builder.</p>
+<p>A consumer learns what tools can do.</p>
+<p>A builder learns what products should exist.</p>
+<hr />
+<h2 id="1-start-with-ai-product-ideas-not-ai-features"><a href="#1-start-with-ai-product-ideas-not-ai-features" class="anchor" aria-label="Permalink to 1. Start With AI Product Ideas, Not AI Features"><span aria-hidden="true">#</span></a>1. Start With AI Product Ideas, Not AI Features</h2>
+<p>The first mistake many builders make is starting with the technology.</p>
+<p>They ask: <strong>what can I build with AI?</strong></p>
+<p>A better question is: <strong>what painful job can AI help someone complete better, faster, or cheaper?</strong></p>
+<p>This is where the Jobs-To-Be-Done framework becomes useful. Instead of describing users only by demographics or job titles, Jobs-To-Be-Done focuses on what the user is trying to accomplish.</p>
+<p>A founder does not want "an AI dashboard."</p>
+<p>An engineering manager does not want "an AI chatbot."</p>
+<p>A recruiter does not want "an AI summariser."</p>
+<p>A consultant does not want "an AI document tool."</p>
+<p>They want to save time, reduce risk, make better decisions, avoid mistakes, increase revenue, improve quality, or create leverage.</p>
+<p>Once you capture an idea, test it using the Real-Win-Worth model:</p>
+<p><strong>Is the opportunity real?</strong></p>
+<p><strong>Can we win?</strong></p>
+<p><strong>Is it worth pursuing?</strong></p>
+<p>This prevents you from falling in love with clever ideas that have weak demand, unclear differentiation, or poor economics.</p>
+<p>For AI products, this discipline matters even more because the market is already crowded with thin wrappers around foundation models. A thin wrapper may look impressive in a demo, but it often has weak defensibility, low switching costs, and unstable margins because every user interaction creates compute cost.</p>
+<p>The stronger ambition is to build a <strong>system of action</strong>, not just a <strong>system of record</strong>.</p>
+<p>Traditional software stores, organizes, and displays information. AI-native software should observe, reason, recommend, and execute.</p>
+<p>A traditional CRM records customer interactions.</p>
+<p>An AI-native sales platform might identify at-risk deals, draft follow-ups, update records, suggest next actions, and trigger workflows.</p>
+<p>A traditional project management tool stores tasks and deadlines.</p>
+<p>An AI-native delivery platform might detect risks, identify blocked dependencies, draft status updates, recommend scope trade-offs, and prepare leadership briefings.</p>
+<p>This shift from passive recordkeeping to active execution is where many valuable AI products will emerge.</p>
+<hr />
+<h2 id="2-turn-every-ai-concept-into-a-product-hypothesis"><a href="#2-turn-every-ai-concept-into-a-product-hypothesis" class="anchor" aria-label="Permalink to 2. Turn Every AI Concept Into a Product Hypothesis"><span aria-hidden="true">#</span></a>2. Turn Every AI Concept Into a Product Hypothesis</h2>
+<p>The most important habit in an AI Product Lab is translation.</p>
+<p>You translate technology into product hypotheses.</p>
+<p>When you learn RAG, do not only write that <strong>RAG retrieves relevant documents and adds them to the model context</strong>.</p>
+<p>Ask: <strong>what product needs trusted answers from private knowledge?</strong></p>
+<p>That could become:</p>
+<ul>
+<li>An AI compliance assistant for regulated teams.</li>
+<li>An internal engineering knowledge assistant.</li>
+<li>A legal document review tool.</li>
+<li>A customer support copilot trained on product documentation.</li>
+<li>A due diligence assistant for investors.</li>
+</ul>
+<p>When you learn MCP, do not only write that <strong>MCP allows AI systems to connect to tools and external data sources</strong>.</p>
+<p>Ask: <strong>what product becomes more powerful when the AI can safely access live systems?</strong></p>
+<p>That could become:</p>
+<ul>
+<li>An AI operating assistant for small businesses.</li>
+<li>A personal productivity agent connected to calendar, email, and documents.</li>
+<li>A DevOps assistant connected to logs, incidents, and deployment tools.</li>
+<li>A finance assistant connected to accounting and forecasting systems.</li>
+</ul>
+<p>When you learn evals, do not only write that <strong>AI systems need evaluation pipelines</strong>.</p>
+<p>Ask: <strong>what product category requires measurable trust?</strong></p>
+<p>That could become:</p>
+<ul>
+<li>An AI quality assurance platform.</li>
+<li>An evaluation dashboard for enterprise AI teams.</li>
+<li>A testing framework for AI agents.</li>
+<li>A hallucination monitoring tool for customer-facing AI products.</li>
+</ul>
+<p>This is how your AI Product Lab turns learning into leverage.</p>
+<p>Each concept becomes an input.</p>
+<p>Each product hypothesis becomes an output.</p>
+<hr />
+<h2 id="3-understand-the-user-problem-before-designing-the-product"><a href="#3-understand-the-user-problem-before-designing-the-product" class="anchor" aria-label="Permalink to 3. Understand the User Problem Before Designing the Product"><span aria-hidden="true">#</span></a>3. Understand the User Problem Before Designing the Product</h2>
+<p>After capturing an idea, the next step is not building the MVP. It is understanding the problem deeply enough to know whether the MVP deserves to exist.</p>
+<p>This requires proper user and competitor research.</p>
+<p>Start by defining your Ideal Customer Profile. Who has the problem most urgently? Who already pays for a workaround? Who feels the pain frequently enough that they would change behaviour?</p>
+<p>Then conduct semi-structured interviews. The goal is not to ask users whether they like your idea. Most people will be polite, vague, or overly optimistic.</p>
+<p>Instead, ask about their current workflow, recent examples, existing tools, frustrations, budget, approval process, and what happens when the problem is not solved.</p>
+<p>Useful discovery questions include:</p>
+<ul>
+<li>When did this problem last happen?</li>
+<li>What did you do to solve it?</li>
+<li>What tools or people were involved?</li>
+<li>What was the cost of getting it wrong?</li>
+<li>What would make you switch from your current process?</li>
+<li>What are you using today, even if it is messy?</li>
+<li>What would happen if this problem remained unsolved for another year?</li>
+</ul>
+<p>At the same time, study the market.</p>
+<p>Is this a blue ocean or a red ocean?</p>
+<p>A blue ocean may have less direct competition, but it often requires more education because users may not know the category exists.</p>
+<p>A red ocean has obvious demand, but you must differentiate through niche focus, speed, workflow quality, pricing, integrations, or superior execution.</p>
+<p>Competitor research should be practical, not theoretical. Sign up for trials. Test onboarding. Read user reviews. Study pricing pages. Look at what customers praise and complain about. Map each competitor's strengths, weaknesses, opportunities, and threats.</p>
+<p>The goal is to find your wedge.</p>
+<p>A good AI product does not need to beat every competitor on every dimension. It needs to win a specific customer segment with a specific painful use case.</p>
+<hr />
+<h2 id="4-convert-ideas-into-product-requirements"><a href="#4-convert-ideas-into-product-requirements" class="anchor" aria-label="Permalink to 4. Convert Ideas Into Product Requirements"><span aria-hidden="true">#</span></a>4. Convert Ideas Into Product Requirements</h2>
+<p>Once the problem is clear, the AI Product Lab should help you convert insight into product requirements.</p>
+<p>This is where many builders either overbuild or stay too vague.</p>
+<p>A strong Product Requirements Document connects the user problem to specific features, user stories, success metrics, and trade-offs.</p>
+<p>A useful PRD structure includes:</p>
+<ul>
+<li>Problem.</li>
+<li>Target user.</li>
+<li>Current workflow.</li>
+<li>Proposed solution.</li>
+<li>User stories.</li>
+<li>MVP scope.</li>
+<li>Non-goals.</li>
+<li>Success metrics.</li>
+<li>Risks and assumptions.</li>
+<li>Open questions.</li>
+</ul>
+<p>For more strategic product ideas, an Amazon-style PR/FAQ can also be powerful. Write the press release before building the product. Describe the customer, the pain, the value proposition, and why the product matters. Then write the FAQ to pressure-test objections.</p>
+<p>This forces clarity before code.</p>
+<p>It also prevents one of the most common AI product mistakes: building something technically interesting but commercially unclear.</p>
+<p>A good AI Product Lab should make every idea pass through a simple filter:</p>
+<ul>
+<li>Who is this for?</li>
+<li>What painful workflow does it improve?</li>
+<li>Why is AI necessary?</li>
+<li>What would the user do differently after using it?</li>
+<li>What would make them come back?</li>
+<li>What would make them pay?</li>
+</ul>
+<hr />
+<h2 id="5-make-architecture-a-product-decision"><a href="#5-make-architecture-a-product-decision" class="anchor" aria-label="Permalink to 5. Make Architecture a Product Decision"><span aria-hidden="true">#</span></a>5. Make Architecture a Product Decision</h2>
+<p>For AI products, architecture is not just an engineering concern. It is part of the product strategy.</p>
+<p>AI affects data flow, privacy, cost, latency, reliability, trust, and user experience.</p>
+<p>You need to ask architectural questions early:</p>
+<ul>
+<li>What data does the AI need?</li>
+<li>Does it need private company knowledge?</li>
+<li>Does it need real-time data?</li>
+<li>Does it need access to external tools?</li>
+<li>Does it need short-term or long-term memory?</li>
+<li>Should the product use RAG, fine-tuning, agents, tool calling, or simple prompting?</li>
+<li>What actions should require human approval?</li>
+<li>How will hallucinations be detected?</li>
+<li>How will cost per user be controlled?</li>
+<li>How will the system recover when the model is wrong?</li>
+</ul>
+<p>This is where concepts like vector databases, RAG, semantic memory, tool integration, and MCP become product decisions rather than abstract AI terms.</p>
+<p>For example, if you are building an AI assistant for engineering leaders, the architecture may need to connect to Jira, Confluence, GitHub, Slack, and incident management tools.</p>
+<p>The product is not valuable because it can generate text.</p>
+<p>It is valuable because it understands the operating context and can produce useful recommendations.</p>
+<p>The model alone is not the product.</p>
+<p>The product is the system around the model.</p>
+<p>That system includes context, data access, workflows, permissions, evaluations, user interface, memory, and feedback loops.</p>
+<p>This is why an AI Product Lab should always include an architecture section. Without architecture thinking, AI product ideas remain shallow. With architecture thinking, they become buildable.</p>
+<hr />
+<h2 id="6-prototype-quickly-but-validate-honestly"><a href="#6-prototype-quickly-but-validate-honestly" class="anchor" aria-label="Permalink to 6. Prototype Quickly, But Validate Honestly"><span aria-hidden="true">#</span></a>6. Prototype Quickly, But Validate Honestly</h2>
+<p>An AI Product Lab should encourage rapid prototyping.</p>
+<p>AI makes this easier than ever. You can use generative tools to create wireframes, landing pages, onboarding flows, product copy, demo scripts, simulated personas, and clickable prototypes.</p>
+<p>This allows you to test the shape of an idea before committing serious engineering effort.</p>
+<p>But fast prototyping can create false confidence.</p>
+<p>A polished demo is not the same as product-market fit. Users may be impressed by the concept but still unwilling to pay, switch, invite teammates, or trust it with real work.</p>
+<p>That is why the key metric in early prototyping is <strong>time-to-value</strong>.</p>
+<p>Can a user reach the "aha moment" in under 30 minutes?</p>
+<p>If yes, the product may support a product-led growth model. If the user can onboard themselves, experience value quickly, and invite others naturally, you may be able to scale through freemium, free trials, or self-serve subscriptions.</p>
+<p>If the product requires deep integration, compliance review, executive sponsorship, or behaviour change across teams, then a sales-led motion may be more realistic.</p>
+<p>For AI products, the prototype should also test trust.</p>
+<p>The user is not only asking <strong>does this work?</strong></p>
+<p>They are also asking:</p>
+<ul>
+<li>Can I trust it?</li>
+<li>Can I verify it?</li>
+<li>Can I control it?</li>
+<li>Can I override it?</li>
+<li>Can I explain it to my team?</li>
+<li>Can I safely use this in a real workflow?</li>
+</ul>
+<p>That is why your prototype should include citations, confidence signals, approval steps, audit trails, or source references where appropriate.</p>
+<p>Trust is not a nice-to-have in AI products. It is part of the product experience.</p>
+<hr />
+<h2 id="7-build-evals-from-the-beginning"><a href="#7-build-evals-from-the-beginning" class="anchor" aria-label="Permalink to 7. Build Evals From the Beginning"><span aria-hidden="true">#</span></a>7. Build Evals From the Beginning</h2>
+<p>AI products need evaluation from the beginning.</p>
+<p>Do not rely only on public benchmarks or model provider claims. Your product needs real-world evals based on the actual job your user wants done.</p>
+<p>For example:</p>
+<ul>
+<li>Did the AI answer correctly?</li>
+<li>Did it hallucinate?</li>
+<li>Did it use the right source?</li>
+<li>Did it complete the task safely?</li>
+<li>Did it follow the workflow?</li>
+<li>Did the user accept the recommendation?</li>
+<li>Did it save time?</li>
+<li>Did it reduce manual effort?</li>
+<li>Did it improve decision quality?</li>
+<li>Did the output meet the user's quality bar?</li>
+</ul>
+<p>A serious AI product needs a continuous feedback loop. Every user interaction should help improve the system's prompts, retrieval quality, workflows, guardrails, and product experience.</p>
+<p>This is especially important for agentic products.</p>
+<p>The more autonomy you give the AI, the more evaluation matters.</p>
+<p>A chatbot that gives a poor answer is annoying.</p>
+<p>An agent that takes the wrong action can be dangerous.</p>
+<p>So the AI Product Lab should track not only product features, but also evaluation metrics:</p>
+<ul>
+<li>Accuracy.</li>
+<li>Hallucination rate.</li>
+<li>Task completion rate.</li>
+<li>Human override rate.</li>
+<li>User satisfaction.</li>
+<li>Latency.</li>
+<li>Cost per task.</li>
+<li>Escalation rate.</li>
+<li>Safety failure rate.</li>
+</ul>
+<p>This gives you a more realistic view of whether the product is actually improving.</p>
+<hr />
+<h2 id="8-design-pricing-around-value-and-ai-cost"><a href="#8-design-pricing-around-value-and-ai-cost" class="anchor" aria-label="Permalink to 8. Design Pricing Around Value and AI Cost"><span aria-hidden="true">#</span></a>8. Design Pricing Around Value and AI Cost</h2>
+<p>Pricing is not something to leave until the end. For AI products, pricing is part of product strategy because usage creates real variable cost.</p>
+<p>A traditional SaaS product can often support large amounts of usage once the software is built. AI products are different. Every prompt, retrieval, tool call, generated output, or agentic workflow may consume compute.</p>
+<p>That means your pricing model must balance customer value, willingness to pay, and cost-to-serve.</p>
+<p>Common SaaS pricing models include tiered pricing, per-user pricing, usage-based pricing, and hybrid pricing.</p>
+<p>Tiered pricing is familiar and easy to understand. You might offer Starter, Pro, and Enterprise plans with different feature limits.</p>
+<p>Per-user pricing works well when value grows with team adoption. Many B2B collaboration tools use this model.</p>
+<p>Usage-based pricing aligns price with consumption. This can be attractive for infrastructure or API products, but it may make revenue less predictable.</p>
+<p>For AI SaaS, hybrid pricing is often the strongest model. A base subscription creates predictable revenue, while usage-based limits protect margins.</p>
+<p>For example:</p>
+<ul>
+<li>Individual plan: $29 per month with limited AI actions.</li>
+<li>Power user plan: $99 per month with higher usage.</li>
+<li>Team plan: seats plus shared usage credits.</li>
+<li>Enterprise plan: custom limits, security, compliance, and support.</li>
+</ul>
+<p>You also need to decide whether the product is B2B, B2C, or prosumer.</p>
+<p>B2B products usually have higher annual contract values, lower churn, and clearer ROI, but longer sales cycles.</p>
+<p>B2C products can scale widely, but often suffer from lower willingness to pay and higher churn.</p>
+<p>Prosumer products sit in the middle. They target individuals who use the product for professional leverage, such as engineers, designers, consultants, founders, analysts, or creators.</p>
+<p>For many AI productivity and workflow products, prosumer B2B can be an attractive starting point because the buyer and user may be the same person. This reduces sales friction while still connecting the product to professional value.</p>
+<hr />
+<h2 id="9-build-growth-loops-not-just-funnels"><a href="#9-build-growth-loops-not-just-funnels" class="anchor" aria-label="Permalink to 9. Build Growth Loops, Not Just Funnels"><span aria-hidden="true">#</span></a>9. Build Growth Loops, Not Just Funnels</h2>
+<p>A traditional marketing funnel moves users from awareness to interest, consideration, conversion, and retention.</p>
+<p>That model is still useful, but modern software growth increasingly depends on loops.</p>
+<p>A growth loop is a self-reinforcing cycle where product usage creates new acquisition.</p>
+<p>For example, a user creates something in the product, shares it with others, and those people become new users. Or a user invites teammates to collaborate, which expands usage inside an organisation. Or user-generated content becomes indexed by search engines and attracts more visitors.</p>
+<p>For an AI Product Lab, every product idea should include a go-to-market hypothesis.</p>
+<p>Ask:</p>
+<ul>
+<li>How will users discover this?</li>
+<li>Why would they try it now?</li>
+<li>What is the first moment of value?</li>
+<li>What would make them invite someone else?</li>
+<li>What content could this product naturally produce?</li>
+<li>What workflow could create organic distribution?</li>
+<li>What community already feels this pain?</li>
+</ul>
+<p>If the product has low annual contract value and fast onboarding, product-led growth may work.</p>
+<p>If it has high annual contract value, complex deployment, or enterprise risk, a sales-led model may be necessary.</p>
+<p>The mistake is assuming one go-to-market motion fits all products.</p>
+<p>A $19/month AI writing tool, a $99/month developer productivity product, and a $100k/year enterprise compliance agent require very different launch strategies.</p>
+<p>Your AI Product Lab should make this explicit. Each idea should have a clear launch motion, not just a feature list.</p>
+<hr />
+<h2 id="10-convert-the-lab-into-a-roadmap"><a href="#10-convert-the-lab-into-a-roadmap" class="anchor" aria-label="Permalink to 10. Convert the Lab Into a Roadmap"><span aria-hidden="true">#</span></a>10. Convert the Lab Into a Roadmap</h2>
+<p>The final part of the workspace is roadmap discipline.</p>
+<p>Ideas are cheap. Roadmaps create execution pressure.</p>
+<p>A good roadmap should not be a random feature list. It should connect product bets to user outcomes.</p>
+<p>For short-term planning, MoSCoW is useful:</p>
+<ul>
+<li>Must-have.</li>
+<li>Should-have.</li>
+<li>Could-have.</li>
+<li>Won't-have.</li>
+</ul>
+<p>This helps define the MVP and avoid scope creep.</p>
+<p>For larger feature prioritisation, RICE scoring is more rigorous:</p>
+<ul>
+<li>Reach.</li>
+<li>Impact.</li>
+<li>Confidence.</li>
+<li>Effort.</li>
+</ul>
+<p>This helps prevent the team from building features just because they are interesting, technically impressive, or requested by a loud minority.</p>
+<p>But the most important shift is from feature-centric roadmaps to thematic roadmaps.</p>
+<p>A feature-centric roadmap says <strong>build dashboard, add integrations, add team workspace</strong>.</p>
+<p>A thematic roadmap says <strong>help users reach first value faster, improve trust in AI outputs, reduce manual workflow handoffs, support team-based decision-making</strong>.</p>
+<p>Themes keep the team focused on outcomes rather than output.</p>
+<p>For AI products, the roadmap should also include continuous evaluation. The product will need to adapt as models improve, costs change, competitors emerge, and user expectations rise.</p>
+<p>Your roadmap should include:</p>
+<ul>
+<li>MVP build.</li>
+<li>User validation.</li>
+<li>AI evaluation pipeline.</li>
+<li>Pricing experiment.</li>
+<li>Launch channel test.</li>
+<li>Retention analysis.</li>
+<li>Cost optimisation.</li>
+<li>Quarterly strategy review.</li>
+</ul>
+<p>The goal is not to produce a perfect plan.</p>
+<p>The goal is to build a learning system.</p>
+<hr />
+<h2 id="what-an-ai-product-lab-could-look-like-in-practice"><a href="#what-an-ai-product-lab-could-look-like-in-practice" class="anchor" aria-label="Permalink to What an AI Product Lab Could Look Like in Practice"><span aria-hidden="true">#</span></a>What an AI Product Lab Could Look Like in Practice</h2>
+<p>Your AI Product Lab can be built in Notion, Obsidian, Google Docs, Airtable, Linear, GitHub, or even your own custom app.</p>
+<p>The tool matters less than the structure.</p>
+<p>A practical setup could include these sections:</p>
+<ul>
+<li>AI Concepts.</li>
+<li>Product Ideas.</li>
+<li>User Problems.</li>
+<li>Competitor Research.</li>
+<li>MVP Concepts.</li>
+<li>Architecture Decisions.</li>
+<li>Prompt and Agent Experiments.</li>
+<li>Evaluation Results.</li>
+<li>Pricing Models.</li>
+<li>Go-To-Market Plans.</li>
+<li>Roadmap.</li>
+<li>Post-Launch Learnings.</li>
+</ul>
+<p>Each section should connect to the others.</p>
+<p>For example, you learn about MCP.</p>
+<p>That creates a note in your AI Concepts section.</p>
+<p>You link it to a product idea: <strong>AI operating assistant for engineering managers</strong>.</p>
+<p>You define the user problem: <strong>engineering managers waste hours gathering status, risks, blockers, and delivery updates across tools</strong>.</p>
+<p>You define the MVP: <strong>connect to Jira and Confluence, generate weekly delivery risk summaries, and allow human approval before sending</strong>.</p>
+<p>You define the architecture: <strong>RAG over project documents, tool access to Jira, structured risk scoring, and human-in-the-loop approval</strong>.</p>
+<p>You define the pricing: <strong>$29 per month individual plan, $199 per month team plan</strong>.</p>
+<p>You define the launch motion: <strong>target engineering managers through LinkedIn content, technical leadership communities, and system design audiences</strong>.</p>
+<p>This is how learning becomes execution.</p>
+<p>Without the lab, the AI concept remains a note.</p>
+<p>With the lab, the AI concept becomes a product hypothesis.</p>
+<hr />
+<h2 id="conclusion-the-best-way-to-learn-ai-is-to-build-with-it"><a href="#conclusion-the-best-way-to-learn-ai-is-to-build-with-it" class="anchor" aria-label="Permalink to Conclusion: The Best Way to Learn AI Is to Build With It"><span aria-hidden="true">#</span></a>Conclusion: The Best Way to Learn AI Is to Build With It</h2>
+<p>The modern AI landscape is moving too quickly for passive learning alone.</p>
+<p>You can read about agents, RAG, MCP, vector databases, tool calling, evals, and SaaS pricing forever. But the real understanding comes when you turn those concepts into product decisions.</p>
+<p>A personal AI Product Lab gives your learning direction.</p>
+<p>Every new concept becomes a question:</p>
+<ul>
+<li>What product does this enable?</li>
+<li>What user problem does it solve?</li>
+<li>What workflow could it transform?</li>
+<li>What architecture would support it?</li>
+<li>How would it be priced?</li>
+<li>How would it grow?</li>
+<li>What would the MVP look like?</li>
+<li>How would we know if it works?</li>
+</ul>
+<p>This is how AI learning becomes strategic capability.</p>
+<p>Not just knowledge.</p>
+<p>Not just experiments.</p>
+<p>Not just prompts.</p>
+<p>A system for turning ideas into products.</p>
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L2",null,{"post":{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","descriptionShort":"Turn passive AI learning into shipped products. A personal AI Product Lab converts concepts into hypotheses, MVPs, pricing models, and launch plans.","body":"$3","publishDate":"2026-05-15","tags":["AI","Product Strategy","SaaS","Product Management","Technology","RAG"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"bodyHtml":"$4","tocHeadings":[{"text":"Why Passive AI Learning Is Not Enough","slug":"why-passive-ai-learning-is-not-enough"},{"text":"1. Start With AI Product Ideas, Not AI Features","slug":"1-start-with-ai-product-ideas-not-ai-features"},{"text":"2. Turn Every AI Concept Into a Product Hypothesis","slug":"2-turn-every-ai-concept-into-a-product-hypothesis"},{"text":"3. Understand the User Problem Before Designing the Product","slug":"3-understand-the-user-problem-before-designing-the-product"},{"text":"4. Convert Ideas Into Product Requirements","slug":"4-convert-ideas-into-product-requirements"},{"text":"5. Make Architecture a Product Decision","slug":"5-make-architecture-a-product-decision"},{"text":"6. Prototype Quickly, But Validate Honestly","slug":"6-prototype-quickly-but-validate-honestly"},{"text":"7. Build Evals From the Beginning","slug":"7-build-evals-from-the-beginning"},{"text":"8. Design Pricing Around Value and AI Cost","slug":"8-design-pricing-around-value-and-ai-cost"},{"text":"9. Build Growth Loops, Not Just Funnels","slug":"9-build-growth-loops-not-just-funnels"},{"text":"10. Convert the Lab Into a Roadmap","slug":"10-convert-the-lab-into-a-roadmap"},{"text":"What an AI Product Lab Could Look Like in Practice","slug":"what-an-ai-product-lab-could-look-like-in-practice"},{"text":"Conclusion: The Best Way to Learn AI Is to Build With It","slug":"conclusion-the-best-way-to-learn-ai-is-to-build-with-it"}],"recentPosts":[{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"},{"title":"From Workflows to Agents: The Modern Architecture of Agentic AI","slug":"from-workflows-to-agents-modern-architecture-agentic-ai","publishDate":"2026-05-14"}]}]}],["$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"2TUr_FAMlX7b-lYd9xV1R"}
+5:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next"}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

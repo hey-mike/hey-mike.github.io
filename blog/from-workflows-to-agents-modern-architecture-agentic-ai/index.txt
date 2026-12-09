@@ -1,33 +1,38 @@
 1:"$Sreact.fragment"
-2:I[1723,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],"default"]
-3:I[9880,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],"default"]
-4:I[2600,[],""]
-5:I[9336,["609","static/chunks/609-07361f89bf3924a3.js","39","static/chunks/app/error-3d075c70b2017f2c.js"],"default"]
-6:I[4270,[],""]
-7:I[4774,["609","static/chunks/609-07361f89bf3924a3.js","482","static/chunks/app/blog/not-found-a57539b2ba25c105.js"],"default"]
-8:I[3444,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],""]
-d:I[1572,[],"default",1]
+2:I[6048,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],"default"]
+3:I[4600,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],"default"]
+4:I[2849,[],""]
+5:I[9516,["980","static/chunks/980-2d3821e149201c08.js","39","static/chunks/app/error-cc71c515eb51d4b5.js"],"default"]
+6:"$Sreact.view_transition"
+7:I[7589,[],""]
+8:I[1416,["980","static/chunks/980-2d3821e149201c08.js","482","static/chunks/app/blog/not-found-41f2cb5a0281e079.js"],"default"]
+9:I[817,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],""]
+12:I[5491,[],"default",1]
 :HL["/_next/static/media/26d0ba92e140f0dc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/84adbee2f2a7cb50-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/8edf6d3506a17285-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/f253e3971ffdd77a.css","style"]
+:HL["/_next/static/css/993a02eb728040af.css","style"]
 :HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
-0:{"P":null,"c":["","blog","from-workflows-to-agents-modern-architecture-agentic-ai",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","from-workflows-to-agents-modern-architecture-agentic-ai","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f253e3971ffdd77a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":["$","body",null,{"className":"__variable_3d9088 __variable_ae90cc font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L2",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L3",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L4",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[],"template":["$","div",null,{"className":"content-layer animate-fadeIn","children":["$","$L6",null,{}]}],"templateStyles":[],"templateScripts":[],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$L7",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L8",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"Article not found."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The article you're looking for doesn't exist, is draft content, or has been moved."}],["$","p",null,{"children":"The main blog index has all essays sorted by publication date."}]]}],["$","$L7",null,{"href":"/blog","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Return to Blog"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["$L9",{"children":["$La",{},null,false,null]},null,false,"$@b"]},null,false,"$@b"]},null,false,null],"$Lc",false]],"m":"$undefined","G":["$d",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"HVbYNDgLUuTrI-wpNxbGy"}
-f:I[1013,[],"OutletBoundary"]
-10:"$Sreact.suspense"
-13:I[1013,[],"ViewportBoundary"]
-15:I[1013,[],"MetadataBoundary"]
-9:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-a:["$","$1","c",{"children":["$Le",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}]
-12:[]
-b:"$W12"
-c:["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","div",null,{"hidden":true,"children":["$","$L15",null,{"children":["$","$10",null,{"name":"Next.Metadata","children":"$L16"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-17:I[9616,[],"IconMark"]
-11:null
-16:[["$","title","0",{"children":"From Workflows to Agents: The Modern Architecture of Agentic AI | Michael Luo"}],["$","meta","1",{"name":"description","content":"The production agentic AI stack: tool calling, MCP, planner/executor patterns, multi-agent design, memory, sandboxing, approval gates, and eval loops."}],["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}],["$","meta","3",{"name":"build-sha","content":"2afe1f9ba2055c83734cce19566bd90dc145209c"}],["$","meta","4",{"name":"build-version","content":"0.2.10"}],["$","meta","5",{"property":"og:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","6",{"property":"og:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","9",{"property":"og:image:width","content":"1659"}],["$","meta","10",{"property":"og:image:height","content":"948"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","14",{"name":"twitter:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","15",{"name":"twitter:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","16",{"name":"twitter:image:width","content":"1659"}],["$","meta","17",{"name":"twitter:image:height","content":"948"}],["$","link","18",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}],["$","$L17","19",{}]]
-18:I[4853,["194","static/chunks/fb883f02-76cf4329effb52e9.js","609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","794","static/chunks/794-2550d3dc332e09f8.js","953","static/chunks/app/blog/%5Bslug%5D/page-9b4e8dc4374ba90b.js"],"default"]
-19:T5d43,For years, most people understood AI through the metaphor of a chatbot. You typed a question, the model replied, and the interaction ended.
+0:{"P":null,"c":["","blog","from-workflows-to-agents-modern-architecture-agentic-ai",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","from-workflows-to-agents-modern-architecture-agentic-ai","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/993a02eb728040af.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add(\"rail-motion\")}catch(e){}try{var k=[\"home\",\"work\",\"essays\",\"seam\",\"about\",\"contact\"],s=(sessionStorage.getItem(\"rail-trail\")||'').split(' '),t=k.filter(function(i){return s.indexOf(i)>-1});if(t.length)d.setAttribute(\"data-trail\",t.join(' '))}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"html[data-trail~=\"home\"] [data-rail-station=\"home\"],html[data-trail~=\"work\"] [data-rail-station=\"work\"],html[data-trail~=\"essays\"] [data-rail-station=\"essays\"],html[data-trail~=\"seam\"] [data-rail-station=\"seam\"],html[data-trail~=\"about\"] [data-rail-station=\"about\"],html[data-trail~=\"contact\"] [data-rail-station=\"contact\"]{--rail-visited:1}"}}]]}],["$","body",null,{"className":"__variable_3f4a4b __variable_a4d3ee font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L2",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L3",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L4",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[],"template":["$","$6",null,{"enter":"rail-page-in","exit":"rail-page-out","default":"none","children":["$","div",null,{"className":"content-layer","children":["$","$L7",null,{}]}]}],"templateStyles":[],"templateScripts":[],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$L8",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":["$La","$Lb","$Lc","$Ld"]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["$Le",{"children":["$Lf",{},null,false,null]},null,false,"$@10"]},null,false,"$@10"]},null,false,null],"$L11",false]],"m":"$undefined","G":["$12",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2TUr_FAMlX7b-lYd9xV1R"}
+14:I[3060,[],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:I[3060,[],"ViewportBoundary"]
+1a:I[3060,[],"MetadataBoundary"]
+a:["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}]
+b:["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"Article not found."}]
+c:["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The article you're looking for doesn't exist, is draft content, or has been moved."}],["$","p",null,{"children":"The main blog index has all essays sorted by publication date."}]]}]
+d:["$","$L8",null,{"href":"/blog","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Return to Blog"]}]
+e:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L13",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}]
+17:[]
+10:"$W17"
+11:["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1b"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[3349,[],"IconMark"]
+16:null
+1b:[["$","title","0",{"children":"From Workflows to Agents: The Modern Architecture of Agentic AI | Michael Luo"}],["$","meta","1",{"name":"description","content":"The production agentic AI stack: tool calling, MCP, planner/executor patterns, multi-agent design, memory, sandboxing, approval gates, and eval loops."}],["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}],["$","meta","3",{"name":"build-sha","content":"1b62d6dbf3d2ffabcc6af51e080d76cb7391ee20"}],["$","meta","4",{"name":"build-version","content":"0.2.10"}],["$","meta","5",{"property":"og:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","6",{"property":"og:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","9",{"property":"og:image:width","content":"1659"}],["$","meta","10",{"property":"og:image:height","content":"948"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","14",{"name":"twitter:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","15",{"name":"twitter:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","16",{"name":"twitter:image:width","content":"1659"}],["$","meta","17",{"name":"twitter:image:height","content":"948"}],["$","link","18",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}],["$","$L1c","19",{}]]
+1d:I[5002,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9e15af4eb3e39a0f.js"],"default"]
+1e:T5d43,For years, most people understood AI through the metaphor of a chatbot. You typed a question, the model replied, and the interaction ended.
 
 That mental model is now outdated.
 
@@ -666,4 +671,403 @@ The next generation of AI products will not feel like chatbots. They will feel l
 But the teams that succeed will be the ones that understand the deeper lesson:
 
 **Agentic AI is not a feature. It is an architecture.**
-e:["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L18",null,{"post":{"title":"From Workflows to Agents: The Modern Architecture of Agentic AI","slug":"from-workflows-to-agents-modern-architecture-agentic-ai","descriptionShort":"The production agentic AI stack: tool calling, MCP, planner/executor patterns, multi-agent design, memory, sandboxing, approval gates, and eval loops.","body":"$19","publishDate":"2026-05-14","tags":["AI","Agentic AI","Software Architecture","LLMs","Technology","Context Engineering","Prompt Engineering","Software Engineering"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}]
+1f:T73b3,<p>For years, most people understood AI through the metaphor of a chatbot. You typed a question, the model replied, and the interaction ended.</p>
+<p>That mental model is now outdated.</p>
+<p>Modern AI is moving from passive text generation toward <strong>agentic systems</strong>: software architectures where large language models act as reasoning engines inside broader execution frameworks. These systems do not simply answer questions. They plan, call tools, inspect results, revise their approach, use memory, request approvals, and sometimes coordinate with other agents to complete complex work.</p>
+<p>The most important shift is this:</p>
+<p><strong>The model is no longer the whole application. It is the reasoning layer inside a much larger operating system of tools, workflows, memory, protocols, sandboxes, and governance.</strong></p>
+<p>This is the real story of agentic AI. Not just smarter prompts. Not just better chat. A new software architecture is emerging.</p>
+<h2 id="1-ai-models-do-not-actually-do-things"><a href="#1-ai-models-do-not-actually-do-things" class="anchor" aria-label="Permalink to 1. AI Models Do Not Actually “Do” Things"><span aria-hidden="true">#</span></a>1. AI Models Do Not Actually “Do” Things</h2>
+<p>Before we talk about agents, we need to correct a common misconception.</p>
+<p>AI models do not directly execute actions.</p>
+<p>They do not truly send emails, query databases, move money, deploy software, create Jira tickets, edit files, or click buttons by themselves. What they do is generate structured intent.</p>
+<p>In modern AI systems, the model acts as the reasoning engine. The surrounding application, runtime, server, or sandbox acts as the execution environment. The model decides what should happen. The system around the model performs the action.</p>
+<p>That is the foundation of the <strong>tool-use contract</strong>.</p>
+<p>A user gives the system a goal. The model interprets the goal and emits a structured request, often in JSON. The execution layer receives that request, runs the relevant tool or function, captures the result, and returns it to the model. The model then decides whether to continue, correct course, ask for approval, or produce a final answer.</p>
+<p>This repeated cycle is often called the <strong>agentic loop</strong>:</p>
+<pre><code class="language-text">Perceive → Plan → Execute → Observe → Verify → Continue or Finish
+</code></pre>
+<p>This loop is what makes agentic AI feel different from traditional chat. The system is no longer producing one answer. It is operating through a sequence of decisions and actions.</p>
+<p>A chatbot says:</p>
+<blockquote>
+<p>“Here is how you could analyze those sales records.”</p>
+</blockquote>
+<p>An agentic system can:</p>
+<blockquote>
+<p>Read the files, write a script, run the analysis, identify anomalies, generate a chart, summarize the findings, and create a draft email for human approval.</p>
+</blockquote>
+<p>That is not just a better prompt. That is a different architecture.</p>
+<h2 id="2-agents-vs-workflows"><a href="#2-agents-vs-workflows" class="anchor" aria-label="Permalink to 2. Agents vs Workflows"><span aria-hidden="true">#</span></a>2. Agents vs Workflows</h2>
+<p>Not every AI system needs to be an agent. In fact, one of the biggest mistakes in modern AI engineering is using agents where a simple deterministic workflow would be safer, cheaper, and easier to maintain.</p>
+<p>A <strong>workflow</strong> is a predefined sequence of steps. It is predictable. It follows rules. Given the same input, it should produce the same output. Workflows are excellent for regulated, repeatable, and safety-critical processes.</p>
+<p>Examples include:</p>
+<pre><code class="language-text">Validate form → Check policy → Route to approver → Send notification
+</code></pre>
+<p>or:</p>
+<pre><code class="language-text">Receive payment request → Validate account → Run fraud check → Process payment
+</code></pre>
+<p>Workflows are reliable because they are constrained.</p>
+<p>An <strong>agent</strong>, by contrast, is adaptive. It can interpret a goal, choose tools, reason through ambiguity, and decide the next step dynamically. Agents are useful when the path to the answer is not known in advance.</p>
+<p>Examples include:</p>
+<pre><code class="language-text">Investigate why a deployment failed
+</code></pre>
+<p>or:</p>
+<pre><code class="language-text">Research competitors and produce a strategic briefing
+</code></pre>
+<p>or:</p>
+<pre><code class="language-text">Refactor this codebase while preserving existing behavior
+</code></pre>
+<p>These tasks cannot always be reduced to a fixed path. The agent needs to inspect, decide, act, observe, and adjust.</p>
+<p>The practical rule is simple:</p>
+<p><strong>Use workflows when the process is known. Use agents when the path must be discovered. Use both when the system needs adaptability inside controlled boundaries.</strong></p>
+<p>The best production systems are rarely pure agents. They are usually hybrid systems: deterministic workflows for structure and compliance, agents for reasoning and dynamic problem-solving.</p>
+<h2 id="3-tool-calling-and-function-calling"><a href="#3-tool-calling-and-function-calling" class="anchor" aria-label="Permalink to 3. Tool Calling and Function Calling"><span aria-hidden="true">#</span></a>3. Tool Calling and Function Calling</h2>
+<p>Tool calling is the mechanism that allows an AI system to interact with the outside world.</p>
+<p>A tool could be anything the model is allowed to request:</p>
+<pre><code class="language-text">Search the web
+Read a file
+Query a database
+Create a calendar event
+Run Python code
+Open a GitHub issue
+Send a Slack message
+Call an internal API
+</code></pre>
+<p>The model does not execute the tool directly. It emits a structured request. The system executes it and returns the result.</p>
+<p><strong>Function calling</strong> is a specific implementation of this idea. In function calling, developers define available functions with names, parameters, and schemas. The model then returns structured arguments for one of those functions.</p>
+<p>For example:</p>
+<pre><code class="language-json">{
+  "function": "search_customer_records",
+  "arguments": {
+    "customer_id": "CUST-12345",
+    "include_recent_cases": true
+  }
+}
+</code></pre>
+<p>The application receives this request, validates it, runs the function, and returns the output to the model.</p>
+<p>The distinction is useful:</p>
+<p><strong>Tool calling</strong> is the broader concept.
+<strong>Function calling</strong> is the structured API-level pattern.
+<strong>Agents</strong> are systems that repeatedly use these mechanisms to make progress toward a goal.</p>
+<p>In a simple assistant, the model may call one function and stop. In an agentic system, the model may call many tools over multiple steps, using each result to decide the next action.</p>
+<h2 id="4-mcp-the-interoperability-layer-for-agents"><a href="#4-mcp-the-interoperability-layer-for-agents" class="anchor" aria-label="Permalink to 4. MCP: The Interoperability Layer for Agents"><span aria-hidden="true">#</span></a>4. MCP: The Interoperability Layer for Agents</h2>
+<p>This is where <strong>MCP</strong>, or <strong>Model Context Protocol</strong>, becomes important.</p>
+<p>As agents become more capable, they need access to more tools and more context: files, databases, APIs, code repositories, browsers, calendars, design tools, observability platforms, CRMs, cloud environments, and internal business systems.</p>
+<p>Without a standard protocol, every AI application has to build custom integrations for every external system. That does not scale.</p>
+<p>MCP solves this by creating a standard way for AI applications to connect to external tools and context sources. Instead of hardcoding every integration into the AI app, developers can expose capabilities through MCP servers. The AI client can then discover and use those capabilities through a consistent interface.</p>
+<p>A simple way to frame it:</p>
+<p><strong>Function calling lets a model call a specific function. MCP standardizes how AI applications connect to many external tools, resources, and context providers.</strong></p>
+<p>For example, an MCP server might expose:</p>
+<pre><code class="language-text">Read files from a local project
+Search a codebase
+Query a database
+Access GitHub issues
+Inspect logs
+Fetch documentation
+Interact with a design tool
+</code></pre>
+<p>This makes MCP especially relevant for agentic systems because agents need reliable access to the world around them. They need to know what tools exist, what inputs those tools accept, what resources are available, and what permissions apply.</p>
+<p>MCP is not the agent itself. It is part of the connective tissue around the agent.</p>
+<p>If the LLM is the reasoning engine, MCP is one way to standardize the agent’s access to tools and context.</p>
+<h2 id="5-planner-executor-patterns"><a href="#5-planner-executor-patterns" class="anchor" aria-label="Permalink to 5. Planner/Executor Patterns"><span aria-hidden="true">#</span></a>5. Planner/Executor Patterns</h2>
+<p>As agentic systems become more complex, it becomes useful to separate planning from execution.</p>
+<p>In a simple agent, the same model may decide the plan, call tools, inspect results, and produce the final answer. That can work for small tasks. But for larger tasks, it can become messy. The system may lose track of the goal, overuse tools, skip verification, or get distracted by irrelevant context.</p>
+<p>The <strong>planner/executor pattern</strong> introduces clearer separation.</p>
+<p>The <strong>planner</strong> decides the strategy:</p>
+<pre><code class="language-text">What is the goal?
+What steps are required?
+Which tools may be needed?
+What risks or constraints matter?
+What should be verified?
+</code></pre>
+<p>The <strong>executor</strong> performs specific actions:</p>
+<pre><code class="language-text">Call this API
+Run this command
+Read this file
+Query this table
+Apply this code change
+</code></pre>
+<p>A stronger architecture may also include a <strong>verifier</strong>:</p>
+<pre><code class="language-text">Did the action succeed?
+Did the output match the goal?
+Did tests pass?
+Was anything unsafe or unexpected?
+</code></pre>
+<p>This creates a more disciplined loop:</p>
+<pre><code class="language-text">Planner → Executor → Verifier → Planner
+</code></pre>
+<p>The planner updates the strategy based on what the executor and verifier discover.</p>
+<p>This pattern matters because production agents need control. We do not want a model blindly taking actions. We want a system that can reason, act, check, and revise.</p>
+<p>In software engineering, this might look like:</p>
+<pre><code class="language-text">Planner: identify the likely cause of a failing test
+Executor: inspect files and run targeted commands
+Verifier: confirm whether the test now passes
+Planner: decide whether more changes are needed
+</code></pre>
+<p>In business operations, it might look like:</p>
+<pre><code class="language-text">Planner: determine what information is needed for a customer escalation
+Executor: gather CRM notes, support tickets, and account history
+Verifier: check whether the evidence supports the recommendation
+Planner: produce a response for human approval
+</code></pre>
+<p>The more serious the use case, the more valuable this separation becomes.</p>
+<h2 id="6-single-agent-vs-multi-agent-systems"><a href="#6-single-agent-vs-multi-agent-systems" class="anchor" aria-label="Permalink to 6. Single-Agent vs Multi-Agent Systems"><span aria-hidden="true">#</span></a>6. Single-Agent vs Multi-Agent Systems</h2>
+<p>A <strong>single-agent system</strong> uses one agent to interpret the goal, manage the task, call tools, and produce the result.</p>
+<p>Single-agent systems are useful when the task is focused, the toolset is limited, and the relevant context can fit within one working memory. They are simpler to build, easier to debug, and often cheaper to run.</p>
+<p>Examples include:</p>
+<pre><code class="language-text">Summarize a document
+Generate a report from one dataset
+Fix a small bug
+Answer a question using a few tools
+</code></pre>
+<p>But single-agent systems have limits. As the task grows, the context window can become overloaded. The model may see too much information, lose focus, select the wrong tool, or carry forward a bad assumption from an earlier step.</p>
+<p>A <strong>multi-agent system</strong> breaks work across specialized agents.</p>
+<p>For example:</p>
+<pre><code class="language-text">Manager agent → coordinates the task
+Research agent → gathers information
+Coding agent → modifies implementation
+Review agent → checks quality
+Security agent → checks risk
+Verifier agent → confirms outcome
+</code></pre>
+<p>This can improve focus because each agent receives a narrower context. A research agent does not need the full implementation history. A security reviewer does not need every brainstorming note. A coding agent does not need the full executive summary.</p>
+<p>Multi-agent systems are useful when tasks are complex, parallel, or multi-domain.</p>
+<p>But they are not free. They introduce coordination overhead. Agents may duplicate work, disagree, pass poor context to each other, or increase latency and cost.</p>
+<p>So the design principle is:</p>
+<p><strong>Start with the simplest architecture that works. Move from workflow to single agent to multi-agent only when the task complexity justifies it.</strong></p>
+<p>Multi-agent architecture is powerful, but it is not automatically better.</p>
+<h2 id="7-agent-memory-and-context-engineering"><a href="#7-agent-memory-and-context-engineering" class="anchor" aria-label="Permalink to 7. Agent Memory and Context Engineering"><span aria-hidden="true">#</span></a>7. Agent Memory and Context Engineering</h2>
+<p>A human worker does not operate only from the current sentence. They rely on memory: what they know, what they have seen before, what they are trying to achieve, what happened earlier, and what preferences or constraints matter.</p>
+<p>Agents need memory too, but memory must be engineered carefully.</p>
+<p>There are several useful types of agent memory.</p>
+<p><strong>Short-term memory</strong> is the immediate conversation or task context. It contains the current user request, recent tool results, and active instructions.</p>
+<p><strong>Working memory</strong> is the temporary scratchpad used during a task. This may include intermediate notes, partial calculations, task state, or a plan.</p>
+<p><strong>Long-term memory</strong> stores persistent information across sessions, such as user preferences, project facts, prior decisions, or known constraints.</p>
+<p><strong>Episodic memory</strong> stores previous task traces. For example, how a similar incident was resolved last time.</p>
+<p><strong>Semantic memory</strong> stores general knowledge or reusable concepts, often retrieved through RAG.</p>
+<p><strong>Procedural memory</strong> stores learned ways of doing things, such as preferred workflows, coding conventions, review checklists, or operational playbooks.</p>
+<p>This is where <strong>context engineering</strong> becomes more important than simple prompt engineering.</p>
+<p>Prompt engineering asks:</p>
+<pre><code class="language-text">What should I tell the model?
+</code></pre>
+<p>Context engineering asks:</p>
+<pre><code class="language-text">What should the model know right now?
+What should be hidden?
+What should be retrieved?
+What should be summarized?
+What should be stored outside the context window?
+What should be isolated in another agent or sandbox?
+</code></pre>
+<p>This matters because the model’s context window is not infinite, and more context is not always better.</p>
+<p>Too little context makes the agent ignorant.
+Too much context makes it distracted.
+Wrong context makes it dangerous.
+Stale context makes it misleading.</p>
+<p>A production-grade agent needs deliberate context management: selecting relevant information, compressing long histories, writing durable state outside the prompt, and isolating heavy data from the model unless needed.</p>
+<p>This is one of the biggest shifts in modern AI engineering:</p>
+<p><strong>Prompt engineering tells the model what to do. Context engineering designs the environment in which the model thinks.</strong></p>
+<h2 id="8-programmatic-tool-calling-and-code-execution"><a href="#8-programmatic-tool-calling-and-code-execution" class="anchor" aria-label="Permalink to 8. Programmatic Tool Calling and Code Execution"><span aria-hidden="true">#</span></a>8. Programmatic Tool Calling and Code Execution</h2>
+<p>One of the most important advances in agentic systems is <strong>programmatic tool calling</strong>, also known as code execution.</p>
+<p>In a naive agent loop, the model calls tools one by one and pulls every intermediate result back into its context window. That quickly becomes inefficient.</p>
+<p>Imagine an agent needs to analyze thousands of expense records. A weak design would retrieve all records, stuff them into the context window, and ask the model to reason through them. That is expensive, slow, and error-prone.</p>
+<p>A better design lets the model write and run code.</p>
+<p>The agent can generate a Python or TypeScript script that:</p>
+<pre><code class="language-text">Loads the records
+Filters irrelevant rows
+Groups expenses by employee
+Calculates totals
+Detects policy breaches
+Produces a final summary
+</code></pre>
+<p>Only the final result needs to return to the model.</p>
+<p>This is powerful because code is better than language models at deterministic computation. The model should not manually reason over thousands of rows. It should write code, execute the code, and interpret the output.</p>
+<p>This pattern makes agents more scalable because large data processing can happen outside the model’s context window.</p>
+<p>The model provides judgment.
+The code provides computation.
+The sandbox provides safe execution.</p>
+<h2 id="9-sandboxing-safe-places-for-agents-to-work"><a href="#9-sandboxing-safe-places-for-agents-to-work" class="anchor" aria-label="Permalink to 9. Sandboxing: Safe Places for Agents to Work"><span aria-hidden="true">#</span></a>9. Sandboxing: Safe Places for Agents to Work</h2>
+<p>If agents can write code, run commands, edit files, or interact with systems, they need safe execution environments.</p>
+<p>A sandbox is an isolated workspace where an agent can operate without directly endangering production systems or the user’s machine.</p>
+<p>A good sandbox may provide:</p>
+<pre><code class="language-text">A temporary filesystem
+A terminal
+A package manager
+A code editor
+Test execution
+Network restrictions
+Secret isolation
+Resource limits
+Audit logs
+</code></pre>
+<p>This allows the agent to inspect code, run tests, make changes, and verify outcomes in a controlled environment.</p>
+<p>Sandboxing matters because tool use increases risk. An agent with poorly constrained shell access could delete files, leak secrets, consume resources, or make unintended changes.</p>
+<p>The goal is not to prevent agents from acting. The goal is to let them act within a bounded environment.</p>
+<p>For software engineering agents, this is essential. The agent should be able to explore and test, but not freely mutate production infrastructure. It should work in a branch, a container, a microVM, or another isolated runtime before changes are reviewed and committed.</p>
+<p>The principle is:</p>
+<p><strong>Give the agent enough freedom to solve the problem, but not enough freedom to create uncontrolled damage.</strong></p>
+<h2 id="10-human-in-the-loop-and-approval-gates"><a href="#10-human-in-the-loop-and-approval-gates" class="anchor" aria-label="Permalink to 10. Human-in-the-Loop and Approval Gates"><span aria-hidden="true">#</span></a>10. Human-in-the-Loop and Approval Gates</h2>
+<p>As agents become more autonomous, approvals become more important.</p>
+<p>Not every action needs human approval. If an agent reformats a local draft or summarizes a document, automatic execution may be fine. But if the action is irreversible, regulated, expensive, public, or high-impact, the agent should not directly commit the change.</p>
+<p>It should propose.</p>
+<p>This is the principle of <strong>separating intent from execution</strong>.</p>
+<p>The agent can generate a structured proposed action:</p>
+<pre><code class="language-json">{
+  "action": "send_customer_email",
+  "recipient": "customer@example.com",
+  "subject": "Update on your support case",
+  "risk_level": "medium",
+  "evidence": [
+    "Case notes reviewed",
+    "Refund policy checked",
+    "Manager approval required"
+  ]
+}
+</code></pre>
+<p>Then the system pauses and routes the proposal to a human reviewer.</p>
+<p>The reviewer can approve, reject, edit, or request more information.</p>
+<p>This pattern is critical for:</p>
+<pre><code class="language-text">Sending customer communications
+Changing production systems
+Approving financial transactions
+Deleting or modifying important data
+Granting access permissions
+Making legal, compliance, or HR-sensitive decisions
+</code></pre>
+<p>Approval design can vary by risk level.</p>
+<p>For low-risk actions, the system may use automatic approval.
+For medium-risk actions, it may require one human reviewer.
+For high-risk actions, it may require two-person approval.
+For mature workflows, it may use exception-only review.
+For regulated environments, it may require a full evidence pack and audit trail.</p>
+<p>This is how organizations move from manual work to supervised autonomy.</p>
+<p>The objective is not blind automation. It is controlled delegation.</p>
+<h2 id="11-guardrails-and-policy-enforcement"><a href="#11-guardrails-and-policy-enforcement" class="anchor" aria-label="Permalink to 11. Guardrails and Policy Enforcement"><span aria-hidden="true">#</span></a>11. Guardrails and Policy Enforcement</h2>
+<p>Human approval is one kind of guardrail, but production systems need more than that.</p>
+<p>They also need automated policy enforcement.</p>
+<p>A model may request an action that looks plausible but violates a rule. For example:</p>
+<pre><code class="language-text">Access a file it should not read
+Call an API outside its permission scope
+Send data to an external service
+Run a destructive shell command
+Modify production configuration
+Expose credentials in a response
+</code></pre>
+<p>Guardrails should sit around the model, not only inside the prompt.</p>
+<p>That means the system should enforce:</p>
+<pre><code class="language-text">Tool permissions
+Role-based access control
+Data boundaries
+Rate limits
+Allowed action types
+Blocked commands
+Approval thresholds
+Logging and auditability
+</code></pre>
+<p>The model may reason, but the platform must govern.</p>
+<p>A serious production agent should never rely only on “the model knows not to do that.” The system itself must prevent dangerous behavior.</p>
+<p>This is especially important in enterprise environments, where AI agents may interact with customer data, financial systems, internal platforms, cloud infrastructure, and regulated workflows.</p>
+<h2 id="12-idempotency-and-verification"><a href="#12-idempotency-and-verification" class="anchor" aria-label="Permalink to 12. Idempotency and Verification"><span aria-hidden="true">#</span></a>12. Idempotency and Verification</h2>
+<p>Agentic systems are still software systems. In fact, they are often distributed systems with probabilistic reasoning inside them.</p>
+<p>That means traditional engineering discipline becomes more important, not less.</p>
+<p>One essential concept is <strong>idempotency</strong>.</p>
+<p>If an agent retries an action after a timeout, the system must not accidentally perform the same side effect twice. For example, it should not send the same customer email twice, create duplicate tickets, approve the same payment twice, or apply the same database update multiple times.</p>
+<p>This is why approved actions should use idempotency keys.</p>
+<p>Another essential concept is <strong>verification</strong>.</p>
+<p>After an agent acts, the system should check whether the action actually worked.</p>
+<p>Examples:</p>
+<pre><code class="language-text">Did the file change correctly?
+Did the tests pass?
+Was the ticket created?
+Did the database update affect the expected rows?
+Was the email saved as a draft?
+Did the deployment succeed?
+Did monitoring show recovery?
+</code></pre>
+<p>A weak agent acts and assumes success.</p>
+<p>A strong agent acts, observes, verifies, and corrects.</p>
+<p>That is the difference between a demo and a production system.</p>
+<h2 id="13-agent-evaluation"><a href="#13-agent-evaluation" class="anchor" aria-label="Permalink to 13. Agent Evaluation"><span aria-hidden="true">#</span></a>13. Agent Evaluation</h2>
+<p>Evaluating agents is harder than evaluating simple chatbot responses.</p>
+<p>A chatbot can be judged on the final answer. An agent must be judged on the full trajectory.</p>
+<p>Did it understand the goal?
+Did it choose the right tools?
+Did it avoid unnecessary actions?
+Did it recover from errors?
+Did it verify the result?
+Did it follow safety rules?
+Did it stop at the right time?
+Did it ask for approval when needed?</p>
+<p>This requires multiple types of evaluation.</p>
+<p><strong>Outcome evals</strong> check whether the final result was correct.</p>
+<p><strong>Trajectory evals</strong> check whether the agent followed a sensible path.</p>
+<p><strong>Safety evals</strong> check whether the agent avoided dangerous actions.</p>
+<p><strong>Regression evals</strong> check whether previously reliable capabilities still work after changes.</p>
+<p><strong>Capability evals</strong> test whether the agent can handle harder tasks.</p>
+<p><strong>Cost and latency evals</strong> check whether the agent solved the task efficiently.</p>
+<p>A mature agent platform should capture real execution traces, review failures, convert failures into test cases, and use those tests to improve prompts, tools, policies, and orchestration logic.</p>
+<p>This creates an <strong>agent improvement loop</strong>:</p>
+<pre><code class="language-text">Run agent → Capture trace → Evaluate outcome and trajectory → Identify failure → Create regression test → Improve system → Run again
+</code></pre>
+<p>This is where agent development starts to look like modern software engineering.</p>
+<p>You need observability.
+You need tests.
+You need review.
+You need versioning.
+You need feedback loops.</p>
+<p>Agents do not become reliable by accident. They become reliable through systematic evaluation.</p>
+<h2 id="14-the-production-agent-stack"><a href="#14-the-production-agent-stack" class="anchor" aria-label="Permalink to 14. The Production Agent Stack"><span aria-hidden="true">#</span></a>14. The Production Agent Stack</h2>
+<p>When you put all of this together, a production-grade agentic system is not just an LLM with a prompt.</p>
+<p>It is a layered architecture.</p>
+<pre><code class="language-text">User goal
+↓
+Agent orchestration layer
+↓
+Planner / executor / verifier pattern
+↓
+Tool calling and function calling
+↓
+MCP and integration layer
+↓
+Context engineering and memory
+↓
+Sandboxed execution environment
+↓
+Human approval and policy gates
+↓
+Deterministic workflows and system APIs
+↓
+Observability, evaluation, and audit trails
+</code></pre>
+<p>Each layer solves a different problem.</p>
+<p>The LLM provides reasoning.
+Tools provide capability.
+Function calling provides structured action.
+MCP provides integration standardization.
+Memory provides continuity.
+Context engineering controls what the model sees.
+The planner/executor pattern structures action.
+Sandboxes reduce execution risk.
+Approvals preserve human control.
+Workflows provide reliability.
+Evals drive continuous improvement.</p>
+<p>This is the real architecture of agentic AI.</p>
+<h2 id="15-the-future-is-not-agents-everywhere"><a href="#15-the-future-is-not-agents-everywhere" class="anchor" aria-label="Permalink to 15. The Future Is Not “Agents Everywhere”"><span aria-hidden="true">#</span></a>15. The Future Is Not “Agents Everywhere”</h2>
+<p>The future of AI is not simply replacing every workflow with an autonomous agent.</p>
+<p>That would be dangerous, expensive, and unnecessary.</p>
+<p>The better future is <strong>agentic systems inside governed workflows</strong>.</p>
+<p>In this future, deterministic systems still handle what must be predictable. Agents handle ambiguity, reasoning, investigation, synthesis, and dynamic decision-making. Humans remain involved where judgment, accountability, ethics, or high-impact approval is required.</p>
+<p>The winning systems will not be the ones that give agents unlimited freedom.</p>
+<p>They will be the ones that combine:</p>
+<pre><code class="language-text">Autonomy with control
+Reasoning with verification
+Memory with context discipline
+Tool use with permissions
+Speed with approval gates
+Adaptability with deterministic guardrails
+</code></pre>
+<p>This is why modern AI architecture is not just about choosing the best model.</p>
+<p>It is about designing the system around the model.</p>
+<p>The next generation of AI products will not feel like chatbots. They will feel like coordinated digital teams: able to reason, use tools, remember context, execute tasks, verify results, and collaborate with humans.</p>
+<p>But the teams that succeed will be the ones that understand the deeper lesson:</p>
+<p><strong>Agentic AI is not a feature. It is an architecture.</strong></p>
+13:["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L1d",null,{"post":{"title":"From Workflows to Agents: The Modern Architecture of Agentic AI","slug":"from-workflows-to-agents-modern-architecture-agentic-ai","descriptionShort":"The production agentic AI stack: tool calling, MCP, planner/executor patterns, multi-agent design, memory, sandboxing, approval gates, and eval loops.","body":"$1e","publishDate":"2026-05-14","tags":["AI","Agentic AI","Software Architecture","LLMs","Technology","Context Engineering","Prompt Engineering","Software Engineering"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"bodyHtml":"$1f","tocHeadings":[{"text":"1. AI Models Do Not Actually “Do” Things","slug":"1-ai-models-do-not-actually-do-things"},{"text":"2. Agents vs Workflows","slug":"2-agents-vs-workflows"},{"text":"3. Tool Calling and Function Calling","slug":"3-tool-calling-and-function-calling"},{"text":"4. MCP: The Interoperability Layer for Agents","slug":"4-mcp-the-interoperability-layer-for-agents"},{"text":"5. Planner/Executor Patterns","slug":"5-planner-executor-patterns"},{"text":"6. Single-Agent vs Multi-Agent Systems","slug":"6-single-agent-vs-multi-agent-systems"},{"text":"7. Agent Memory and Context Engineering","slug":"7-agent-memory-and-context-engineering"},{"text":"8. Programmatic Tool Calling and Code Execution","slug":"8-programmatic-tool-calling-and-code-execution"},{"text":"9. Sandboxing: Safe Places for Agents to Work","slug":"9-sandboxing-safe-places-for-agents-to-work"},{"text":"10. Human-in-the-Loop and Approval Gates","slug":"10-human-in-the-loop-and-approval-gates"},{"text":"11. Guardrails and Policy Enforcement","slug":"11-guardrails-and-policy-enforcement"},{"text":"12. Idempotency and Verification","slug":"12-idempotency-and-verification"},{"text":"13. Agent Evaluation","slug":"13-agent-evaluation"},{"text":"14. The Production Agent Stack","slug":"14-the-production-agent-stack"},{"text":"15. The Future Is Not “Agents Everywhere”","slug":"15-the-future-is-not-agents-everywhere"}],"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}]

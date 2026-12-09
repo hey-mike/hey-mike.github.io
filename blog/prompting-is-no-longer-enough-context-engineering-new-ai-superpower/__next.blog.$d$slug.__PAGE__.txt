@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[4853,["194","static/chunks/fb883f02-76cf4329effb52e9.js","609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","794","static/chunks/794-2550d3dc332e09f8.js","953","static/chunks/app/blog/%5Bslug%5D/page-9b4e8dc4374ba90b.js"],"default"]
-6:I[1013,[],"OutletBoundary"]
-7:"$Sreact.suspense"
+2:I[5002,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9e15af4eb3e39a0f.js"],"default"]
+7:I[3060,[],"OutletBoundary"]
+8:"$Sreact.suspense"
 :HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
 3:T32e9,For the first wave of generative AI adoption, everyone talked about "prompt engineering."
 
@@ -185,7 +185,99 @@ As AI moves deeper into software engineering, business operations, research, cus
 
 The winners will not be the people who write the cleverest prompts.
 
-The winners will be the people who design the best environments for intelligence to operate.0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L2",null,{"post":{"title":"Prompting Is No Longer Enough: Why Context Engineering Is the New AI Superpower","slug":"prompting-is-no-longer-enough-context-engineering-new-ai-superpower","descriptionShort":"Prompt engineering was the first wave. Context engineering is next: designing memory, retrieval, tools, structured outputs, and evals around the model.","body":"$3","publishDate":"2026-05-14","tags":["AI","Prompt Engineering","Context Engineering","LLMs","Technology","Agentic AI","RAG"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"HVbYNDgLUuTrI-wpNxbGy"}
-4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next"}]
-5:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
-8:null
+The winners will be the people who design the best environments for intelligence to operate.4:T3da2,<p>For the first wave of generative AI adoption, everyone talked about "prompt engineering."</p>
+<p>The idea was simple: if you could phrase your request better, the model would give you a better answer. Add more detail. Give examples. Tell it to act like an expert. Ask it to think step by step. For many use cases, that worked surprisingly well.</p>
+<p>But as AI systems move from simple chatbots to autonomous agents, coding assistants, research copilots, enterprise workflow tools, and multi-step reasoning systems, prompt engineering by itself is no longer enough.</p>
+<p>The real discipline is now <strong>context engineering</strong>.</p>
+<p>Prompting is about what you say to the model.</p>
+<p>Context engineering is about everything the model is allowed to see, remember, retrieve, use, and act on.</p>
+<p>That difference matters because modern AI systems are not just responding to isolated instructions. They are operating inside a carefully designed environment made up of system prompts, memory, retrieved documents, tool definitions, API outputs, schemas, user preferences, prior decisions, and task-specific data. The quality of that environment determines whether the AI behaves like a helpful assistant, a confused intern, or a reliable digital colleague.</p>
+<h2 id="from-prompt-engineering-to-context-engineering"><a href="#from-prompt-engineering-to-context-engineering" class="anchor" aria-label="Permalink to From Prompt Engineering to Context Engineering"><span aria-hidden="true">#</span></a>From Prompt Engineering to Context Engineering</h2>
+<p>Traditional prompt engineering focused heavily on wording.</p>
+<p>You learned to write clearer instructions. You experimented with tone. You added examples. You asked the model to follow a specific format. This was useful, but it treated the model as a text-completion engine that simply needed better instructions.</p>
+<p>Context engineering takes a more systemic view.</p>
+<p>It asks:</p>
+<p>What should the model know before answering?</p>
+<p>What should it not see?</p>
+<p>Which memories are relevant?</p>
+<p>Which documents should be retrieved?</p>
+<p>Which tools should be available?</p>
+<p>How should outputs be structured?</p>
+<p>How do we prevent hallucinations?</p>
+<p>How do we manage long conversations without overwhelming the model?</p>
+<p>This shift is important because large language models have a finite <strong>attention budget</strong>. Even if a model supports a massive context window, it does not mean every token receives equal attention. More context can help, but it can also confuse the model if the information is noisy, stale, duplicated, or poorly structured.</p>
+<p>In other words, bigger context windows do not remove the need for context engineering. They make it more important.</p>
+<h2 id="the-new-skill-designing-the-model-s-environment"><a href="#the-new-skill-designing-the-model-s-environment" class="anchor" aria-label="Permalink to The New Skill: Designing the Model's Environment"><span aria-hidden="true">#</span></a>The New Skill: Designing the Model's Environment</h2>
+<p>A useful way to think about context engineering is to imagine the AI model as a very capable but highly literal worker.</p>
+<p>It can reason, write, summarize, classify, code, and operate tools. But it only knows what you place in front of it. It does not automatically understand which piece of information is most important unless the surrounding system makes that clear.</p>
+<p>This is why modern AI systems need deliberate context design.</p>
+<p>A strong AI application usually manages context across three layers.</p>
+<p>The first is the <strong>persistent layer</strong>. This includes system instructions, role definitions, safety boundaries, product rules, and core behavioral expectations. These instructions stay active across interactions and define the agent's operating model.</p>
+<p>The second is the <strong>semi-persistent layer</strong>. This includes memory, user preferences, previous decisions, and conversation history. It gives the system continuity so the user does not need to repeat themselves every time.</p>
+<p>The third is the <strong>transient layer</strong>. This includes task-specific information such as retrieved documents, API results, logs, search results, or temporary reasoning notes. This layer changes depending on the immediate job.</p>
+<p>The art is not simply adding more information. The art is selecting the right information, placing it in the right structure, and removing what no longer matters.</p>
+<h2 id="better-prompts-still-matter"><a href="#better-prompts-still-matter" class="anchor" aria-label="Permalink to Better Prompts Still Matter"><span aria-hidden="true">#</span></a>Better Prompts Still Matter</h2>
+<p>Context engineering does not replace prompting. It upgrades it.</p>
+<p>The best systems still rely on clear, well-structured instructions. But instead of treating prompts as clever wordplay, they treat them as operational contracts.</p>
+<p>One useful principle is <strong>outcome-first prompting</strong>. Rather than micromanaging every step, you define the desired result, success criteria, constraints, and available context. This gives the model enough direction while still allowing it to choose an effective reasoning path.</p>
+<p>Another important technique is using <strong>structural delimiters</strong>. Markdown headings, XML tags, and clear section boundaries help the model distinguish between instructions, reference material, examples, and user input. This becomes especially important when working with long documents or complex tool instructions.</p>
+<p>There is also the problem of information getting "lost in the middle." Models often pay more attention to the beginning and end of long context than to the middle. One practical tactic is to place critical constraints both near the start and near the end of the prompt.</p>
+<p>Few-shot examples remain powerful too. But the goal is not to provide endless examples. The goal is to provide a small number of high-quality, representative examples that teach the model the expected pattern.</p>
+<p>A great prompt does not just ask a question. It creates a decision frame.</p>
+<h2 id="context-management-the-hidden-engineering-challenge"><a href="#context-management-the-hidden-engineering-challenge" class="anchor" aria-label="Permalink to Context Management: The Hidden Engineering Challenge"><span aria-hidden="true">#</span></a>Context Management: The Hidden Engineering Challenge</h2>
+<p>As AI systems handle longer tasks, context management becomes one of the most important engineering problems.</p>
+<p>A long-running coding agent, for example, may need to understand the architecture, inspect files, run tests, remember previous failures, track decisions, and update its plan. If all raw information is kept in the active context window, the model eventually becomes slower, more expensive, and less reliable.</p>
+<p>This is where techniques like <strong>context caching</strong>, <strong>compaction</strong>, and <strong>offloading</strong> become valuable.</p>
+<p>Context caching reduces cost and latency by reusing static information, such as system instructions or large reference documents. If foundational context is stable, it should be structured in a way that maximizes cache reuse.</p>
+<p>Compaction replaces long conversation history with a structured summary. Instead of carrying every raw message forward, the system preserves the task goal, key decisions, open questions, and current state.</p>
+<p>Offloading moves large data out of the prompt and into external storage. For example, instead of pasting an entire log file into the model's context, an agent can store it in a file and keep only the relevant extracted findings or a pointer to the source.</p>
+<p>This is the difference between an AI system that "remembers everything" and one that remembers what matters.</p>
+<h2 id="tools-turn-models-into-agents"><a href="#tools-turn-models-into-agents" class="anchor" aria-label="Permalink to Tools Turn Models Into Agents"><span aria-hidden="true">#</span></a>Tools Turn Models Into Agents</h2>
+<p>The next major layer of context engineering is tool design.</p>
+<p>A model without tools can only generate text. A model with tools can search, calculate, retrieve documents, query databases, call APIs, inspect code, update files, send emails, or trigger workflows.</p>
+<p>But tools also consume context. Every tool definition, schema, and instruction adds cognitive load. If there are too many overlapping tools, the model may choose the wrong one or waste tokens deciding what to use.</p>
+<p>This creates a new engineering discipline: <strong>tool engineering</strong>.</p>
+<p>Good tools need descriptive names, clear input schemas, minimal overlap, and predictable outputs. They should expose just enough capability for the model to act effectively, without flooding the model with unnecessary options.</p>
+<p>For large tool libraries, one emerging pattern is a <strong>tool search tool</strong>. Instead of loading every available tool into the context window, the model first searches for the relevant tool and only loads what it needs. This can preserve a huge portion of the context window and improve reliability.</p>
+<p>Another powerful pattern is <strong>programmatic tool calling</strong>. Rather than asking the model to manually process massive raw outputs, the model can write a script in a sandbox, call multiple tools, process the data, and return only the final structured result. This keeps the active context lean and reduces the chance of confusion.</p>
+<p>The principle is simple: do not make the model read everything if software can filter, calculate, or aggregate first.</p>
+<h2 id="structured-outputs-are-the-contract-layer"><a href="#structured-outputs-are-the-contract-layer" class="anchor" aria-label="Permalink to Structured Outputs Are the Contract Layer"><span aria-hidden="true">#</span></a>Structured Outputs Are the Contract Layer</h2>
+<p>For serious applications, free-form text is often not enough.</p>
+<p>If an AI system is feeding data into another system, triggering workflows, creating records, or making decisions, the output must be predictable. This is where <strong>structured outputs</strong> become essential.</p>
+<p>Instead of asking the model to "return JSON," modern systems define strict schemas. The model must produce outputs that match required fields, types, and constraints. No missing properties. No extra fields. No creative formatting.</p>
+<p>This turns the model from a conversational generator into a reliable component in a software pipeline.</p>
+<p>Structured outputs are especially important for enterprise AI, where downstream systems need type-safe data contracts. Without schemas, developers often end up building retry loops, validators, and messy post-processing logic. With strict structured outputs, the AI becomes easier to integrate, test, and monitor.</p>
+<h2 id="rag-is-evolving-into-agentic-retrieval"><a href="#rag-is-evolving-into-agentic-retrieval" class="anchor" aria-label="Permalink to RAG Is Evolving Into Agentic Retrieval"><span aria-hidden="true">#</span></a>RAG Is Evolving Into Agentic Retrieval</h2>
+<p>Retrieval-Augmented Generation, or RAG, has become a standard way to ground AI responses in private or external knowledge.</p>
+<p>Classic RAG usually works like this: the application receives a query, searches a knowledge base, retrieves relevant chunks, and passes them to the model to answer.</p>
+<p>That approach works well for simple questions. But complex questions often require more.</p>
+<p>A user might ask something that spans multiple documents, time periods, systems, teams, or data sources. One search query may not be enough. The system needs to break the question down, retrieve from multiple sources, compare evidence, and cite the answer properly.</p>
+<p>This is where <strong>agentic retrieval</strong> comes in.</p>
+<p>Instead of relying on a single application-led search, the model helps decompose the user's request into focused subqueries. It can search different knowledge sources, combine results, resolve conflicts, and return a grounded answer with citations.</p>
+<p>This is much closer to how a human analyst works. They do not search once and stop. They investigate, refine, compare, and synthesize.</p>
+<p>Agentic retrieval is one of the clearest examples of context engineering in action. The value comes not from the model alone, but from how the system gives the model access to the right evidence at the right time.</p>
+<h2 id="reliability-requires-guardrails-and-evaluation"><a href="#reliability-requires-guardrails-and-evaluation" class="anchor" aria-label="Permalink to Reliability Requires Guardrails and Evaluation"><span aria-hidden="true">#</span></a>Reliability Requires Guardrails and Evaluation</h2>
+<p>The biggest risk with AI systems is not that they fail obviously. It is that they fail confidently.</p>
+<p>A model can produce an answer that sounds polished, plausible, and completely wrong. This is why anti-hallucination design is a core part of context engineering.</p>
+<p>One simple but powerful guardrail is allowing the model to say, "I don't know." Many systems accidentally pressure the model to answer everything. That encourages it to fill gaps with fiction. A reliable system should explicitly permit uncertainty.</p>
+<p>Another useful pattern is requiring factual claims to be grounded in source material. For high-stakes outputs, the model should quote or cite evidence rather than rely on memory.</p>
+<p>More advanced systems use <strong>verification fences</strong>. Before producing a final answer, the model must cross-check key claims against a trusted fact registry, retrieved documents, or external validation logic.</p>
+<p>But guardrails are not enough. AI applications also need evaluation.</p>
+<p>Vibe checks are useful during early experimentation, but they are not sufficient for production systems. Teams need structured evaluation suites with realistic tasks, expected outputs, automated graders, human review, and regression tracking.</p>
+<p>Metrics such as <code>pass@k</code> and <code>pass^k</code> can help measure not only whether the model can solve a problem occasionally, but whether it can solve it consistently across attempts.</p>
+<p>That consistency is what separates a demo from a dependable product.</p>
+<h2 id="the-future-belongs-to-context-architects"><a href="#the-future-belongs-to-context-architects" class="anchor" aria-label="Permalink to The Future Belongs to Context Architects"><span aria-hidden="true">#</span></a>The Future Belongs to Context Architects</h2>
+<p>The next generation of AI builders will not just be prompt writers.</p>
+<p>They will be context architects.</p>
+<p>They will design memory systems, retrieval pipelines, tool ecosystems, evaluation suites, schema contracts, and agent workflows. They will understand that the model is only one part of the system. The surrounding context determines how capable, reliable, and useful the model becomes.</p>
+<p>This is the mindset shift:</p>
+<p>Prompt engineering asks, "What should I type?"</p>
+<p>Context engineering asks, "What does the model need to know, access, remember, verify, and output to complete this task reliably?"</p>
+<p>That second question is much more powerful.</p>
+<p>As AI moves deeper into software engineering, business operations, research, customer support, strategy, and enterprise automation, context engineering will become one of the most important skills in modern technology.</p>
+<p>The winners will not be the people who write the cleverest prompts.</p>
+<p>The winners will be the people who design the best environments for intelligence to operate.</p>
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L2",null,{"post":{"title":"Prompting Is No Longer Enough: Why Context Engineering Is the New AI Superpower","slug":"prompting-is-no-longer-enough-context-engineering-new-ai-superpower","descriptionShort":"Prompt engineering was the first wave. Context engineering is next: designing memory, retrieval, tools, structured outputs, and evals around the model.","body":"$3","publishDate":"2026-05-14","tags":["AI","Prompt Engineering","Context Engineering","LLMs","Technology","Agentic AI","RAG"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"bodyHtml":"$4","tocHeadings":[{"text":"From Prompt Engineering to Context Engineering","slug":"from-prompt-engineering-to-context-engineering"},{"text":"The New Skill: Designing the Model's Environment","slug":"the-new-skill-designing-the-model-s-environment"},{"text":"Better Prompts Still Matter","slug":"better-prompts-still-matter"},{"text":"Context Management: The Hidden Engineering Challenge","slug":"context-management-the-hidden-engineering-challenge"},{"text":"Tools Turn Models Into Agents","slug":"tools-turn-models-into-agents"},{"text":"Structured Outputs Are the Contract Layer","slug":"structured-outputs-are-the-contract-layer"},{"text":"RAG Is Evolving Into Agentic Retrieval","slug":"rag-is-evolving-into-agentic-retrieval"},{"text":"Reliability Requires Guardrails and Evaluation","slug":"reliability-requires-guardrails-and-evaluation"},{"text":"The Future Belongs to Context Architects","slug":"the-future-belongs-to-context-architects"}],"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}],["$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"2TUr_FAMlX7b-lYd9xV1R"}
+5:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next"}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

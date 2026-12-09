@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[4853,["194","static/chunks/fb883f02-76cf4329effb52e9.js","609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","794","static/chunks/794-2550d3dc332e09f8.js","953","static/chunks/app/blog/%5Bslug%5D/page-9b4e8dc4374ba90b.js"],"default"]
-6:I[1013,[],"OutletBoundary"]
-7:"$Sreact.suspense"
+2:I[5002,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9e15af4eb3e39a0f.js"],"default"]
+7:I[3060,[],"OutletBoundary"]
+8:"$Sreact.suspense"
 :HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
 3:T1cf7,# Rethinking Delivery Performance: Lessons from DORA 2023 and Developer Experience
 
@@ -157,7 +157,166 @@ That’s real velocity.
 **References**:
 - [2023 State of DevOps Report – DORA](https://cloud.google.com/devops/state-of-devops)
 - *Accelerate: The Science of Lean Software and DevOps* by Forsgren, Humble, and Kim
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L2",null,{"post":{"title":"Rethinking Delivery Performance: Lessons from DORA 2023 and Developer Experience","slug":"engineering-metrics","descriptionShort":"DORA 2023 isn't just speed — it's reliability, feedback loops, and DevEx. The five core metrics plus supporting indicators that surface CI/CD friction.","body":"$3","publishDate":"2025-05-12","tags":["Engineering Management","Developer Tools"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"HVbYNDgLUuTrI-wpNxbGy"}
-4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next"}]
-5:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
-8:null
+4:T2579,<p>In 2023, the DevOps Research and Assessment (DORA) team released its latest <em>State of DevOps</em> report, highlighting the evolving landscape of software delivery. The findings were clear: high-performing teams aren’t just faster—they’re safer, more resilient, and more developer-friendly.</p>
+<p>As engineering leaders, it's time we stop treating performance as just a speed game. Modern software delivery is a balance of <strong>velocity</strong>, <strong>reliability</strong>, and <strong>developer experience</strong>.</p>
+<p>This post reframes key engineering metrics through the lens of <strong>DORA 2023</strong>—and introduces a few complementary metrics that expose the hidden friction in your pipeline.</p>
+<hr />
+<h2 id="the-core-five-dora-2023-metrics"><a href="#the-core-five-dora-2023-metrics" class="anchor" aria-label="Permalink to The Core Five: DORA 2023 Metrics"><span aria-hidden="true">#</span></a>The Core Five: DORA 2023 Metrics</h2>
+<p>These metrics form the foundation of performance analysis in elite engineering organizations.</p>
+<h3 id="1-lead-time-for-changes">1. Lead Time for Changes</h3>
+<p><strong>Definition</strong>: Time from code committed to code successfully running in production.</p>
+<p>This reflects the speed of innovation and feedback loops. DORA 2023 reaffirms it as one of the strongest indicators of delivery performance.</p>
+<ul>
+<li><strong>What to track</strong>: Time from PR creation to successful deployment</li>
+<li><strong>Why it matters</strong>: Long lead times discourage iteration, delay feedback, and frustrate teams</li>
+</ul>
+<p><strong>2023 Benchmark</strong>:</p>
+<ul>
+<li>Elite: &lt;1 hour  </li>
+<li>Low: &gt;6 months</li>
+</ul>
+<h3 id="2-deployment-frequency">2. Deployment Frequency</h3>
+<p><strong>Definition</strong>: How often your team deploys code to production.</p>
+<p>This measures how continuously you can deliver value. Frequent deploys typically correlate with small batch sizes, less risk, and healthier teams.</p>
+<ul>
+<li><strong>What to track</strong>: Daily or weekly prod/staging deployments per team</li>
+<li><strong>Why it matters</strong>: High deployment frequency enables fast fixes, feature flags, and continuous validation</li>
+</ul>
+<p><strong>2023 Benchmark</strong>:</p>
+<ul>
+<li>Elite: Multiple times per day  </li>
+<li>Low: Fewer than once every 6 months</li>
+</ul>
+<h3 id="3-change-failure-rate">3. Change Failure Rate</h3>
+<p><strong>Definition</strong>: The percentage of deployments causing degraded service, bugs, or rollbacks.</p>
+<p>This represents the <strong>cost of change</strong>. DORA teams emphasize failure rate as a critical counterbalance to deployment speed.</p>
+<ul>
+<li><strong>What to track</strong>: Failed deployments / total deployments</li>
+<li><strong>Why it matters</strong>: High rates indicate poor test quality, integration issues, or insufficient validation</li>
+</ul>
+<p><strong>2023 Benchmark</strong>:</p>
+<ul>
+<li>Elite: 0–15%  </li>
+<li>Low: 46–60%</li>
+</ul>
+<h3 id="4-mean-time-to-recovery-mttr">4. Mean Time to Recovery (MTTR)</h3>
+<p><strong>Definition</strong>: Time from incident detection to full restoration of service.</p>
+<p>Failures happen. What matters is how quickly you can detect, diagnose, and recover.</p>
+<ul>
+<li><strong>What to track</strong>: Incident start to incident resolution</li>
+<li><strong>Why it matters</strong>: Fast MTTR builds trust in your system and your team</li>
+</ul>
+<p><strong>2023 Benchmark</strong>:</p>
+<ul>
+<li>Elite: &lt;1 hour  </li>
+<li>Low: &gt;6 months</li>
+</ul>
+<h3 id="5-reliability">5. Reliability</h3>
+<p><strong>Definition</strong>: The degree to which your system meets operational expectations (uptime, latency, etc.).</p>
+<p>Added in recent years, <strong>reliability</strong> reflects customer-facing system health, not just internal delivery metrics.</p>
+<ul>
+<li><strong>What to track</strong>: SLAs, SLOs, incident frequency, alert fatigue</li>
+<li><strong>Why it matters</strong>: A fast pipeline is meaningless if your system is down or unstable</li>
+</ul>
+<hr />
+<h2 id="summary-of-dora-2023-core-metrics"><a href="#summary-of-dora-2023-core-metrics" class="anchor" aria-label="Permalink to Summary of DORA 2023 Core Metrics"><span aria-hidden="true">#</span></a>Summary of DORA 2023 Core Metrics</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Definition</th>
+<th>What to Track</th>
+<th>Elite Benchmark</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lead Time for Changes</td>
+<td>Time from commit to production</td>
+<td>PR open to prod deploy</td>
+<td>&lt; 1 hour</td>
+</tr>
+<tr>
+<td>Deployment Frequency</td>
+<td>How often code is deployed to prod</td>
+<td>Prod deploys per day/week</td>
+<td>Multiple times per day</td>
+</tr>
+<tr>
+<td>Change Failure Rate</td>
+<td>% of deployments causing incidents</td>
+<td>Failed/rolled-back deployments</td>
+<td>0–15%</td>
+</tr>
+<tr>
+<td>Mean Time to Recovery</td>
+<td>Time to restore service after failure</td>
+<td>Time from incident to resolution</td>
+<td>&lt; 1 hour</td>
+</tr>
+<tr>
+<td>Reliability</td>
+<td>System’s ability to meet uptime and performance expectations</td>
+<td>SLOs, uptime, incident rate</td>
+<td>SLO-compliant &amp; stable</td>
+</tr>
+</tbody></table>
+<h2 id="beyond-dora-metrics-that-capture-developer-experience"><a href="#beyond-dora-metrics-that-capture-developer-experience" class="anchor" aria-label="Permalink to Beyond DORA: Metrics That Capture Developer Experience"><span aria-hidden="true">#</span></a>Beyond DORA: Metrics That Capture Developer Experience</h2>
+<p>While DORA gives us delivery health, it doesn’t tell the whole story. Developer Experience (DevEx) has emerged as a critical success factor—and these supporting metrics help illuminate it.</p>
+<h3 id="6-build-time">6. Build Time</h3>
+<p><strong>Definition</strong>: Time to compile, test, and package a change.</p>
+<p>While not in DORA, build time directly affects lead time and developer flow. Long builds waste time, reduce confidence in the CI system, and lead to risky batch commits.</p>
+<ul>
+<li><strong>What to track</strong>: CI job duration (cold and hot builds)</li>
+<li><strong>Why it matters</strong>: Developers won’t iterate quickly if builds punish them for trying</li>
+</ul>
+<p><strong>Tip</strong>: Watch for variance—flaky builds are worse than slow ones.</p>
+<hr />
+<h3 id="7-queue-time">7. Queue Time</h3>
+<p><strong>Definition</strong>: Time a CI/CD job waits before it starts executing.</p>
+<p>This is the <strong>invisible bottleneck</strong> in scaling engineering teams. When everyone’s building at once, even the best pipelines slow down.</p>
+<ul>
+<li><strong>What to track</strong>: Time from job submission to execution start</li>
+<li><strong>Why it matters</strong>: Queue time reflects infrastructure limits and resource contention</li>
+</ul>
+<p><strong>Insight</strong>: DORA emphasizes speed, but speed can’t happen when runners are exhausted.</p>
+<hr />
+<h3 id="8-frequency-of-broken-main">8. Frequency of Broken Main</h3>
+<p><strong>Definition</strong>: How often the main branch is in a non-deployable state.</p>
+<p>This is a culture and process smell. A consistently broken main branch means poor test coverage, weak gating, or rushed reviews.</p>
+<ul>
+<li><strong>What to track</strong>: % of time main is red / incident count from merges</li>
+<li><strong>Why it matters</strong>: Main should be sacred. If you can’t trust it, everything slows down.</li>
+</ul>
+<p><strong>Actionable Tip</strong>: Set up merge protection, fast revert paths, and daily "green checks".</p>
+<hr />
+<h3 id="9-engineering-overhead">9. Engineering Overhead</h3>
+<p><strong>Definition</strong>: Time engineers spend on infra, CI tooling, and environment management instead of feature development.</p>
+<p>This metric ties directly to <strong>platform maturity</strong> and <strong>DevEx quality</strong>—themes DORA 2023 heavily emphasizes.</p>
+<ul>
+<li><strong>What to track</strong>: % of sprint hours spent on pipeline bugs, test flakiness, tooling fixes</li>
+<li><strong>Why it matters</strong>: Engineers drowning in overhead are engineers not shipping value</li>
+</ul>
+<p><strong>How to measure</strong>: Use retros, dev satisfaction surveys, or tag internal tickets. Patterns emerge quickly.</p>
+<hr />
+<h2 id="closing-thoughts-dora-devex-is-the-future"><a href="#closing-thoughts-dora-devex-is-the-future" class="anchor" aria-label="Permalink to Closing Thoughts: DORA + DevEx Is the Future"><span aria-hidden="true">#</span></a>Closing Thoughts: DORA + DevEx Is the Future</h2>
+<p>DORA’s metrics provide a science-backed foundation for measuring delivery performance. But they’re not the end of the story.</p>
+<p>In 2023, DORA explicitly emphasized:</p>
+<ul>
+<li><strong>Developer Experience (DevEx)</strong></li>
+<li><strong>Platform engineering</strong></li>
+<li><strong>Psychological safety</strong></li>
+<li><strong>Sustainable delivery culture</strong></li>
+</ul>
+<p>To build elite teams, you must <strong>measure what matters and remove what hurts</strong>. That includes invisible friction: long waits, flaky builds, overloaded tools, and broken feedback loops.</p>
+<p>Your goal isn’t just faster code—it’s a <strong>system that enables developers to move confidently, safely, and joyfully</strong>.</p>
+<p>That’s real velocity.</p>
+<hr />
+<p><strong>References</strong>:</p>
+<ul>
+<li><a href="https://cloud.google.com/devops/state-of-devops">2023 State of DevOps Report – DORA</a></li>
+<li><em>Accelerate: The Science of Lean Software and DevOps</em> by Forsgren, Humble, and Kim</li>
+</ul>
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L2",null,{"post":{"title":"Rethinking Delivery Performance: Lessons from DORA 2023 and Developer Experience","slug":"engineering-metrics","descriptionShort":"DORA 2023 isn't just speed — it's reliability, feedback loops, and DevEx. The five core metrics plus supporting indicators that surface CI/CD friction.","body":"$3","publishDate":"2025-05-12","tags":["Engineering Management","Developer Tools"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"bodyHtml":"$4","tocHeadings":[{"text":"The Core Five: DORA 2023 Metrics","slug":"the-core-five-dora-2023-metrics"},{"text":"Summary of DORA 2023 Core Metrics","slug":"summary-of-dora-2023-core-metrics"},{"text":"Beyond DORA: Metrics That Capture Developer Experience","slug":"beyond-dora-metrics-that-capture-developer-experience"},{"text":"Closing Thoughts: DORA + DevEx Is the Future","slug":"closing-thoughts-dora-devex-is-the-future"}],"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}]}]}],["$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"2TUr_FAMlX7b-lYd9xV1R"}
+5:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next"}]
+6:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

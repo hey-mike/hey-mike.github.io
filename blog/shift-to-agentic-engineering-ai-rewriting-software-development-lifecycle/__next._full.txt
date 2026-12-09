@@ -1,33 +1,38 @@
 1:"$Sreact.fragment"
-2:I[1723,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],"default"]
-3:I[9880,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],"default"]
-4:I[2600,[],""]
-5:I[9336,["609","static/chunks/609-07361f89bf3924a3.js","39","static/chunks/app/error-3d075c70b2017f2c.js"],"default"]
-6:I[4270,[],""]
-7:I[4774,["609","static/chunks/609-07361f89bf3924a3.js","482","static/chunks/app/blog/not-found-a57539b2ba25c105.js"],"default"]
-8:I[3444,["609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","175","static/chunks/175-16349c3e79daad87.js","177","static/chunks/app/layout-f334653dd7b409ab.js"],""]
-d:I[1572,[],"default",1]
+2:I[6048,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],"default"]
+3:I[4600,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],"default"]
+4:I[2849,[],""]
+5:I[9516,["980","static/chunks/980-2d3821e149201c08.js","39","static/chunks/app/error-cc71c515eb51d4b5.js"],"default"]
+6:"$Sreact.view_transition"
+7:I[7589,[],""]
+8:I[1416,["980","static/chunks/980-2d3821e149201c08.js","482","static/chunks/app/blog/not-found-41f2cb5a0281e079.js"],"default"]
+9:I[817,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-82fa714e150cc7ca.js"],""]
+12:I[5491,[],"default",1]
 :HL["/_next/static/media/26d0ba92e140f0dc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/84adbee2f2a7cb50-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/8edf6d3506a17285-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/f253e3971ffdd77a.css","style"]
+:HL["/_next/static/css/993a02eb728040af.css","style"]
 :HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
-0:{"P":null,"c":["","blog","shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f253e3971ffdd77a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":["$","body",null,{"className":"__variable_3d9088 __variable_ae90cc font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L2",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L3",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L4",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[],"template":["$","div",null,{"className":"content-layer animate-fadeIn","children":["$","$L6",null,{}]}],"templateStyles":[],"templateScripts":[],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$L7",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L8",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"Article not found."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The article you're looking for doesn't exist, is draft content, or has been moved."}],["$","p",null,{"children":"The main blog index has all essays sorted by publication date."}]]}],["$","$L7",null,{"href":"/blog","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Return to Blog"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["$L9",{"children":["$La",{},null,false,null]},null,false,"$@b"]},null,false,"$@b"]},null,false,null],"$Lc",false]],"m":"$undefined","G":["$d",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"HVbYNDgLUuTrI-wpNxbGy"}
-f:I[1013,[],"OutletBoundary"]
-10:"$Sreact.suspense"
-13:I[1013,[],"ViewportBoundary"]
-15:I[1013,[],"MetadataBoundary"]
-9:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-a:["$","$1","c",{"children":["$Le",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}]
-12:[]
-b:"$W12"
-c:["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","div",null,{"hidden":true,"children":["$","$L15",null,{"children":["$","$10",null,{"name":"Next.Metadata","children":"$L16"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-17:I[9616,[],"IconMark"]
-11:null
-16:[["$","title","0",{"children":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle | Michael Luo"}],["$","meta","1",{"name":"description","content":"Agentic engineering is not vibe coding. It's a disciplined SDLC: context files, plan-first workflows, worktrees, quality gates, and MCP governance."}],["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}],["$","meta","3",{"name":"build-sha","content":"2afe1f9ba2055c83734cce19566bd90dc145209c"}],["$","meta","4",{"name":"build-version","content":"0.2.10"}],["$","meta","5",{"property":"og:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","6",{"property":"og:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","9",{"property":"og:image:width","content":"1659"}],["$","meta","10",{"property":"og:image:height","content":"948"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","14",{"name":"twitter:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","15",{"name":"twitter:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","16",{"name":"twitter:image:width","content":"1659"}],["$","meta","17",{"name":"twitter:image:height","content":"948"}],["$","link","18",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}],["$","$L17","19",{}]]
-18:I[4853,["194","static/chunks/fb883f02-76cf4329effb52e9.js","609","static/chunks/609-07361f89bf3924a3.js","333","static/chunks/333-0956ecb5f042d86b.js","794","static/chunks/794-2550d3dc332e09f8.js","953","static/chunks/app/blog/%5Bslug%5D/page-9b4e8dc4374ba90b.js"],"default"]
-19:T4020,Software engineering is entering a new phase.
+0:{"P":null,"c":["","blog","shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/993a02eb728040af.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add(\"rail-motion\")}catch(e){}try{var k=[\"home\",\"work\",\"essays\",\"seam\",\"about\",\"contact\"],s=(sessionStorage.getItem(\"rail-trail\")||'').split(' '),t=k.filter(function(i){return s.indexOf(i)>-1});if(t.length)d.setAttribute(\"data-trail\",t.join(' '))}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"html[data-trail~=\"home\"] [data-rail-station=\"home\"],html[data-trail~=\"work\"] [data-rail-station=\"work\"],html[data-trail~=\"essays\"] [data-rail-station=\"essays\"],html[data-trail~=\"seam\"] [data-rail-station=\"seam\"],html[data-trail~=\"about\"] [data-rail-station=\"about\"],html[data-trail~=\"contact\"] [data-rail-station=\"contact\"]{--rail-visited:1}"}}]]}],["$","body",null,{"className":"__variable_3f4a4b __variable_a4d3ee font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L2",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L3",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L4",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[],"template":["$","$6",null,{"enter":"rail-page-in","exit":"rail-page-out","default":"none","children":["$","div",null,{"className":"content-layer","children":["$","$L7",null,{}]}]}],"templateStyles":[],"templateScripts":[],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$L8",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":["$La","$Lb","$Lc","$Ld"]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["$Le",{"children":["$Lf",{},null,false,null]},null,false,"$@10"]},null,false,"$@10"]},null,false,null],"$L11",false]],"m":"$undefined","G":["$12",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2TUr_FAMlX7b-lYd9xV1R"}
+14:I[3060,[],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:I[3060,[],"ViewportBoundary"]
+1a:I[3060,[],"MetadataBoundary"]
+a:["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}]
+b:["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"Article not found."}]
+c:["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The article you're looking for doesn't exist, is draft content, or has been moved."}],["$","p",null,{"children":"The main blog index has all essays sorted by publication date."}]]}]
+d:["$","$L8",null,{"href":"/blog","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Return to Blog"]}]
+e:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L13",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}]
+17:[]
+10:"$W17"
+11:["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1b"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[3349,[],"IconMark"]
+16:null
+1b:[["$","title","0",{"children":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle | Michael Luo"}],["$","meta","1",{"name":"description","content":"Agentic engineering is not vibe coding. It's a disciplined SDLC: context files, plan-first workflows, worktrees, quality gates, and MCP governance."}],["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}],["$","meta","3",{"name":"build-sha","content":"1b62d6dbf3d2ffabcc6af51e080d76cb7391ee20"}],["$","meta","4",{"name":"build-version","content":"0.2.10"}],["$","meta","5",{"property":"og:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","6",{"property":"og:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","9",{"property":"og:image:width","content":"1659"}],["$","meta","10",{"property":"og:image:height","content":"948"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Michael Luo | Strategic Technology Leader"}],["$","meta","14",{"name":"twitter:description","content":"Technology leader based in Sydney: modern platforms, high-performing engineering teams, and AI-assisted ways of working."}],["$","meta","15",{"name":"twitter:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","16",{"name":"twitter:image:width","content":"1659"}],["$","meta","17",{"name":"twitter:image:height","content":"948"}],["$","link","18",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}],["$","$L1c","19",{}]]
+1d:I[5002,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9e15af4eb3e39a0f.js"],"default"]
+1e:T4020,Software engineering is entering a new phase.
 
 For decades, developers have been judged largely by their ability to manually translate requirements into code. The workflow was familiar: understand the problem, design the solution, write the code, run the tests, fix the bugs, open a pull request, and wait for review.
 
@@ -346,4 +351,179 @@ That is the real shift.
 
 Not from human to machine.
 
-From manual coding to agentic engineering.e:["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L18",null,{"post":{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","descriptionShort":"Agentic engineering is not vibe coding. It's a disciplined SDLC: context files, plan-first workflows, worktrees, quality gates, and MCP governance.","body":"$19","publishDate":"2026-05-15","tags":["AI","Software Engineering","Agentic AI","Developer Tools","Technology","Security"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"},{"title":"From Workflows to Agents: The Modern Architecture of Agentic AI","slug":"from-workflows-to-agents-modern-architecture-agentic-ai","publishDate":"2026-05-14"}]}]}]
+From manual coding to agentic engineering.1f:T5039,<p>Software engineering is entering a new phase.</p>
+<p>For decades, developers have been judged largely by their ability to manually translate requirements into code. The workflow was familiar: understand the problem, design the solution, write the code, run the tests, fix the bugs, open a pull request, and wait for review.</p>
+<p>That model is not disappearing, but it is changing fast.</p>
+<p>We are now moving into the era of the <strong>Agentic Software Development Lifecycle</strong>, or <strong>A-SDLC</strong>. In this new model, engineers no longer write every line of code by hand. Instead, they increasingly act as orchestrators, reviewers, system designers, and quality controllers for AI agents that can plan, modify files, run commands, inspect errors, and iterate toward a working solution.</p>
+<p>This is the shift from traditional software development to <strong>agentic engineering</strong>.</p>
+<p>And it is much more serious than "vibe coding".</p>
+<h2 id="from-coding-assistant-to-engineering-agent"><a href="#from-coding-assistant-to-engineering-agent" class="anchor" aria-label="Permalink to From Coding Assistant to Engineering Agent"><span aria-hidden="true">#</span></a>From Coding Assistant to Engineering Agent</h2>
+<p>The first wave of AI coding tools helped developers complete lines of code, generate snippets, and explain unfamiliar syntax. These tools were useful, but they mostly operated as assistants inside a human-led workflow.</p>
+<p>The new generation of tools behaves differently.</p>
+<p>Modern AI coding systems can read large parts of a repository, generate implementation plans, edit multiple files, run tests, inspect logs, self-correct, and produce pull requests. Tools like Cursor, Claude Code, GitHub Copilot, and OpenAI Codex are no longer just autocomplete engines. They are becoming execution environments for software work.</p>
+<p>This changes the role of the engineer.</p>
+<p>The engineer's value is shifting from "Can I write this function?" to "Can I define the right problem, provide the right context, constrain the agent properly, verify the output, and preserve the architecture?"</p>
+<p>In other words, the future engineer is less like a typist and more like a technical director.</p>
+<h2 id="why-agentic-engineering-is-not-vibe-coding"><a href="#why-agentic-engineering-is-not-vibe-coding" class="anchor" aria-label="Permalink to Why Agentic Engineering Is Not Vibe Coding"><span aria-hidden="true">#</span></a>Why Agentic Engineering Is Not Vibe Coding</h2>
+<p>There is a dangerous misunderstanding around AI-assisted development. Some people treat it as a way to loosely describe what they want and accept whatever the model produces.</p>
+<p>That is vibe coding.</p>
+<p>Agentic engineering is different.</p>
+<p>Agentic engineering combines AI execution with disciplined engineering controls. It uses AI to accelerate delivery, but it does not outsource judgment. The human engineer still owns the architecture, the trade-offs, the quality bar, the security posture, and the final decision.</p>
+<p>The difference is simple:</p>
+<p><strong>Vibe coding says:</strong> "Generate something and hope it works."</p>
+<p><strong>Agentic engineering says:</strong> "Explore the codebase, produce a plan, make a controlled change, run deterministic checks, explain the diff, and let a human review the intent and architecture."</p>
+<p>That distinction matters because AI can move fast, but speed without control creates risk.</p>
+<h2 id="the-new-ai-coding-stack"><a href="#the-new-ai-coding-stack" class="anchor" aria-label="Permalink to The New AI Coding Stack"><span aria-hidden="true">#</span></a>The New AI Coding Stack</h2>
+<p>A modern AI-assisted engineering workflow usually involves several categories of tools.</p>
+<p><strong>Cursor</strong> is an AI-first code editor built on the familiar VS Code experience. Its strength is deep repository understanding, multi-file editing, and agentic workflows inside the editor. Features like Composer and Agent Mode allow developers to move from simple autocomplete to broader codebase-level changes.</p>
+<p><strong>Claude Code</strong> takes a more terminal-native approach. It works well for developers who prefer command-line workflows and want an agent that can inspect files, run commands, analyze logs, and iterate in a shell environment.</p>
+<p><strong>GitHub Copilot</strong> is deeply embedded into the GitHub ecosystem. It is useful for code suggestions, pull request assistance, summaries, reviews, and increasingly autonomous development workflows.</p>
+<p><strong>OpenAI Codex</strong> is designed for complex coding tasks where the agent needs to reason through implementation steps, modify code, and interact with developer tooling.</p>
+<p>The important point is not that one tool wins everything. The real skill is knowing which tool to use for which job.</p>
+<p>For example, an editor-native assistant may be ideal for fast iteration inside a familiar codebase. A terminal-first agent may be better for debugging logs, running scripts, and automating repetitive engineering tasks. A GitHub-integrated agent may be better for pull request workflows and code review automation.</p>
+<p>The best engineers will not blindly use one tool. They will build a practical AI engineering system around their workflow.</p>
+<h2 id="context-is-the-new-source-code"><a href="#context-is-the-new-source-code" class="anchor" aria-label="Permalink to Context Is the New Source Code"><span aria-hidden="true">#</span></a>Context Is the New Source Code</h2>
+<p>AI agents are only as good as the context they receive.</p>
+<p>A weak prompt produces weak output. But more importantly, an agent without repository context will guess. It may invent patterns, ignore conventions, duplicate existing logic, or make architectural decisions that do not fit the system.</p>
+<p>This is why context engineering is becoming a core software engineering skill.</p>
+<p>Every serious AI-enabled repository should include clear instruction files. For example: <code>CLAUDE.md</code>, <code>.cursor/rules/*.mdc</code>, and <code>AGENTS.md</code>.</p>
+<p>These files should explain the project structure, coding standards, build commands, test commands, architectural rules, and boundaries the agent must respect.</p>
+<p>But they should not become bloated manuals.</p>
+<p>A common mistake is to dump too much information into these files. Long, vague instruction documents are easy for agents to partially ignore. The better approach is to keep them short, specific, and operational.</p>
+<p>Good context tells the agent:</p>
+<pre><code>Use pnpm, not npm.
+Run pnpm test before completing a task.
+Do not modify generated files.
+Use the existing service/repository pattern.
+Do not introduce new dependencies without approval.
+Authentication logic lives in src/auth.
+</code></pre>
+<p>This kind of context reduces guesswork.</p>
+<p>Explicit file references also matter. Instead of asking an agent to "fix the auth issue," a stronger prompt might say:</p>
+<pre><code>Review src/auth/session.ts and src/middleware/auth.ts.
+The bug is that expired sessions are not being rejected consistently.
+Create a plan first. Do not edit files until the plan is approved.
+</code></pre>
+<p>This is how engineers move from casual prompting to controlled agentic execution.</p>
+<h2 id="parallel-ai-development-with-git-worktrees"><a href="#parallel-ai-development-with-git-worktrees" class="anchor" aria-label="Permalink to Parallel AI Development with Git Worktrees"><span aria-hidden="true">#</span></a>Parallel AI Development with Git Worktrees</h2>
+<p>One of the most powerful patterns in agentic engineering is parallel execution.</p>
+<p>AI agents can work on multiple tasks at the same time, but running multiple agents in the same repository can create chaos. They may overwrite each other's changes, compete for Git locks, or operate against stale code.</p>
+<p>Git worktrees solve this problem elegantly.</p>
+<p>A Git worktree lets you create multiple working directories from the same repository, each on its own branch, while sharing the same underlying Git database.</p>
+<p>For example:</p>
+<pre><code class="language-bash">git worktree add ../project-ai-auth feature/auth-refactor
+git worktree add ../project-ai-tests feature/add-auth-tests
+</code></pre>
+<p>Now one agent can work on the authentication refactor while another generates tests, and you can continue working in the main directory.</p>
+<p>This creates a clean operating model: one task, one branch, one isolated workspace.</p>
+<p>When the agent finishes, you review the diff, run the quality gates, and decide whether to merge.</p>
+<p>This is where agentic engineering starts to look less like "AI help" and more like an engineering production system.</p>
+<h2 id="planning-before-execution"><a href="#planning-before-execution" class="anchor" aria-label="Permalink to Planning Before Execution"><span aria-hidden="true">#</span></a>Planning Before Execution</h2>
+<p>One of the most important habits when working with AI agents is to separate planning from implementation.</p>
+<p>Do not let the agent immediately edit files on complex tasks.</p>
+<p>Ask it to explore first.</p>
+<p>A strong workflow looks like this:</p>
+<pre><code>First, inspect the relevant files and produce an implementation plan.
+Do not modify any files yet.
+Include:
+1. The files you think need to change
+2. The reason for each change
+3. The risks
+4. The tests you will run
+</code></pre>
+<p>This simple step catches many problems early. It allows the human engineer to validate whether the agent understands the system before it starts making changes.</p>
+<p>The goal is not to create a perfect plan. The goal is to create enough shared understanding to prevent the agent from solving the wrong problem.</p>
+<p>A good rule is the 80/20 planning principle: define enough direction to capture most of the value, but leave room for discovery during implementation.</p>
+<h2 id="ai-assisted-test-driven-development"><a href="#ai-assisted-test-driven-development" class="anchor" aria-label="Permalink to AI-Assisted Test-Driven Development"><span aria-hidden="true">#</span></a>AI-Assisted Test-Driven Development</h2>
+<p>Testing is one of the best use cases for AI agents.</p>
+<p>Instead of asking an agent to "fix this bug," ask it to first write a failing test that reproduces the bug. Then let the agent run the test, inspect the failure, change the implementation, and rerun the test until it passes.</p>
+<p>This turns the AI from a code generator into a feedback-driven problem solver.</p>
+<p>A useful prompt might be:</p>
+<pre><code>Write a failing unit test that reproduces this bug.
+Run the test and confirm it fails for the expected reason.
+Then update the implementation until the test passes.
+Do not change the test simply to make it pass.
+Limit yourself to three fix attempts.
+</code></pre>
+<p>That final instruction matters.</p>
+<p>AI agents can enter unproductive retry loops. They may keep changing code without improving the solution, burning time, credits, and context. Bounded retries force discipline.</p>
+<h2 id="human-review-must-move-up-the-stack"><a href="#human-review-must-move-up-the-stack" class="anchor" aria-label="Permalink to Human Review Must Move Up the Stack"><span aria-hidden="true">#</span></a>Human Review Must Move Up the Stack</h2>
+<p>AI-generated code still needs review, but the nature of review changes.</p>
+<p>If engineers review every AI-generated line manually, they lose much of the productivity gain. But if they stop reviewing carefully, they introduce risk.</p>
+<p>The answer is to move human review up the stack.</p>
+<p>Humans should focus on:</p>
+<ul>
+<li>Whether the solution matches the intent</li>
+<li>Whether the architecture is still clean</li>
+<li>Whether the change adds unnecessary complexity</li>
+<li>Whether the agent violated system boundaries</li>
+<li>Whether the tests prove the right behavior</li>
+<li>Whether the security model is preserved</li>
+</ul>
+<p>AI can help with low-level review, but it should not be the only reviewer. An AI reviewing AI-generated code is still probabilistic. It may miss subtle issues, especially when the code appears plausible.</p>
+<p>The human reviewer's job becomes less about syntax and more about judgment.</p>
+<h2 id="deterministic-quality-gates-are-non-negotiable"><a href="#deterministic-quality-gates-are-non-negotiable" class="anchor" aria-label="Permalink to Deterministic Quality Gates Are Non-Negotiable"><span aria-hidden="true">#</span></a>Deterministic Quality Gates Are Non-Negotiable</h2>
+<p>The most important principle in agentic engineering is this:</p>
+<p><strong>AI can generate code, but deterministic systems must decide whether the code is acceptable.</strong></p>
+<p>That means every serious AI-assisted workflow needs hard quality gates: linting, formatting, type checking, unit tests, integration tests, static analysis, security scanning, dependency checks, coverage thresholds, and build verification.</p>
+<p>These should not be optional suggestions. They should be automated pass/fail gates in CI.</p>
+<p>This is how teams prevent AI-generated mistakes from scaling across a codebase.</p>
+<p>AI is probabilistic. Your quality gates should be deterministic.</p>
+<h2 id="sandboxing-and-permission-control"><a href="#sandboxing-and-permission-control" class="anchor" aria-label="Permalink to Sandboxing and Permission Control"><span aria-hidden="true">#</span></a>Sandboxing and Permission Control</h2>
+<p>As AI agents gain the ability to run commands, access files, call tools, and connect to external systems, permission control becomes critical.</p>
+<p>A coding agent should not have unlimited access to your machine, secrets, production systems, or internal tools.</p>
+<p>Sandboxing helps limit blast radius.</p>
+<p>For example, an agent should not be able to modify <code>.env</code> files, delete Git history, push directly to protected branches, or call external services without approval.</p>
+<p>This can be enforced through workspace-level sandboxing, restricted terminal permissions, blocked file paths, pre-edit and post-edit hooks, pre-tool-use approvals, network restrictions, and allowlisted commands.</p>
+<p>The safest agentic workflows treat the AI like a powerful but junior automation worker: useful, fast, and capable, but not trusted with unrestricted production access.</p>
+<h2 id="mcp-governance-the-next-risk-frontier"><a href="#mcp-governance-the-next-risk-frontier" class="anchor" aria-label="Permalink to MCP Governance: The Next Risk Frontier"><span aria-hidden="true">#</span></a>MCP Governance: The Next Risk Frontier</h2>
+<p>The Model Context Protocol, or MCP, is becoming an important part of agentic engineering because it allows AI agents to connect to external tools and systems such as databases, Slack, Jira, GitHub, documentation platforms, and internal APIs.</p>
+<p>This is powerful.</p>
+<p>It is also risky.</p>
+<p>Once an agent can call tools, the question is no longer only "Can it write code?" The question becomes "What systems can it affect?"</p>
+<p>An agent connected to Jira might update tickets. An agent connected to Slack might send messages. An agent connected to a database might read sensitive data. An agent connected to cloud infrastructure might trigger operational changes.</p>
+<p>This means teams need MCP governance.</p>
+<p>At minimum, organizations should define which MCP servers are allowed, which tools each agent can call, what data each tool exposes, which actions require human approval, how tool calls are logged, how secrets are protected, and what the blast radius is if the agent behaves incorrectly.</p>
+<p>An MCP gateway or approval layer can help inspect and control tool usage before actions execute.</p>
+<p>Agentic engineering is not just about productivity. It is also about governance.</p>
+<h2 id="documentation-from-reality"><a href="#documentation-from-reality" class="anchor" aria-label="Permalink to Documentation from Reality"><span aria-hidden="true">#</span></a>Documentation from Reality</h2>
+<p>Documentation is another area where AI agents can create immediate value.</p>
+<p>But the best use of AI is not to generate generic documentation from imagination. The best use is to generate documentation from the actual codebase.</p>
+<p>A strong prompt might be:</p>
+<pre><code>Explore the current implementation of the authentication flow.
+Generate a concise README that explains the real flow, key files, extension points, and local testing steps.
+Do not invent behavior that is not present in the code.
+</code></pre>
+<p>This creates documentation grounded in reality.</p>
+<p>Teams can also use hooks to update documentation when relevant code changes. For example, when API routes change, an agent can be triggered to update API documentation as part of the pull request workflow.</p>
+<p>This makes documentation less of a stale artifact and more of a living part of the system.</p>
+<h2 id="the-new-engineering-operating-model"><a href="#the-new-engineering-operating-model" class="anchor" aria-label="Permalink to The New Engineering Operating Model"><span aria-hidden="true">#</span></a>The New Engineering Operating Model</h2>
+<p>Agentic engineering changes the operating model of software delivery.</p>
+<p>The traditional model looked like this:</p>
+<p>Human writes code → Human runs tests → Human opens PR → Human reviews code → CI validates → Code merges</p>
+<p>The agentic model looks more like this:</p>
+<p>Human defines intent → Agent explores codebase → Agent creates plan → Human approves direction → Agent implements in isolated worktree → Agent runs tests and self-corrects → Deterministic gates validate → AI assists with PR summary and review → Human reviews architecture and intent → Code merges</p>
+<p>This is a more scalable model because it separates execution from judgment.</p>
+<p>AI accelerates execution. Humans preserve judgment.</p>
+<h2 id="what-engineering-leaders-should-do-now"><a href="#what-engineering-leaders-should-do-now" class="anchor" aria-label="Permalink to What Engineering Leaders Should Do Now"><span aria-hidden="true">#</span></a>What Engineering Leaders Should Do Now</h2>
+<p>For engineering leaders, the question is no longer whether developers will use AI coding tools. They already are.</p>
+<p>The better question is whether the organization has a safe and effective operating model for it.</p>
+<p>A practical adoption roadmap could look like this:</p>
+<p>First, standardize repository context. Add clear <code>AGENTS.md</code>, <code>CLAUDE.md</code>, or Cursor rules that define how AI tools should operate in the codebase.</p>
+<p>Second, introduce AI-safe workflows. Encourage plan-first execution, isolated branches, Git worktrees, and bounded retry loops.</p>
+<p>Third, strengthen quality gates. Make linting, tests, type checks, and security scanning non-negotiable.</p>
+<p>Fourth, define permission boundaries. Decide what agents can edit, what commands they can run, and what systems they can access.</p>
+<p>Fifth, train engineers on review discipline. The goal is not to accept AI output faster. The goal is to review it at the right level.</p>
+<p>Finally, measure the impact. Track cycle time, defect rates, review load, test coverage, escaped bugs, and developer satisfaction.</p>
+<p>The winning teams will not be the ones that simply "use AI more." They will be the ones that redesign their engineering system around AI while keeping quality, security, and architecture under control.</p>
+<h2 id="final-thought"><a href="#final-thought" class="anchor" aria-label="Permalink to Final Thought"><span aria-hidden="true">#</span></a>Final Thought</h2>
+<p>Agentic engineering is not the end of software engineering.</p>
+<p>It is the next abstraction layer.</p>
+<p>Just as high-level languages abstracted away manual memory management for many developers, and cloud platforms abstracted away large parts of infrastructure management, AI agents are beginning to abstract away parts of implementation execution.</p>
+<p>But abstraction does not remove responsibility.</p>
+<p>The engineer still owns the system.</p>
+<p>The future belongs to engineers who can combine architectural thinking, product judgment, automation discipline, and AI orchestration. They will not simply code faster. They will design better engineering systems.</p>
+<p>That is the real shift.</p>
+<p>Not from human to machine.</p>
+<p>From manual coding to agentic engineering.</p>
+13:["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L1d",null,{"post":{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","descriptionShort":"Agentic engineering is not vibe coding. It's a disciplined SDLC: context files, plan-first workflows, worktrees, quality gates, and MCP governance.","body":"$1e","publishDate":"2026-05-15","tags":["AI","Software Engineering","Agentic AI","Developer Tools","Technology","Security"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"bodyHtml":"$1f","tocHeadings":[{"text":"From Coding Assistant to Engineering Agent","slug":"from-coding-assistant-to-engineering-agent"},{"text":"Why Agentic Engineering Is Not Vibe Coding","slug":"why-agentic-engineering-is-not-vibe-coding"},{"text":"The New AI Coding Stack","slug":"the-new-ai-coding-stack"},{"text":"Context Is the New Source Code","slug":"context-is-the-new-source-code"},{"text":"Parallel AI Development with Git Worktrees","slug":"parallel-ai-development-with-git-worktrees"},{"text":"Planning Before Execution","slug":"planning-before-execution"},{"text":"AI-Assisted Test-Driven Development","slug":"ai-assisted-test-driven-development"},{"text":"Human Review Must Move Up the Stack","slug":"human-review-must-move-up-the-stack"},{"text":"Deterministic Quality Gates Are Non-Negotiable","slug":"deterministic-quality-gates-are-non-negotiable"},{"text":"Sandboxing and Permission Control","slug":"sandboxing-and-permission-control"},{"text":"MCP Governance: The Next Risk Frontier","slug":"mcp-governance-the-next-risk-frontier"},{"text":"Documentation from Reality","slug":"documentation-from-reality"},{"text":"The New Engineering Operating Model","slug":"the-new-engineering-operating-model"},{"text":"What Engineering Leaders Should Do Now","slug":"what-engineering-leaders-should-do-now"},{"text":"Final Thought","slug":"final-thought"}],"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"},{"title":"From Workflows to Agents: The Modern Architecture of Agentic AI","slug":"from-workflows-to-agents-modern-architecture-agentic-ai","publishDate":"2026-05-14"}]}]}]
