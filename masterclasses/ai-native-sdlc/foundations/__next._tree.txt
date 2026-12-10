@@ -5,4 +5,4 @@
 :HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
 :HL["/_next/static/css/875f0f26f23564e2.css","style"]
 :HL["/_next/static/css/971768a98b089f3b.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"masterclasses","param":null,"prefetchHints":0,"slots":{"children":{"name":"path","param":{"type":"oc","key":"ai-native-sdlc/foundations","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"XIwZMA_sbWpZYNcTtk77l"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"masterclasses","param":null,"prefetchHints":0,"slots":{"children":{"name":"path","param":{"type":"oc","key":"ai-native-sdlc/foundations","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"7ykzoSKKjT60xtgsY5IYr"}

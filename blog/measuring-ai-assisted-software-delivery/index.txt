@@ -1,0 +1,698 @@
+1:"$Sreact.fragment"
+2:I[6048,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-0182bec76cd5dfab.js"],"default"]
+3:I[4600,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-0182bec76cd5dfab.js"],"default"]
+4:I[2849,[],""]
+5:I[9516,["980","static/chunks/980-2d3821e149201c08.js","39","static/chunks/app/error-cc71c515eb51d4b5.js"],"default"]
+6:"$Sreact.view_transition"
+7:I[7589,[],""]
+8:I[1416,["980","static/chunks/980-2d3821e149201c08.js","482","static/chunks/app/blog/not-found-41f2cb5a0281e079.js"],"default"]
+9:I[817,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","908","static/chunks/908-15b750ae36c7c280.js","177","static/chunks/app/layout-0182bec76cd5dfab.js"],""]
+12:I[5491,[],"default",1]
+:HL["/_next/static/media/26d0ba92e140f0dc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/84adbee2f2a7cb50-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8edf6d3506a17285-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/9d462b4db8fc579c.css","style"]
+:HL["/_next/static/css/17faa5d2b750d9e3.css","style"]
+:HL["/_next/static/css/875f0f26f23564e2.css","style"]
+0:{"P":null,"c":["","blog","measuring-ai-assisted-software-delivery",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","measuring-ai-assisted-software-delivery","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9d462b4db8fc579c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add(\"rail-motion\")}catch(e){}try{var k=[\"home\",\"work\",\"essays\",\"seam\",\"learn\",\"about\",\"contact\"],s=(sessionStorage.getItem(\"rail-trail\")||'').split(' '),t=k.filter(function(i){return s.indexOf(i)>-1});if(t.length)d.setAttribute(\"data-trail\",t.join(' '))}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"html[data-trail~=\"home\"] [data-rail-station=\"home\"],html[data-trail~=\"work\"] [data-rail-station=\"work\"],html[data-trail~=\"essays\"] [data-rail-station=\"essays\"],html[data-trail~=\"seam\"] [data-rail-station=\"seam\"],html[data-trail~=\"learn\"] [data-rail-station=\"learn\"],html[data-trail~=\"about\"] [data-rail-station=\"about\"],html[data-trail~=\"contact\"] [data-rail-station=\"contact\"]{--rail-visited:1}"}}]]}],["$","body",null,{"className":"__variable_3f4a4b __variable_a4d3ee font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L2",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L3",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L4",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[],"template":["$","$6",null,{"enter":"rail-page-in","exit":"rail-page-out","default":"none","children":["$","div",null,{"className":"content-layer","children":["$","$L7",null,{}]}]}],"templateStyles":[],"templateScripts":[],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$L8",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":["$La","$Lb","$Lc","$Ld"]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["$Le",{"children":["$Lf",{},null,false,null]},null,false,"$@10"]},null,false,"$@10"]},null,false,null],"$L11",false]],"m":"$undefined","G":["$12",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7ykzoSKKjT60xtgsY5IYr"}
+14:I[3060,[],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:I[3060,[],"ViewportBoundary"]
+1a:I[3060,[],"MetadataBoundary"]
+a:["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}]
+b:["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"Article not found."}]
+c:["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The article you're looking for doesn't exist, is draft content, or has been moved."}],["$","p",null,{"children":"The main blog index has all essays sorted by publication date."}]]}]
+d:["$","$L8",null,{"href":"/blog","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Return to Blog"]}]
+e:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L13",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17faa5d2b750d9e3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/875f0f26f23564e2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}]
+17:[]
+10:"$W17"
+11:["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1b"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[3349,[],"IconMark"]
+16:null
+1b:[["$","title","0",{"children":"AI Is Making Coding Faster. Is It Making Software Delivery Better? | Michael Luo"}],["$","meta","1",{"name":"description","content":"A proposed framework for measuring AI-assisted engineering productivity, delivery performance, quality and economic value."}],["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}],["$","meta","3",{"name":"build-sha","content":"de1e097de8d5141b274daded16d48c27ffd9e4fa"}],["$","meta","4",{"name":"build-version","content":"0.2.10"}],["$","link","5",{"rel":"canonical","href":"https://michael-luo.com/blog/measuring-ai-assisted-software-delivery/"}],["$","meta","6",{"property":"og:title","content":"AI Is Making Coding Faster. Is It Making Software Delivery Better?"}],["$","meta","7",{"property":"og:description","content":"A proposed framework for measuring AI-assisted engineering productivity, delivery performance, quality and economic value."}],["$","meta","8",{"property":"og:url","content":"https://michael-luo.com/blog/measuring-ai-assisted-software-delivery/"}],["$","meta","9",{"property":"og:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","10",{"property":"og:image:width","content":"1659"}],["$","meta","11",{"property":"og:image:height","content":"948"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"property":"article:published_time","content":"2026-12-10"}],["$","meta","14",{"property":"article:author","content":"Michael Luo"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"AI Is Making Coding Faster. Is It Making Software Delivery Better?"}],["$","meta","17",{"name":"twitter:description","content":"A proposed framework for measuring AI-assisted engineering productivity, delivery performance, quality and economic value."}],["$","meta","18",{"name":"twitter:image","content":"https://michael-luo.com/og-image.png"}],["$","meta","19",{"name":"twitter:image:width","content":"1659"}],["$","meta","20",{"name":"twitter:image:height","content":"948"}],["$","link","21",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}],["$","$L1c","22",{}]]
+1d:I[5002,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9d23d5c875c0a437.js"],"default"]
+1e:T81b2,# AI Is Making Coding Faster. Is It Making Software Delivery Better?
+
+*Rethinking engineering productivity, delivery performance and business value in the age of artificial intelligence.*
+
+## Introduction: Are we measuring the right thing?
+
+Artificial intelligence is changing how software is built, and what organisations need to measure.
+
+For some tasks, activities that once required hours of engineering effort can now be completed in minutes. AI assistants generate implementations, write tests, investigate defects, explain unfamiliar codebases and automate repetitive engineering tasks. Autonomous agents can carry out extended development workflows, coordinating tools and checking their outputs against the verification criteria they have been given.
+
+For technology leaders, this creates a substantial opportunity and a difficult measurement question:
+
+**If AI is making software development faster, why should we assume it is making software delivery better?**
+
+There is a fundamental distinction between producing software and delivering value through software. The former concerns implementation; the latter involves understanding customer needs, making architectural decisions, validating behaviour, managing risk, deploying reliably and achieving meaningful business outcomes.
+
+AI can reduce the cost of certain engineering activities. Accelerating those activities does not automatically improve the performance of the entire delivery system.
+
+As organisations invest increasingly significant amounts in AI platforms, coding assistants and autonomous agents, their measurement frameworks must evolve accordingly.
+
+The objective should not be to maximise AI adoption or code generation. It should be to maximise the organisation's capacity to deliver trustworthy business value.
+
+## 1. The AI productivity illusion
+
+Imagine two engineering teams.
+
+The first team introduces AI coding assistants and reports that engineers are generating three times more code than before. Pull request activity increases, implementation time decreases and developers report significant productivity improvements.
+
+The second team generates less code but delivers more customer-facing improvements, reduces production incidents and lowers the cost of maintaining its systems.
+
+Which team is more productive?
+
+The answer becomes obvious when we focus on outcomes rather than activity.
+
+Software engineering has historically struggled with productivity measurement. Lines of code, commit frequency, ticket completion and story points have all been used as proxies for performance, despite their limitations.
+
+AI makes these proxies even less reliable.
+
+When generating hundreds of lines of code becomes almost effortless, the volume of code produced tells us increasingly little about the value created. More code can introduce unnecessary abstractions, increase architectural complexity and expand the long-term maintenance burden.
+
+The SPACE framework, introduced by Forsgren and colleagues in 2021, established that developer productivity cannot be represented adequately by a single metric. It encompasses satisfaction and well-being, performance, activity, communication and collaboration, and efficiency and flow. [1]
+
+AI strengthens the case for this multidimensional perspective.
+
+The emerging danger is that organisations mistake visible increases in engineering activity for genuine increases in organisational capability.
+
+A team can become exceptionally efficient at producing work that should never have been undertaken.
+
+## 2. What the research actually tells us
+
+Empirical research on AI-assisted software development presents a more complicated picture than the widespread assumption that AI universally improves productivity.
+
+A study published online in *Management Science* on 27 February 2026 combined three randomised field experiments involving 4,867 developers across Microsoft, Accenture and another Fortune 100 organisation. The pooled estimate was 26.08% more completed tasks among developers using the AI coding assistant, with substantial uncertainty (standard error 10.3 percentage points). Results varied across the experiments, and less experienced developers had higher adoption and greater productivity gains. This measured task completion, not business value or the full delivery lifecycle. [2]
+
+However, research published by METR in July 2025 found a different result.
+
+In a randomised experiment involving 16 experienced open-source developers completing 246 tasks in familiar, mature repositories, access to early-2025 AI tools increased task completion time by 19%. The reported confidence interval ranged from 2% to 39% longer. [3, 4]
+
+Perhaps more importantly, developers still believed that AI had made them approximately 20% faster. [3]
+
+In its February 2026 follow-up, METR said that conversations with participants suggested newer tools were likely providing greater benefits. It also warned that its new experiment provided an unreliable estimate of the size of that improvement: developers and tasks were increasingly selected out of the study, and concurrent agent use complicated time measurement. That is a qualified interpretation, not a reliable estimate of current productivity uplift. [4]
+
+These studies should not be interpreted as contradictory verdicts on AI.
+
+They examined different tools, developers, work environments and productivity measures. Their results demonstrate that AI's effectiveness depends on the context in which it operates. Completed tasks and elapsed task time are different measures; the percentages are not directly comparable.
+
+![Enterprise coding assistant experiments: approximately 26% more completed tasks; early-2025 AI with experienced open-source developers: 19% longer task completion time; METR February 2026 follow-up: magnitude of improvement uncertain.](/images/essays/measuring-ai-assisted-software-delivery/01-research-evidence.svg "Figure 1. Separate studies measure different outcomes; these estimates are not directly comparable.")
+
+Technology leaders should neither dismiss AI because one study identifies productivity losses nor assume substantial organisation-wide gains because another identifies improvements.
+
+Instead, we should establish measurement systems capable of determining where AI creates value within our own engineering environments.
+
+Industry research informs our hypotheses. Organisational evidence validates them.
+
+## 3. The changing economics of software engineering
+
+Historically, software implementation required substantial human effort.
+
+Engineers translated requirements into technical designs, implemented solutions, wrote tests and iteratively resolved defects. Because implementation was expensive, the ability to produce working code represented a significant constraint on delivery capacity.
+
+AI changes this economic relationship.
+
+For work these tools can perform well, generating code, documentation, tests and alternative implementations requires less human effort. An autonomous agent can explore several approaches simultaneously, produce substantial changes and execute verification workflows. Whether that reduces total cost depends on the human supervision, compute and downstream work it requires.
+
+However, generation is only one component of software engineering.
+
+Organisations must still determine whether a solution is correct, secure, maintainable, aligned with architectural standards and appropriate for customer needs.
+
+When AI accelerates generation faster than verification capacity improves, a new bottleneck can emerge.
+
+Consider an illustrative engineering team that previously required four days to implement a feature. Assume AI reduces implementation time to one day, but larger changes or unfamiliar code increase review time from one day to three days. Planning, testing and release still require five days in total.
+
+The total delivery time falls from ten days to nine.
+
+The organisation achieves a 75% reduction in coding time but only a 10% reduction in end-to-end delivery time.
+
+![Traditional delivery takes 10 days: planning 2, coding 4, review 1, testing 2, release 1. AI-assisted delivery takes 9: planning 2, coding 1, review 3, testing 2, release 1. Coding time falls 75%, review time increases 200%, and total delivery time falls 10%.](/images/essays/measuring-ai-assisted-software-delivery/02-delivery-bottleneck.svg "Figure 2. Illustrative sequential delivery path: faster coding does not guarantee proportionately faster delivery.")
+
+This illustrates a fundamental principle of systems thinking: improving the performance of one component does not necessarily improve the performance of the entire system.
+
+The Theory of Constraints suggests that system throughput is limited by its constraints. Once a constraint is improved, another part of the system may become the limiting factor.
+
+In AI-assisted engineering, that constraint could move from implementation to requirements clarification, code review, testing, security approval or deployment. The example is a simplified sequential path; real delivery systems also include queues, dependencies and parallel work.
+
+The DORA 2025 State of AI-assisted Software Development report describes AI as an amplifier of existing organisational capabilities. Its research suggests that effective engineering practices help organisations benefit from AI, while existing dysfunctions can limit those benefits. This is a system-level research interpretation, not a promise of a fixed gain from introducing a tool. [5]
+
+This changes how leaders should approach AI transformation.
+
+Purchasing more powerful coding tools may not address the actual constraint. The better investment might be improving automated testing, establishing clearer specifications, strengthening internal developer platforms or reducing unnecessary approval processes.
+
+The emerging challenge is not simply generating software faster.
+
+It is increasing the organisation's capacity to absorb, validate and safely deliver what AI generates.
+
+## 4. From engineering activity to verified outcomes
+
+To measure AI-assisted delivery effectively, organisations need to distinguish between four related but fundamentally different concepts.
+
+**Activity** describes what engineers and AI systems do: prompts submitted, code generated, tasks attempted and pull requests created.
+
+**Efficiency** describes the resources required to complete work: human effort, elapsed time and computational expenditure.
+
+**Delivery performance** describes the organisation's ability to move valuable changes into production safely and predictably.
+
+**Business effectiveness** describes whether those changes achieve their intended outcomes.
+
+These concepts form a progression, but success at one level does not guarantee success at the next.
+
+High AI adoption does not guarantee greater engineering efficiency. Improved engineering efficiency does not guarantee faster delivery. Faster delivery does not guarantee better customer outcomes.
+
+This distinction is particularly important when evaluating autonomous software engineering agents.
+
+An agent can successfully produce an implementation that satisfies automated tests while still introducing unnecessary complexity or solving the wrong business problem.
+
+Verification must therefore extend beyond functional correctness.
+
+A valuable outcome is one that satisfies its intended purpose while meeting the organisation's expectations for security, reliability, maintainability and governance.
+
+## 5. The AI-Native Delivery Performance Model
+
+I propose a five-layer measurement model for evaluating AI-assisted software delivery. It is a way to organise evidence and decisions, not a validated industry standard or a score that ranks teams.
+
+Rather than replacing established frameworks such as DORA, SPACE and DevEx, the model connects them with AI-specific operational measures and business economics.
+
+![Five layers from AI adoption and capability through engineering efficiency, delivery performance, quality and sustainability, to business value and economics. Continuous feedback and governance constrain all layers.](/images/essays/measuring-ai-assisted-software-delivery/03-performance-model.svg "Figure 3. Proposed five-layer model; quality, security and governance act as cross-cutting guardrails.")
+
+| Layer | Fundamental question | Representative measures |
+|---|---|---|
+| AI adoption and capability | Are we using AI effectively? | Adoption, assisted tasks, agent success |
+| Engineering efficiency | Are we reducing the effort required to complete work? | Human effort, verification effort, implementation time |
+| Delivery performance | Are valuable changes reaching production faster? | Lead time, throughput, deployment frequency |
+| Quality and sustainability | Are the changes trustworthy and maintainable? | Defects, rework, security, reliability |
+| Business value and economics | Is the organisation receiving greater value? | Customer outcomes, delivery cost, realised ROI |
+
+The conceptual objective is verified valuable outcomes per unit of total delivery cost, subject to quality, security and sustainability constraints. This is not a universal numerical index; compare like outcomes and normalise costs in consistent units. The layers are lenses on the same delivery system, not sequential gates. Quality belongs in every layer, and evidence from business outcomes should inform what the organisation asks its engineers and agents to do next.
+
+### AI adoption and capability
+
+Adoption provides insight into whether an organisation is developing the capabilities required to benefit from AI.
+
+Measures might include active usage, the proportion of eligible work assisted by AI, agent task success and the coverage of AI across the software development lifecycle.
+
+These are useful diagnostic indicators, but they are not evidence of successful transformation.
+
+An organisation should not celebrate 100% AI adoption if delivery performance remains unchanged or deteriorates.
+
+### Engineering efficiency
+
+Efficiency measures how much effort is required to achieve a comparable, accepted outcome.
+
+AI introduces an increasingly important distinction between human effort and elapsed execution time.
+
+An autonomous agent might take two hours to complete a task while requiring only fifteen minutes of human supervision. This could reclaim substantial engineering capacity even if the task itself does not finish particularly quickly.
+
+However, measurement must include the human effort required to prepare specifications, review outputs, resolve failures and complete verification.
+
+Ignoring these activities systematically overstates AI's contribution.
+
+### Delivery performance
+
+DORA provides an established foundation for understanding software delivery performance.
+
+Its five-metric framework includes change lead time, deployment frequency, failed deployment recovery time, change failure rate and deployment rework rate. Change lead time runs from code commit to production; deployment rework rate measures the share of deployments that are unplanned responses to production incidents. It is distinct from the broader proportion of engineering effort spent on rework. [6]
+
+These measures remain highly relevant in AI-assisted engineering because they capture properties of the delivery system rather than simply measuring code production.
+
+Organisations should complement them with broader end-to-end measures, including feature time to market, accepted work throughput and delivery predictability.
+
+The distinction matters because a significant portion of delivery time can occur before code is committed or after software becomes technically deployable.
+
+### Quality and sustainability
+
+The fourth layer ensures that improvements in speed and efficiency do not create hidden costs elsewhere.
+
+AI-assisted engineering should be evaluated against production defects, security vulnerabilities, rework, service reliability, maintainability and developer cognitive load.
+
+Quality is not merely a final checkpoint. It is a constraint across the entire delivery system.
+
+The DevEx framework provides a useful complementary perspective through feedback loops, cognitive load and flow state: developers' ability to maintain focused, productive work. It combines developers' reported experiences with evidence from their workflows. [7]
+
+If AI allows engineers to produce changes faster but makes those changes progressively harder to understand and maintain, the organisation may be borrowing productivity from its future.
+
+### Business value and economics
+
+The final layer represents the actual purpose of engineering investment.
+
+Organisations must evaluate whether AI-assisted delivery improves customer experience, reduces operational costs, enables new revenue opportunities or strengthens their ability to respond to market changes.
+
+Not every engineering outcome produces immediate financial returns. Security improvements, platform modernisation and technical debt reduction can create substantial strategic value through risk reduction and increased future adaptability.
+
+The central requirement is that AI investment should ultimately connect to identifiable organisational outcomes.
+
+Together, these five layers establish a balanced perspective on performance.
+
+They help organisations understand not only whether AI is being used, but whether that usage is translating into sustainable value.
+
+## 6. The attribution problem: Did AI actually cause the improvement?
+
+Suppose an organisation introduces AI coding assistants and subsequently observes a 30% increase in delivery throughput.
+
+It would be tempting to attribute that improvement entirely to AI.
+
+However, engineering performance is influenced by numerous interconnected factors: team composition, workload complexity, architectural changes, platform improvements, organisational processes and the quality of business requirements.
+
+A simple before-and-after comparison cannot reliably isolate the contribution of AI.
+
+This is a causal attribution problem.
+
+Organisations should begin by establishing a meaningful baseline before introducing new AI workflows. Where practical, they should compare similar teams or randomly assign comparable tasks to different workflows.
+
+For an illustrative comparison, consider two teams with an initial average delivery lead time of ten days.
+
+After introducing a new AI-assisted workflow, the first team reduces its lead time to seven days. During the same period, a comparison team reduces its lead time to nine days through other engineering improvements.
+
+The first team improves by three days, but one day of improvement also occurs in the comparison team.
+
+Under appropriate comparability assumptions, the additional improvement associated with the AI-assisted workflow is estimated at two days.
+
+![Both teams start at 10 days. The AI-assisted team improves to 7 days and comparison team to 9 days. The estimated additional improvement is 2 days under credible comparison assumptions.](/images/essays/measuring-ai-assisted-software-delivery/04-causal-attribution.svg "Figure 4. Illustrative difference-in-differences: an estimated two-day additional reduction conditional on comparable work and parallel trends.")
+
+This simplified example illustrates the logic of a difference-in-differences approach. It is not conclusive evidence of causation: the comparison depends on assumptions about the teams, workload and performance trends. In particular, their outcomes should plausibly have followed parallel trends without the intervention. A shared starting average does not establish that. Check several pre-intervention periods, work mix, concurrent changes and spillovers; report uncertainty and sample sizes.
+
+Nevertheless, it provides a stronger starting point than simply attributing every improvement to AI.
+
+Organisations should also segment their measurements by work type.
+
+Generating unit tests, migrating APIs, remediating common vulnerabilities and implementing clearly specified functionality are useful candidates for local experiments. Ambiguous requirements, complex domain modelling and unfamiliar architectural decisions may behave differently. These are hypotheses to test against comparable accepted outcomes, not assumed rankings of where AI works best.
+
+The question is not simply whether AI improves engineering productivity.
+
+It is where, under what conditions, by how much and at what cost.
+
+## 7. Measuring the transition to agentic software engineering
+
+The evolution from coding assistants to autonomous agents introduces a new dimension to engineering performance.
+
+Traditional AI-assisted workflows primarily accelerate a human engineer performing a task.
+
+Agentic workflows increasingly allow engineers to delegate entire tasks to systems capable of planning, executing, using tools and responding to feedback.
+
+In this environment, traditional developer activity metrics become even less representative of delivery capability.
+
+A more useful measurement model evaluates the relationship between agent execution and human intervention.
+
+| Metric | What it reveals |
+|---|---|
+| Task success rate | The proportion of assigned tasks producing accepted outcomes |
+| Autonomous completion rate | The proportion of assigned tasks accepted without unplanned human intervention |
+| Human supervision time | The active human effort required to guide and verify agents |
+| First-pass success rate | The proportion meeting verification requirements without corrective attempts |
+| Retry and abandonment rates | The reliability and wasted effort of agent execution |
+| Cost per accepted task | Total execution expenditure divided by accepted tasks, including failed attempts |
+| End-to-end human effort | The total human workload, including specification, review and rework |
+
+The objective is not to maximise autonomy independently of other outcomes.
+
+An agent that completes a task autonomously but produces unreliable software is not inherently preferable to a collaborative workflow involving meaningful human oversight.
+
+Similarly, an inexpensive agent requiring extensive correction can be less economical than a more capable agent with a higher execution cost.
+
+The meaningful unit of measurement is the accepted, verified outcome.
+
+As engineering organisations adopt parallel agents, execution harnesses and automated software factories, they must also evaluate system-level constraints such as infrastructure capacity, concurrent execution conflicts, verification throughput and the availability of human reviewers.
+
+The challenge is increasingly about designing and optimising a human-AI production system.
+
+## 8. From time saved to economic value
+
+One of the most common approaches to calculating AI return on investment involves estimating how many engineering hours AI saves and multiplying that number by the cost of engineering labour.
+
+Although this provides a useful starting point, it introduces an important assumption: that every hour saved creates equivalent economic value.
+
+In reality, reclaimed capacity and realised financial value are different things.
+
+Consider an illustrative team of twenty engineers, each reclaiming two net hours of productive time per week through AI-assisted workflows. Net hours means time saved after accounting for additional preparation, supervision, verification and rework.
+
+Using a four-week month and a fully loaded labour cost of AUD $100 per hour, the organisation reclaims 160 engineering hours with an estimated capacity value of $16,000.
+
+If only 60% of that capacity is redirected towards valuable work, the estimated useful capacity value becomes $9,600.
+
+With a monthly AI investment of $3,000, the estimated net capacity benefit is $6,600.
+
+![20 engineers save two net hours per week over four weeks, reclaiming 160 hours valued at $16,000 at $100 per hour. At 60% useful reinvestment, value is $9,600. After $3,000 AI investment, net capacity benefit is $6,600 and estimated ROI is 220%.](/images/essays/measuring-ai-assisted-software-delivery/05-capacity-economics.svg "Figure 5. Illustrative monthly AUD scenario; capacity value is not cash savings.")
+
+This produces a capacity-based ROI estimate of 220%, but it does not necessarily represent additional revenue or a reduction in actual expenditure. The formula is (estimated useful capacity value minus AI investment) divided by AI investment, expressed as a percentage. The exhibit uses a four-week month and AUD $100 per hour consistently; these are modelling assumptions, not market benchmarks.
+
+If salaries and operating costs remain unchanged, the organisation has increased its potential productive capacity rather than automatically realised cash savings.
+
+To demonstrate economic value, leaders must examine how the reclaimed capacity is used.
+
+Does it enable faster product delivery? Does it eliminate previously unaffordable maintenance work? Does it reduce the need for external contractors? Does it improve operational resilience?
+
+DORA's ROI framework similarly considers a broader range of economic factors, including reinvested engineering capacity, feature delivery, downtime and the initial productivity disruption associated with AI adoption. [8]
+
+AI investment should also account for the full cost of adoption, including licences, model consumption, infrastructure, integration, training, governance and additional operational support.
+
+Organisations should avoid counting the same benefit twice. Capacity reinvested in delivering additional features should not automatically be treated as both labour savings and additional revenue. Apply the same discipline to costs: human effort already deducted from net hours saved should not also be charged as a separate cost for the same period.
+
+The financial question is not how much engineering time AI theoretically saves.
+
+It is how effectively the organisation converts that time into meaningful outcomes.
+
+## 9. A practical executive scorecard
+
+An effective measurement framework does not require technology leaders to track hundreds of metrics.
+
+A small, balanced set of indicators can provide sufficient insight to guide investment, identify constraints and monitor the health of the engineering organisation.
+
+| Performance indicator | Desired outcome |
+|---|---|
+| End-to-end delivery lead time | Decrease |
+| Accepted delivery throughput | Increase |
+| Human effort per comparable completed work item | Decrease |
+| Change failure rate | Decrease |
+| Rework effort rate | Decrease |
+| Cost per comparable delivered outcome | Decrease |
+| Developer experience | Improve |
+| Realised business value | Increase |
+
+These indicators should be evaluated collectively, with agreed definitions, comparable work and consistent observation periods. Track typical performance and the slow tail where it matters; an improving average can conceal a growing queue of difficult changes.
+
+An increase in throughput accompanied by a disproportionate increase in defects and rework may indicate unsustainable performance.
+
+A reduction in human effort accompanied by significantly higher computational costs may not represent an economic improvement.
+
+An increase in AI adoption without measurable changes in delivery performance may suggest that the organisation has accelerated activities that were not its primary constraints.
+
+The purpose of the scorecard is to enable better decisions, not to generate another layer of reporting.
+
+Ideally, work management platforms, source control, CI/CD pipelines, AI execution environments and production monitoring systems should provide the underlying evidence. Correlate work items, changes, builds, deployments and outcomes where possible using privacy-preserving telemetry.
+
+Measurement should be conducted primarily at the team, product and value-stream level. Ranking individuals by AI usage or generated code risks encouraging behaviours that undermine collaboration and engineering quality.
+
+Metrics must remain instruments for learning and improvement rather than mechanisms for surveillance.
+
+## 10. The leadership imperative
+
+The most significant benefits of AI-assisted engineering may not come from making individual developers faster.
+
+They may come from redesigning the entire engineering operating model.
+
+AI enables organisations to reconsider how requirements are specified, how knowledge is made accessible, how work is delegated, how verification is automated and how multiple engineering activities are coordinated.
+
+Context engineering, specification-driven development, knowledge engineering, agent orchestration and execution harnesses are not isolated technical practices.
+
+Together, they represent the foundations of an emerging AI-native delivery system.
+
+The potential **verification gap** is central to this transition: the ability to generate changes may outpace the organisation's capacity to understand, verify and govern them.
+
+![A conceptual generation capacity curve rises faster than a verification capacity curve, creating a potential constraint as AI capabilities advance.](/images/essays/measuring-ai-assisted-software-delivery/06-verification-gap.svg "Figure 6. Conceptual illustration of the verification gap, not measured data or a forecast.")
+
+Leadership must therefore move beyond the question of which AI tool produces the most code.
+
+The more important questions concern organisational capability.
+
+Can the engineering system absorb greater implementation throughput? Can quality controls scale without creating excessive friction? Can agents operate safely within architectural and governance boundaries? Can engineers reinvest reclaimed capacity into strategically important work?
+
+These questions require a broader transformation than simply introducing AI assistants into an existing development process.
+
+They require a continuous cycle of measurement, experimentation and improvement.
+
+## Conclusion: Measure what matters
+
+The history of technology is filled with innovations that accelerated individual activities long before organisations redesigned themselves to capture their full potential.
+
+AI-assisted software engineering is likely to follow a similar pattern.
+
+Generating software is becoming easier. Delivering valuable, trustworthy and sustainable software remains a complex organisational challenge.
+
+As AI capabilities continue to develop, the distinction between activity and outcomes will become increasingly important.
+
+Engineering leaders should establish five principles for evaluating AI-assisted delivery:
+
+- Outcome over activity.
+- System performance over individual optimisation.
+- Verified value over generated output.
+- Economics over utilisation.
+- Evidence over perception.
+
+The future of software engineering should not be measured by the number of lines of code generated, the percentage of work performed by AI or the number of agents operating simultaneously.
+
+It should be measured by how effectively human and artificial intelligence work together to solve meaningful problems.
+
+::: pull
+The defining measure of an AI-native engineering organisation is not how much software it can generate. It is how much trustworthy business value it can deliver sustainably.
+:::
+
+## Further reading
+
+Explore the [AI-native software engineering masterclass](/masterclasses/ai-native-sdlc/), beginning with [Foundations](/masterclasses/ai-native-sdlc/foundations/). This essay complements the course's treatment of delivery economics, production engineering and governance, and enterprise transformation. The course teaches how to implement the practices; the essay argues how leaders should evaluate their results.
+
+## References
+
+1. Forsgren, N. et al. (2021). [The SPACE of Developer Productivity: There's More to It Than You Think](https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/).
+2. Cui, K. Z. et al. (2026). [The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers](https://doi.org/10.1287/mnsc.2025.00535).
+3. Becker, J. et al. (2025). [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/).
+4. Becker, J. et al. (2026). [We Are Changing Our Developer Productivity Experiment Design](https://metr.org/blog/2026-02-24-uplift-update/).
+5. DORA (2025). [State of AI-assisted Software Development Report](https://dora.dev/research/2025/dora-report/).
+6. DORA. [Software Delivery Performance Metrics](https://dora.dev/guides/dora-metrics/).
+7. Noda, A. et al. (2023). [DevEx: What Actually Drives Productivity?](https://doi.org/10.1145/3610285). [Author-hosted ACM Queue version](https://michaelagreiler.com/pages/publications/media/DevEx-WhatDrivesProductivity.pdf).
+8. DORA. [ROI of AI-assisted Software Development Calculator](https://dora.dev/ai/roi/calculator/).
+
+*The AI-Native Delivery Performance Model is a proposed conceptual framework, not a validated industry standard. The delivery, attribution, financial and verification-gap examples are illustrative rather than observed organisational results.*
+13:["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 lg:max-w-[940px] lg:grid lg:grid-cols-[minmax(0,38rem)_220px] lg:gap-16 lg:items-start","children":["$","$L1d",null,{"post":{"title":"AI Is Making Coding Faster. Is It Making Software Delivery Better?","slug":"measuring-ai-assisted-software-delivery","descriptionShort":"A proposed framework for measuring AI-assisted engineering productivity, delivery performance, quality and economic value.","body":"$1e","publishDate":"2026-12-10","tags":["AI","Software Engineering","Engineering Management","Security"],"author":{"name":"Michael Luo","avatarUrl":"https://images.ctfassets.net/2swoy9jddxd7/7orLdboQQowIUs22KAW4U/c830a436002471a38f60d74e100c7836/matt-palmer-254999.jpg"}},"bodyHtml":"","tocHeadings":[{"text":"Introduction: Are we measuring the right thing?","slug":"introduction-are-we-measuring-the-right-thing"},{"text":"1. The AI productivity illusion","slug":"1-the-ai-productivity-illusion"},{"text":"2. What the research actually tells us","slug":"2-what-the-research-actually-tells-us"},{"text":"3. The changing economics of software engineering","slug":"3-the-changing-economics-of-software-engineering"},{"text":"4. From engineering activity to verified outcomes","slug":"4-from-engineering-activity-to-verified-outcomes"},{"text":"5. The AI-Native Delivery Performance Model","slug":"5-the-ai-native-delivery-performance-model"},{"text":"6. The attribution problem: Did AI actually cause the improvement?","slug":"6-the-attribution-problem-did-ai-actually-cause-the-improvement"},{"text":"7. Measuring the transition to agentic software engineering","slug":"7-measuring-the-transition-to-agentic-software-engineering"},{"text":"8. From time saved to economic value","slug":"8-from-time-saved-to-economic-value"},{"text":"9. A practical executive scorecard","slug":"9-a-practical-executive-scorecard"},{"text":"10. The leadership imperative","slug":"10-the-leadership-imperative"},{"text":"Conclusion: Measure what matters","slug":"conclusion-measure-what-matters"},{"text":"Further reading","slug":"further-reading"},{"text":"References","slug":"references"}],"recentPosts":[{"title":"From AI Learning to Product Strategy: Building Your Personal AI Product Lab","slug":"from-ai-learning-to-product-strategy-building-your-personal-ai-product-lab","publishDate":"2026-05-15"},{"title":"The Shift to Agentic Engineering: How AI Is Rewriting the Software Development Lifecycle","slug":"shift-to-agentic-engineering-ai-rewriting-software-development-lifecycle","publishDate":"2026-05-15"},{"title":"The AI Production Playbook: How to Build LLM Systems That Are Secure, Reliable, Fast, and Scalable","slug":"ai-production-playbook-build-llm-systems-secure-reliable-fast-scalable","publishDate":"2026-05-15"}],"bodyContent":"$L1f","preview":false}]}]
+20:T18ed,<p><em>Rethinking engineering productivity, delivery performance and business value in the age of artificial intelligence.</em></p>
+<h2 id="introduction-are-we-measuring-the-right-thing"><a href="#introduction-are-we-measuring-the-right-thing" class="anchor" aria-label="Permalink to Introduction: Are we measuring the right thing?"><span aria-hidden="true">#</span></a>Introduction: Are we measuring the right thing?</h2>
+<p>Artificial intelligence is changing how software is built, and what organisations need to measure.</p>
+<p>For some tasks, activities that once required hours of engineering effort can now be completed in minutes. AI assistants generate implementations, write tests, investigate defects, explain unfamiliar codebases and automate repetitive engineering tasks. Autonomous agents can carry out extended development workflows, coordinating tools and checking their outputs against the verification criteria they have been given.</p>
+<p>For technology leaders, this creates a substantial opportunity and a difficult measurement question:</p>
+<p><strong>If AI is making software development faster, why should we assume it is making software delivery better?</strong></p>
+<p>There is a fundamental distinction between producing software and delivering value through software. The former concerns implementation; the latter involves understanding customer needs, making architectural decisions, validating behaviour, managing risk, deploying reliably and achieving meaningful business outcomes.</p>
+<p>AI can reduce the cost of certain engineering activities. Accelerating those activities does not automatically improve the performance of the entire delivery system.</p>
+<p>As organisations invest increasingly significant amounts in AI platforms, coding assistants and autonomous agents, their measurement frameworks must evolve accordingly.</p>
+<p>The objective should not be to maximise AI adoption or code generation. It should be to maximise the organisation's capacity to deliver trustworthy business value.</p>
+<h2 id="1-the-ai-productivity-illusion"><a href="#1-the-ai-productivity-illusion" class="anchor" aria-label="Permalink to 1. The AI productivity illusion"><span aria-hidden="true">#</span></a>1. The AI productivity illusion</h2>
+<p>Imagine two engineering teams.</p>
+<p>The first team introduces AI coding assistants and reports that engineers are generating three times more code than before. Pull request activity increases, implementation time decreases and developers report significant productivity improvements.</p>
+<p>The second team generates less code but delivers more customer-facing improvements, reduces production incidents and lowers the cost of maintaining its systems.</p>
+<p>Which team is more productive?</p>
+<p>The answer becomes obvious when we focus on outcomes rather than activity.</p>
+<p>Software engineering has historically struggled with productivity measurement. Lines of code, commit frequency, ticket completion and story points have all been used as proxies for performance, despite their limitations.</p>
+<p>AI makes these proxies even less reliable.</p>
+<p>When generating hundreds of lines of code becomes almost effortless, the volume of code produced tells us increasingly little about the value created. More code can introduce unnecessary abstractions, increase architectural complexity and expand the long-term maintenance burden.</p>
+<p>The SPACE framework, introduced by Forsgren and colleagues in 2021, established that developer productivity cannot be represented adequately by a single metric. It encompasses satisfaction and well-being, performance, activity, communication and collaboration, and efficiency and flow. [1]</p>
+<p>AI strengthens the case for this multidimensional perspective.</p>
+<p>The emerging danger is that organisations mistake visible increases in engineering activity for genuine increases in organisational capability.</p>
+<p>A team can become exceptionally efficient at producing work that should never have been undertaken.</p>
+<h2 id="2-what-the-research-actually-tells-us"><a href="#2-what-the-research-actually-tells-us" class="anchor" aria-label="Permalink to 2. What the research actually tells us"><span aria-hidden="true">#</span></a>2. What the research actually tells us</h2>
+<p>Empirical research on AI-assisted software development presents a more complicated picture than the widespread assumption that AI universally improves productivity.</p>
+<p>A study published online in <em>Management Science</em> on 27 February 2026 combined three randomised field experiments involving 4,867 developers across Microsoft, Accenture and another Fortune 100 organisation. The pooled estimate was 26.08% more completed tasks among developers using the AI coding assistant, with substantial uncertainty (standard error 10.3 percentage points). Results varied across the experiments, and less experienced developers had higher adoption and greater productivity gains. This measured task completion, not business value or the full delivery lifecycle. [2]</p>
+<p>However, research published by METR in July 2025 found a different result.</p>
+<p>In a randomised experiment involving 16 experienced open-source developers completing 246 tasks in familiar, mature repositories, access to early-2025 AI tools increased task completion time by 19%. The reported confidence interval ranged from 2% to 39% longer. [3, 4]</p>
+<p>Perhaps more importantly, developers still believed that AI had made them approximately 20% faster. [3]</p>
+<p>In its February 2026 follow-up, METR said that conversations with participants suggested newer tools were likely providing greater benefits. It also warned that its new experiment provided an unreliable estimate of the size of that improvement: developers and tasks were increasingly selected out of the study, and concurrent agent use complicated time measurement. That is a qualified interpretation, not a reliable estimate of current productivity uplift. [4]</p>
+<p>These studies should not be interpreted as contradictory verdicts on AI.</p>
+<p>They examined different tools, developers, work environments and productivity measures. Their results demonstrate that AI's effectiveness depends on the context in which it operates. Completed tasks and elapsed task time are different measures; the percentages are not directly comparable.</p>
+1f:["$","div",null,{"className":"DeliveryEssayBody_body__2ewi4","data-delivery-essay":true,"children":[["$","div","0",{"dangerouslySetInnerHTML":{"__html":"$20"}}],"$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]
+44:I[4066,["980","static/chunks/980-2d3821e149201c08.js","653","static/chunks/653-83e7b871cb0e4481.js","953","static/chunks/app/blog/%5Bslug%5D/page-9d23d5c875c0a437.js"],"default"]
+21:["$","figure","research-evidence",{"id":"delivery-figure-1","data-essay-figure":1,"className":"not-prose DeliveryPerformanceFigures_figure__kKL46 ","aria-labelledby":"delivery-figure-1-title","aria-describedby":"delivery-figure-1-caption","children":[["$","div",null,{"className":"DeliveryPerformanceFigures_panel__6x5wn","children":[["$","header",null,{"className":"DeliveryPerformanceFigures_header__ImJS_","children":[["$","p",null,{"className":"DeliveryPerformanceFigures_eyebrow__JJ_7M","children":["Exhibit ","01"," ",["$","span",null,{"aria-hidden":"true","children":"/"}]," ","Research evidence"]}],["$","h3",null,{"id":"delivery-figure-1-title","className":"DeliveryPerformanceFigures_title__fmVab","children":"Different environments. Different outcomes."}]]}],[["$","div",null,{"className":"DeliveryPerformanceFigures_evidenceRow__TFMIn","children":[["$","div",null,{"className":"DeliveryPerformanceFigures_finding__GODDl","children":[["$","strong",null,{"children":"+26%"}],["$","span",null,{"children":"completed tasks"}]]}],["$","div",null,{"className":"DeliveryPerformanceFigures_evidenceContext__XZryP","children":[["$","h4",null,{"children":"Enterprise field experiments"}],["$","p",null,{"children":"4,867 developers across three organisations. Coding-assistant access increased completed tasks; the pooled estimate has substantial uncertainty."}],["$","p",null,{"className":"DeliveryPerformanceFigures_source__M7ipl","children":"Management Science, 2026 [2] · estimate 26.08%; standard error 10.3 percentage points."}]]}]]}],["$","div",null,{"className":"DeliveryPerformanceFigures_evidenceRow__TFMIn","children":[["$","div",null,{"className":"DeliveryPerformanceFigures_finding__GODDl","children":[["$","strong",null,{"children":"+19%"}],["$","span",null,{"children":"task completion time"}]]}],["$","div",null,{"className":"DeliveryPerformanceFigures_evidenceContext__XZryP","children":[["$","h4",null,{"children":"Experienced open-source developers"}],["$","p",null,{"children":"16 developers, 246 tasks in familiar repositories. Early-2025 AI tools made completion slower, despite a perceived speed-up."}],["$","p",null,{"className":"DeliveryPerformanceFigures_source__M7ipl","children":"METR, July 2025 [3] · elapsed time, not task throughput."}]]}]]}],["$","div",null,{"className":"DeliveryPerformanceFigures_evidenceRow__TFMIn DeliveryPerformanceFigures_followup__sw1rH","children":[["$","div",null,{"className":"DeliveryPerformanceFigures_finding__GODDl","children":[["$","strong",null,{"className":"DeliveryPerformanceFigures_qualitative__flWQj","children":"Uncertain"}],["$","span",null,{"children":"magnitude of uplift"}]]}],["$","div",null,{"className":"DeliveryPerformanceFigures_evidenceContext__XZryP","children":[["$","h4",null,{"children":"The tools and the experiment changed"}],["$","p",null,{"children":"METR’s follow-up could not reliably quantify the newer tools’ impact because of participant selection and measurement problems."}],["$","p",null,{"className":"DeliveryPerformanceFigures_source__M7ipl","children":"METR, February 2026 [4]."}]]}]]}],["$","p",null,{"className":"DeliveryPerformanceFigures_takeaway__M6Vu3","children":"Different tasks, developers and measures. Use the findings to form hypotheses, then measure your own delivery system."}]]]}],["$","figcaption",null,{"id":"delivery-figure-1-caption","className":"DeliveryPerformanceFigures_caption__ZLmdv","children":"Figure 1. Separate studies measure different outcomes; these estimates are not directly comparable."}]]}]
+33:T922,
+<p>Technology leaders should neither dismiss AI because one study identifies productivity losses nor assume substantial organisation-wide gains because another identifies improvements.</p>
+<p>Instead, we should establish measurement systems capable of determining where AI creates value within our own engineering environments.</p>
+<p>Industry research informs our hypotheses. Organisational evidence validates them.</p>
+<h2 id="3-the-changing-economics-of-software-engineering"><a href="#3-the-changing-economics-of-software-engineering" class="anchor" aria-label="Permalink to 3. The changing economics of software engineering"><span aria-hidden="true">#</span></a>3. The changing economics of software engineering</h2>
+<p>Historically, software implementation required substantial human effort.</p>
+<p>Engineers translated requirements into technical designs, implemented solutions, wrote tests and iteratively resolved defects. Because implementation was expensive, the ability to produce working code represented a significant constraint on delivery capacity.</p>
+<p>AI changes this economic relationship.</p>
+<p>For work these tools can perform well, generating code, documentation, tests and alternative implementations requires less human effort. An autonomous agent can explore several approaches simultaneously, produce substantial changes and execute verification workflows. Whether that reduces total cost depends on the human supervision, compute and downstream work it requires.</p>
+<p>However, generation is only one component of software engineering.</p>
+<p>Organisations must still determine whether a solution is correct, secure, maintainable, aligned with architectural standards and appropriate for customer needs.</p>
+<p>When AI accelerates generation faster than verification capacity improves, a new bottleneck can emerge.</p>
+<p>Consider an illustrative engineering team that previously required four days to implement a feature. Assume AI reduces implementation time to one day, but larger changes or unfamiliar code increase review time from one day to three days. Planning, testing and release still require five days in total.</p>
+<p>The total delivery time falls from ten days to nine.</p>
+<p>The organisation achieves a 75% reduction in coding time but only a 10% reduction in end-to-end delivery time.</p>
+22:["$","div","2",{"dangerouslySetInnerHTML":{"__html":"$33"}}]
+23:["$","figure","delivery-bottleneck",{"id":"delivery-figure-2","data-essay-figure":2,"className":"not-prose DeliveryPerformanceFigures_figure__kKL46 ","aria-labelledby":"delivery-figure-2-title","aria-describedby":"delivery-figure-2-caption","children":[["$","div",null,{"className":"DeliveryPerformanceFigures_panel__6x5wn","children":[["$","header",null,{"className":"DeliveryPerformanceFigures_header__ImJS_","children":[["$","p",null,{"className":"DeliveryPerformanceFigures_eyebrow__JJ_7M","children":["Exhibit ","02"," ",["$","span",null,{"aria-hidden":"true","children":"/"}]," ","Illustrative scenario"]}],["$","h3",null,{"id":"delivery-figure-2-title","className":"DeliveryPerformanceFigures_title__fmVab","children":"The bottleneck moves."}]]}],[["$","p",null,{"className":"DeliveryPerformanceFigures_intro__INKeB","children":"A 75% reduction in coding time becomes a 10% reduction in delivery time."}],["$","div",null,{"className":"DeliveryPerformanceFigures_timeline__Sxyq9","aria-hidden":"true","children":[[["$","div","before",{"className":"DeliveryPerformanceFigures_timelineRow__Q_au8","children":[["$","p",null,{"children":[["$","span",null,{"children":"Traditional delivery"}],["$","strong",null,{"children":["10"," days"]}]]}],["$","div",null,{"className":"DeliveryPerformanceFigures_track__ItFvG","children":[["$","span","planning",{"data-phase":"planning","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"20%"}}],["$","span","coding",{"data-phase":"coding","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"40%"}}],["$","span","review",{"data-phase":"review","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"10%"}}],["$","span","testing",{"data-phase":"testing","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"20%"}}],["$","span","release",{"data-phase":"release","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"10%"}}]]}]]}],["$","div","after",{"className":"DeliveryPerformanceFigures_timelineRow__Q_au8","children":[["$","p",null,{"children":[["$","span",null,{"children":"AI-assisted delivery"}],["$","strong",null,{"children":["9"," days"]}]]}],["$","div",null,{"className":"DeliveryPerformanceFigures_track__ItFvG","children":[["$","span","planning",{"data-phase":"planning","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"20%"}}],["$","span","coding",{"data-phase":"coding","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"10%"}}],["$","span","review",{"data-phase":"review","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"30%"}}],["$","span","testing",{"data-phase":"testing","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"20%"}}],["$","span","release",{"data-phase":"release","className":"DeliveryPerformanceFigures_segment___ryRX","style":{"width":"10%"}}]]}]]}]],["$","p",null,{"className":"DeliveryPerformanceFigures_scaleNote__yIslB","children":"Both bars use the same 10-day scale."}]]}],["$","table",null,{"className":"DeliveryPerformanceFigures_stageTable__I9tV6","children":[["$","caption",null,{"className":"DeliveryPerformanceFigures_srOnly__C_g8_","children":"Sequential delivery stages, in days"}],["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"scope":"col","children":"Stage"}],["$","th",null,{"scope":"col","children":"Before"}],["$","th",null,{"scope":"col","children":"With AI"}]]}]}],["$","tbody",null,{"children":[["$","tr","planning",{"data-highlight":false,"children":[["$","th",null,{"scope":"row","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_swatch__LB3zm","data-phase":"planning","aria-hidden":"true"}],"Planning"]}],["$","td",null,{"children":[2," ","days"]}],["$","td",null,{"children":[2," ","days"]}]]}],["$","tr","coding",{"data-highlight":true,"children":[["$","th",null,{"scope":"row","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_swatch__LB3zm","data-phase":"coding","aria-hidden":"true"}],"Coding"]}],["$","td",null,{"children":[4," ","days"]}],["$","td",null,{"children":[1," ","day"]}]]}],["$","tr","review",{"data-highlight":true,"children":[["$","th",null,{"scope":"row","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_swatch__LB3zm","data-phase":"review","aria-hidden":"true"}],"Review"]}],["$","td",null,{"children":[1," ","day"]}],["$","td",null,{"children":[3," ","days"]}]]}],"$L34","$L35"]}],"$L36"]}],"$L37","$L38"]]}],"$L39"]}]
+3a:Tfde,
+<p>This illustrates a fundamental principle of systems thinking: improving the performance of one component does not necessarily improve the performance of the entire system.</p>
+<p>The Theory of Constraints suggests that system throughput is limited by its constraints. Once a constraint is improved, another part of the system may become the limiting factor.</p>
+<p>In AI-assisted engineering, that constraint could move from implementation to requirements clarification, code review, testing, security approval or deployment. The example is a simplified sequential path; real delivery systems also include queues, dependencies and parallel work.</p>
+<p>The DORA 2025 State of AI-assisted Software Development report describes AI as an amplifier of existing organisational capabilities. Its research suggests that effective engineering practices help organisations benefit from AI, while existing dysfunctions can limit those benefits. This is a system-level research interpretation, not a promise of a fixed gain from introducing a tool. [5]</p>
+<p>This changes how leaders should approach AI transformation.</p>
+<p>Purchasing more powerful coding tools may not address the actual constraint. The better investment might be improving automated testing, establishing clearer specifications, strengthening internal developer platforms or reducing unnecessary approval processes.</p>
+<p>The emerging challenge is not simply generating software faster.</p>
+<p>It is increasing the organisation's capacity to absorb, validate and safely deliver what AI generates.</p>
+<h2 id="4-from-engineering-activity-to-verified-outcomes"><a href="#4-from-engineering-activity-to-verified-outcomes" class="anchor" aria-label="Permalink to 4. From engineering activity to verified outcomes"><span aria-hidden="true">#</span></a>4. From engineering activity to verified outcomes</h2>
+<p>To measure AI-assisted delivery effectively, organisations need to distinguish between four related but fundamentally different concepts.</p>
+<p><strong>Activity</strong> describes what engineers and AI systems do: prompts submitted, code generated, tasks attempted and pull requests created.</p>
+<p><strong>Efficiency</strong> describes the resources required to complete work: human effort, elapsed time and computational expenditure.</p>
+<p><strong>Delivery performance</strong> describes the organisation's ability to move valuable changes into production safely and predictably.</p>
+<p><strong>Business effectiveness</strong> describes whether those changes achieve their intended outcomes.</p>
+<p>These concepts form a progression, but success at one level does not guarantee success at the next.</p>
+<p>High AI adoption does not guarantee greater engineering efficiency. Improved engineering efficiency does not guarantee faster delivery. Faster delivery does not guarantee better customer outcomes.</p>
+<p>This distinction is particularly important when evaluating autonomous software engineering agents.</p>
+<p>An agent can successfully produce an implementation that satisfies automated tests while still introducing unnecessary complexity or solving the wrong business problem.</p>
+<p>Verification must therefore extend beyond functional correctness.</p>
+<p>A valuable outcome is one that satisfies its intended purpose while meeting the organisation's expectations for security, reliability, maintainability and governance.</p>
+<h2 id="5-the-ai-native-delivery-performance-model"><a href="#5-the-ai-native-delivery-performance-model" class="anchor" aria-label="Permalink to 5. The AI-Native Delivery Performance Model"><span aria-hidden="true">#</span></a>5. The AI-Native Delivery Performance Model</h2>
+<p>I propose a five-layer measurement model for evaluating AI-assisted software delivery. It is a way to organise evidence and decisions, not a validated industry standard or a score that ranks teams.</p>
+<p>Rather than replacing established frameworks such as DORA, SPACE and DevEx, the model connects them with AI-specific operational measures and business economics.</p>
+24:["$","div","4",{"dangerouslySetInnerHTML":{"__html":"$3a"}}]
+25:["$","figure","performance-model",{"id":"delivery-figure-3","data-essay-figure":3,"className":"not-prose DeliveryPerformanceFigures_figure__kKL46 DeliveryPerformanceFigures_signature__OSKXT","aria-labelledby":"delivery-figure-3-title","aria-describedby":"delivery-figure-3-caption","children":[["$","div",null,{"className":"DeliveryPerformanceFigures_panel__6x5wn","children":[["$","header",null,{"className":"DeliveryPerformanceFigures_header__ImJS_","children":[["$","p",null,{"className":"DeliveryPerformanceFigures_eyebrow__JJ_7M","children":["Exhibit ","03"," ",["$","span",null,{"aria-hidden":"true","children":"/"}]," ","Proposed framework"]}],["$","h3",null,{"id":"delivery-figure-3-title","className":"DeliveryPerformanceFigures_title__fmVab","children":"AI-Native Delivery Performance Model"}]]}],[["$","div",null,{"className":"DeliveryPerformanceFigures_objective__5ldTV","children":[["$","p",null,{"className":"DeliveryPerformanceFigures_objectiveLabel__DXYCq","children":"The objective"}],["$","p",null,{"className":"DeliveryPerformanceFigures_objectiveValue__02kAn","children":"Verified, valuable outcomes"}],["$","p",null,{"className":"DeliveryPerformanceFigures_objectiveDenominator__FK7Lf","children":"per unit of total delivery cost"}]]}],["$","p",null,{"className":"DeliveryPerformanceFigures_modelDirection__ldOR8","children":"Trace the contribution from capability to value."}],["$","ol",null,{"className":"DeliveryPerformanceFigures_layers__yv4Vu","children":[["$","li","AI adoption and capability",{"className":"DeliveryPerformanceFigures_layer__Y58Ft","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_layerNumber__7Sbk6","aria-hidden":"true","children":"01"}],["$","div",null,{"className":"DeliveryPerformanceFigures_layerCopy__RbiZ5","children":[["$","h4",null,{"children":"AI adoption and capability"}],["$","p",null,{"className":"DeliveryPerformanceFigures_question__zi6p3","children":"Are we using AI effectively?"}],["$","p",null,{"className":"DeliveryPerformanceFigures_measures__n0RUU","children":"Adoption · assisted tasks · agent success"}]]}]]}],["$","li","Engineering efficiency",{"className":"DeliveryPerformanceFigures_layer__Y58Ft","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_layerNumber__7Sbk6","aria-hidden":"true","children":"02"}],["$","div",null,{"className":"DeliveryPerformanceFigures_layerCopy__RbiZ5","children":[["$","h4",null,{"children":"Engineering efficiency"}],["$","p",null,{"className":"DeliveryPerformanceFigures_question__zi6p3","children":"Are we reducing total human effort?"}],["$","p",null,{"className":"DeliveryPerformanceFigures_measures__n0RUU","children":"Implementation · supervision · verification"}]]}]]}],["$","li","Delivery performance",{"className":"DeliveryPerformanceFigures_layer__Y58Ft","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_layerNumber__7Sbk6","aria-hidden":"true","children":"03"}],["$","div",null,{"className":"DeliveryPerformanceFigures_layerCopy__RbiZ5","children":[["$","h4",null,{"children":"Delivery performance"}],["$","p",null,{"className":"DeliveryPerformanceFigures_question__zi6p3","children":"Are changes reaching production faster?"}],["$","p",null,{"className":"DeliveryPerformanceFigures_measures__n0RUU","children":"Lead time · throughput · deployment frequency"}]]}]]}],["$","li","Quality and sustainability",{"className":"DeliveryPerformanceFigures_layer__Y58Ft","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_layerNumber__7Sbk6","aria-hidden":"true","children":"04"}],["$","div",null,{"className":"DeliveryPerformanceFigures_layerCopy__RbiZ5","children":[["$","h4",null,{"children":"Quality and sustainability"}],["$","p",null,{"className":"DeliveryPerformanceFigures_question__zi6p3","children":"Can we trust and maintain the changes?"}],["$","p",null,{"className":"DeliveryPerformanceFigures_measures__n0RUU","children":"Defects · rework · security · reliability"}]]}]]}],["$","li","Business value and economics",{"className":"DeliveryPerformanceFigures_layer__Y58Ft","children":["$L3b","$L3c"]}]]}],"$L3d","$L3e","$L3f"]]}],"$L40"]}]
+26:["$","div","6",{"dangerouslySetInnerHTML":{"__html":"\n"}}]
+27:["$","div","7",{"className":"DeliveryEssayBody_tableBlock__wHxbj","children":[["$","p",null,{"className":"DeliveryEssayBody_tableHint__d8wve","children":"On a narrow screen, scroll across the table to read every column."}],["$","div",null,{"className":"DeliveryEssayBody_tableScroll__vsza0","role":"region","aria-label":"Five-layer performance model: questions and measures","tabIndex":0,"dangerouslySetInnerHTML":{"__html":"<table>\n<thead>\n<tr>\n<th>Layer</th>\n<th>Fundamental question</th>\n<th>Representative measures</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>AI adoption and capability</td>\n<td>Are we using AI effectively?</td>\n<td>Adoption, assisted tasks, agent success</td>\n</tr>\n<tr>\n<td>Engineering efficiency</td>\n<td>Are we reducing the effort required to complete work?</td>\n<td>Human effort, verification effort, implementation time</td>\n</tr>\n<tr>\n<td>Delivery performance</td>\n<td>Are valuable changes reaching production faster?</td>\n<td>Lead time, throughput, deployment frequency</td>\n</tr>\n<tr>\n<td>Quality and sustainability</td>\n<td>Are the changes trustworthy and maintainable?</td>\n<td>Defects, rework, security, reliability</td>\n</tr>\n<tr>\n<td>Business value and economics</td>\n<td>Is the organisation receiving greater value?</td>\n<td>Customer outcomes, delivery cost, realised ROI</td>\n</tr>\n</tbody></table>"}}]]}]
+41:T1972,
+<p>The conceptual objective is verified valuable outcomes per unit of total delivery cost, subject to quality, security and sustainability constraints. This is not a universal numerical index; compare like outcomes and normalise costs in consistent units. The layers are lenses on the same delivery system, not sequential gates. Quality belongs in every layer, and evidence from business outcomes should inform what the organisation asks its engineers and agents to do next.</p>
+<h3 id="ai-adoption-and-capability">AI adoption and capability</h3>
+<p>Adoption provides insight into whether an organisation is developing the capabilities required to benefit from AI.</p>
+<p>Measures might include active usage, the proportion of eligible work assisted by AI, agent task success and the coverage of AI across the software development lifecycle.</p>
+<p>These are useful diagnostic indicators, but they are not evidence of successful transformation.</p>
+<p>An organisation should not celebrate 100% AI adoption if delivery performance remains unchanged or deteriorates.</p>
+<h3 id="engineering-efficiency">Engineering efficiency</h3>
+<p>Efficiency measures how much effort is required to achieve a comparable, accepted outcome.</p>
+<p>AI introduces an increasingly important distinction between human effort and elapsed execution time.</p>
+<p>An autonomous agent might take two hours to complete a task while requiring only fifteen minutes of human supervision. This could reclaim substantial engineering capacity even if the task itself does not finish particularly quickly.</p>
+<p>However, measurement must include the human effort required to prepare specifications, review outputs, resolve failures and complete verification.</p>
+<p>Ignoring these activities systematically overstates AI's contribution.</p>
+<h3 id="delivery-performance">Delivery performance</h3>
+<p>DORA provides an established foundation for understanding software delivery performance.</p>
+<p>Its five-metric framework includes change lead time, deployment frequency, failed deployment recovery time, change failure rate and deployment rework rate. Change lead time runs from code commit to production; deployment rework rate measures the share of deployments that are unplanned responses to production incidents. It is distinct from the broader proportion of engineering effort spent on rework. [6]</p>
+<p>These measures remain highly relevant in AI-assisted engineering because they capture properties of the delivery system rather than simply measuring code production.</p>
+<p>Organisations should complement them with broader end-to-end measures, including feature time to market, accepted work throughput and delivery predictability.</p>
+<p>The distinction matters because a significant portion of delivery time can occur before code is committed or after software becomes technically deployable.</p>
+<h3 id="quality-and-sustainability">Quality and sustainability</h3>
+<p>The fourth layer ensures that improvements in speed and efficiency do not create hidden costs elsewhere.</p>
+<p>AI-assisted engineering should be evaluated against production defects, security vulnerabilities, rework, service reliability, maintainability and developer cognitive load.</p>
+<p>Quality is not merely a final checkpoint. It is a constraint across the entire delivery system.</p>
+<p>The DevEx framework provides a useful complementary perspective through feedback loops, cognitive load and flow state: developers' ability to maintain focused, productive work. It combines developers' reported experiences with evidence from their workflows. [7]</p>
+<p>If AI allows engineers to produce changes faster but makes those changes progressively harder to understand and maintain, the organisation may be borrowing productivity from its future.</p>
+<h3 id="business-value-and-economics">Business value and economics</h3>
+<p>The final layer represents the actual purpose of engineering investment.</p>
+<p>Organisations must evaluate whether AI-assisted delivery improves customer experience, reduces operational costs, enables new revenue opportunities or strengthens their ability to respond to market changes.</p>
+<p>Not every engineering outcome produces immediate financial returns. Security improvements, platform modernisation and technical debt reduction can create substantial strategic value through risk reduction and increased future adaptability.</p>
+<p>The central requirement is that AI investment should ultimately connect to identifiable organisational outcomes.</p>
+<p>Together, these five layers establish a balanced perspective on performance.</p>
+<p>They help organisations understand not only whether AI is being used, but whether that usage is translating into sustainable value.</p>
+<h2 id="6-the-attribution-problem-did-ai-actually-cause-the-improvement"><a href="#6-the-attribution-problem-did-ai-actually-cause-the-improvement" class="anchor" aria-label="Permalink to 6. The attribution problem: Did AI actually cause the improvement?"><span aria-hidden="true">#</span></a>6. The attribution problem: Did AI actually cause the improvement?</h2>
+<p>Suppose an organisation introduces AI coding assistants and subsequently observes a 30% increase in delivery throughput.</p>
+<p>It would be tempting to attribute that improvement entirely to AI.</p>
+<p>However, engineering performance is influenced by numerous interconnected factors: team composition, workload complexity, architectural changes, platform improvements, organisational processes and the quality of business requirements.</p>
+<p>A simple before-and-after comparison cannot reliably isolate the contribution of AI.</p>
+<p>This is a causal attribution problem.</p>
+<p>Organisations should begin by establishing a meaningful baseline before introducing new AI workflows. Where practical, they should compare similar teams or randomly assign comparable tasks to different workflows.</p>
+<p>For an illustrative comparison, consider two teams with an initial average delivery lead time of ten days.</p>
+<p>After introducing a new AI-assisted workflow, the first team reduces its lead time to seven days. During the same period, a comparison team reduces its lead time to nine days through other engineering improvements.</p>
+<p>The first team improves by three days, but one day of improvement also occurs in the comparison team.</p>
+<p>Under appropriate comparability assumptions, the additional improvement associated with the AI-assisted workflow is estimated at two days.</p>
+28:["$","div","8",{"dangerouslySetInnerHTML":{"__html":"$41"}}]
+29:["$","figure","causal-attribution",{"id":"delivery-figure-4","data-essay-figure":4,"className":"not-prose DeliveryPerformanceFigures_figure__kKL46 ","aria-labelledby":"delivery-figure-4-title","aria-describedby":"delivery-figure-4-caption","children":[["$","div",null,{"className":"DeliveryPerformanceFigures_panel__6x5wn","children":[["$","header",null,{"className":"DeliveryPerformanceFigures_header__ImJS_","children":[["$","p",null,{"className":"DeliveryPerformanceFigures_eyebrow__JJ_7M","children":["Exhibit ","04"," ",["$","span",null,{"aria-hidden":"true","children":"/"}]," ","Illustrative comparison"]}],["$","h3",null,{"id":"delivery-figure-4-title","className":"DeliveryPerformanceFigures_title__fmVab","children":"Improvement is not attribution."}]]}],[["$","p",null,{"className":"DeliveryPerformanceFigures_intro__INKeB","children":"Both teams improve. Estimate what changed beyond the comparison team’s improvement."}],["$","div",null,{"className":"$undefined","children":[["$","div","AI-assisted team",{"className":"DeliveryPerformanceFigures_comparisonRow__CGWkI","children":[["$","h4",null,{"children":"AI-assisted team"}],["$","dl",null,{"className":"DeliveryPerformanceFigures_comparisonValues__3VLTF","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Before"}],["$","dd",null,{"children":["10",["$","span",null,{"children":"days"}]]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"After"}],["$","dd",null,{"children":[7,["$","span",null,{"children":"days"}]]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Reduction"}],["$","dd",null,{"children":[3,["$","span",null,{"children":"days"}]]}]]}]]}]]}],["$","div","Comparison team",{"className":"DeliveryPerformanceFigures_comparisonRow__CGWkI","children":[["$","h4",null,{"children":"Comparison team"}],["$","dl",null,{"className":"DeliveryPerformanceFigures_comparisonValues__3VLTF","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Before"}],["$","dd",null,{"children":["10",["$","span",null,{"children":"days"}]]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"After"}],["$","dd",null,{"children":[9,["$","span",null,{"children":"days"}]]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Reduction"}],["$","dd",null,{"children":[1,["$","span",null,{"children":"day"}]]}]]}]]}]]}]]}],["$","div",null,{"className":"DeliveryPerformanceFigures_attributionResult__lI7WS","children":[["$","p",null,{"className":"DeliveryPerformanceFigures_equation__VXUMo","children":[["$","span",null,{"children":"(10 − 7)"}],["$","span",null,{"children":"− (10 − 9)"}],["$","span",null,{"children":"= 2 days"}]]}],["$","p",null,{"children":[["$","strong",null,{"children":"2 days"}],["$","span",null,{"children":"estimated additional reduction"}]]}]]}],["$","p",null,{"className":"DeliveryPerformanceFigures_note__ptLVl","children":"Interpret this as an AI effect only if the comparison is credible: similar work, plausible parallel trends and no unequal simultaneous changes. Two before/after observations cannot establish those conditions."}]]]}],["$","figcaption",null,{"id":"delivery-figure-4-caption","className":"DeliveryPerformanceFigures_caption__ZLmdv","children":"Figure 4. Illustrative difference-in-differences: an estimated two-day additional reduction conditional on comparable work and parallel trends."}]]}]
+42:T893,
+<p>This simplified example illustrates the logic of a difference-in-differences approach. It is not conclusive evidence of causation: the comparison depends on assumptions about the teams, workload and performance trends. In particular, their outcomes should plausibly have followed parallel trends without the intervention. A shared starting average does not establish that. Check several pre-intervention periods, work mix, concurrent changes and spillovers; report uncertainty and sample sizes.</p>
+<p>Nevertheless, it provides a stronger starting point than simply attributing every improvement to AI.</p>
+<p>Organisations should also segment their measurements by work type.</p>
+<p>Generating unit tests, migrating APIs, remediating common vulnerabilities and implementing clearly specified functionality are useful candidates for local experiments. Ambiguous requirements, complex domain modelling and unfamiliar architectural decisions may behave differently. These are hypotheses to test against comparable accepted outcomes, not assumed rankings of where AI works best.</p>
+<p>The question is not simply whether AI improves engineering productivity.</p>
+<p>It is where, under what conditions, by how much and at what cost.</p>
+<h2 id="7-measuring-the-transition-to-agentic-software-engineering"><a href="#7-measuring-the-transition-to-agentic-software-engineering" class="anchor" aria-label="Permalink to 7. Measuring the transition to agentic software engineering"><span aria-hidden="true">#</span></a>7. Measuring the transition to agentic software engineering</h2>
+<p>The evolution from coding assistants to autonomous agents introduces a new dimension to engineering performance.</p>
+<p>Traditional AI-assisted workflows primarily accelerate a human engineer performing a task.</p>
+<p>Agentic workflows increasingly allow engineers to delegate entire tasks to systems capable of planning, executing, using tools and responding to feedback.</p>
+<p>In this environment, traditional developer activity metrics become even less representative of delivery capability.</p>
+<p>A more useful measurement model evaluates the relationship between agent execution and human intervention.</p>
+2a:["$","div","10",{"dangerouslySetInnerHTML":{"__html":"$42"}}]
+2b:["$","div","11",{"className":"DeliveryEssayBody_tableBlock__wHxbj","children":[["$","p",null,{"className":"DeliveryEssayBody_tableHint__d8wve","children":"On a narrow screen, scroll across the table to read every column."}],["$","div",null,{"className":"DeliveryEssayBody_tableScroll__vsza0","role":"region","aria-label":"Agent performance metrics and their meaning","tabIndex":0,"dangerouslySetInnerHTML":{"__html":"<table>\n<thead>\n<tr>\n<th>Metric</th>\n<th>What it reveals</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Task success rate</td>\n<td>The proportion of assigned tasks producing accepted outcomes</td>\n</tr>\n<tr>\n<td>Autonomous completion rate</td>\n<td>The proportion of assigned tasks accepted without unplanned human intervention</td>\n</tr>\n<tr>\n<td>Human supervision time</td>\n<td>The active human effort required to guide and verify agents</td>\n</tr>\n<tr>\n<td>First-pass success rate</td>\n<td>The proportion meeting verification requirements without corrective attempts</td>\n</tr>\n<tr>\n<td>Retry and abandonment rates</td>\n<td>The reliability and wasted effort of agent execution</td>\n</tr>\n<tr>\n<td>Cost per accepted task</td>\n<td>Total execution expenditure divided by accepted tasks, including failed attempts</td>\n</tr>\n<tr>\n<td>End-to-end human effort</td>\n<td>The total human workload, including specification, review and rework</td>\n</tr>\n</tbody></table>"}}]]}]
+43:T8aa,
+<p>The objective is not to maximise autonomy independently of other outcomes.</p>
+<p>An agent that completes a task autonomously but produces unreliable software is not inherently preferable to a collaborative workflow involving meaningful human oversight.</p>
+<p>Similarly, an inexpensive agent requiring extensive correction can be less economical than a more capable agent with a higher execution cost.</p>
+<p>The meaningful unit of measurement is the accepted, verified outcome.</p>
+<p>As engineering organisations adopt parallel agents, execution harnesses and automated software factories, they must also evaluate system-level constraints such as infrastructure capacity, concurrent execution conflicts, verification throughput and the availability of human reviewers.</p>
+<p>The challenge is increasingly about designing and optimising a human-AI production system.</p>
+<h2 id="8-from-time-saved-to-economic-value"><a href="#8-from-time-saved-to-economic-value" class="anchor" aria-label="Permalink to 8. From time saved to economic value"><span aria-hidden="true">#</span></a>8. From time saved to economic value</h2>
+<p>One of the most common approaches to calculating AI return on investment involves estimating how many engineering hours AI saves and multiplying that number by the cost of engineering labour.</p>
+<p>Although this provides a useful starting point, it introduces an important assumption: that every hour saved creates equivalent economic value.</p>
+<p>In reality, reclaimed capacity and realised financial value are different things.</p>
+<p>Consider an illustrative team of twenty engineers, each reclaiming two net hours of productive time per week through AI-assisted workflows. Net hours means time saved after accounting for additional preparation, supervision, verification and rework.</p>
+<p>Using a four-week month and a fully loaded labour cost of AUD $100 per hour, the organisation reclaims 160 engineering hours with an estimated capacity value of $16,000.</p>
+<p>If only 60% of that capacity is redirected towards valuable work, the estimated useful capacity value becomes $9,600.</p>
+<p>With a monthly AI investment of $3,000, the estimated net capacity benefit is $6,600.</p>
+2c:["$","div","12",{"dangerouslySetInnerHTML":{"__html":"$43"}}]
+2d:["$","$L44","capacity-roi",{}]
+45:T92e,
+<p>This produces a capacity-based ROI estimate of 220%, but it does not necessarily represent additional revenue or a reduction in actual expenditure. The formula is (estimated useful capacity value minus AI investment) divided by AI investment, expressed as a percentage. The exhibit uses a four-week month and AUD $100 per hour consistently; these are modelling assumptions, not market benchmarks.</p>
+<p>If salaries and operating costs remain unchanged, the organisation has increased its potential productive capacity rather than automatically realised cash savings.</p>
+<p>To demonstrate economic value, leaders must examine how the reclaimed capacity is used.</p>
+<p>Does it enable faster product delivery? Does it eliminate previously unaffordable maintenance work? Does it reduce the need for external contractors? Does it improve operational resilience?</p>
+<p>DORA's ROI framework similarly considers a broader range of economic factors, including reinvested engineering capacity, feature delivery, downtime and the initial productivity disruption associated with AI adoption. [8]</p>
+<p>AI investment should also account for the full cost of adoption, including licences, model consumption, infrastructure, integration, training, governance and additional operational support.</p>
+<p>Organisations should avoid counting the same benefit twice. Capacity reinvested in delivering additional features should not automatically be treated as both labour savings and additional revenue. Apply the same discipline to costs: human effort already deducted from net hours saved should not also be charged as a separate cost for the same period.</p>
+<p>The financial question is not how much engineering time AI theoretically saves.</p>
+<p>It is how effectively the organisation converts that time into meaningful outcomes.</p>
+<h2 id="9-a-practical-executive-scorecard"><a href="#9-a-practical-executive-scorecard" class="anchor" aria-label="Permalink to 9. A practical executive scorecard"><span aria-hidden="true">#</span></a>9. A practical executive scorecard</h2>
+<p>An effective measurement framework does not require technology leaders to track hundreds of metrics.</p>
+<p>A small, balanced set of indicators can provide sufficient insight to guide investment, identify constraints and monitor the health of the engineering organisation.</p>
+2e:["$","div","14",{"dangerouslySetInnerHTML":{"__html":"$45"}}]
+2f:["$","div","15",{"className":"DeliveryEssayBody_tableBlock__wHxbj","children":[["$","p",null,{"className":"DeliveryEssayBody_tableHint__d8wve","children":"On a narrow screen, scroll across the table to read every column."}],["$","div",null,{"className":"DeliveryEssayBody_tableScroll__vsza0","role":"region","aria-label":"Executive delivery scorecard","tabIndex":0,"dangerouslySetInnerHTML":{"__html":"<table>\n<thead>\n<tr>\n<th>Performance indicator</th>\n<th>Desired outcome</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>End-to-end delivery lead time</td>\n<td>Decrease</td>\n</tr>\n<tr>\n<td>Accepted delivery throughput</td>\n<td>Increase</td>\n</tr>\n<tr>\n<td>Human effort per comparable completed work item</td>\n<td>Decrease</td>\n</tr>\n<tr>\n<td>Change failure rate</td>\n<td>Decrease</td>\n</tr>\n<tr>\n<td>Rework effort rate</td>\n<td>Decrease</td>\n</tr>\n<tr>\n<td>Cost per comparable delivered outcome</td>\n<td>Decrease</td>\n</tr>\n<tr>\n<td>Developer experience</td>\n<td>Improve</td>\n</tr>\n<tr>\n<td>Realised business value</td>\n<td>Increase</td>\n</tr>\n</tbody></table>"}}]]}]
+46:T9fe,
+<p>These indicators should be evaluated collectively, with agreed definitions, comparable work and consistent observation periods. Track typical performance and the slow tail where it matters; an improving average can conceal a growing queue of difficult changes.</p>
+<p>An increase in throughput accompanied by a disproportionate increase in defects and rework may indicate unsustainable performance.</p>
+<p>A reduction in human effort accompanied by significantly higher computational costs may not represent an economic improvement.</p>
+<p>An increase in AI adoption without measurable changes in delivery performance may suggest that the organisation has accelerated activities that were not its primary constraints.</p>
+<p>The purpose of the scorecard is to enable better decisions, not to generate another layer of reporting.</p>
+<p>Ideally, work management platforms, source control, CI/CD pipelines, AI execution environments and production monitoring systems should provide the underlying evidence. Correlate work items, changes, builds, deployments and outcomes where possible using privacy-preserving telemetry.</p>
+<p>Measurement should be conducted primarily at the team, product and value-stream level. Ranking individuals by AI usage or generated code risks encouraging behaviours that undermine collaboration and engineering quality.</p>
+<p>Metrics must remain instruments for learning and improvement rather than mechanisms for surveillance.</p>
+<h2 id="10-the-leadership-imperative"><a href="#10-the-leadership-imperative" class="anchor" aria-label="Permalink to 10. The leadership imperative"><span aria-hidden="true">#</span></a>10. The leadership imperative</h2>
+<p>The most significant benefits of AI-assisted engineering may not come from making individual developers faster.</p>
+<p>They may come from redesigning the entire engineering operating model.</p>
+<p>AI enables organisations to reconsider how requirements are specified, how knowledge is made accessible, how work is delegated, how verification is automated and how multiple engineering activities are coordinated.</p>
+<p>Context engineering, specification-driven development, knowledge engineering, agent orchestration and execution harnesses are not isolated technical practices.</p>
+<p>Together, they represent the foundations of an emerging AI-native delivery system.</p>
+<p>The potential <strong>verification gap</strong> is central to this transition: the ability to generate changes may outpace the organisation's capacity to understand, verify and govern them.</p>
+30:["$","div","16",{"dangerouslySetInnerHTML":{"__html":"$46"}}]
+31:["$","figure","verification-gap",{"id":"delivery-figure-6","data-essay-figure":6,"className":"not-prose DeliveryPerformanceFigures_figure__kKL46 ","aria-labelledby":"delivery-figure-6-title","aria-describedby":"delivery-figure-6-caption","children":[["$","div",null,{"className":"DeliveryPerformanceFigures_panel__6x5wn","children":[["$","header",null,{"className":"DeliveryPerformanceFigures_header__ImJS_","children":[["$","p",null,{"className":"DeliveryPerformanceFigures_eyebrow__JJ_7M","children":["Exhibit ","06"," ",["$","span",null,{"aria-hidden":"true","children":"/"}]," ","Conceptual illustration"]}],["$","h3",null,{"id":"delivery-figure-6-title","className":"DeliveryPerformanceFigures_title__fmVab","children":"What if generation outpaces verification?"}]]}],[["$","p",null,{"className":"DeliveryPerformanceFigures_intro__INKeB","children":"The useful output of a delivery system depends on what it can verify and safely absorb."}],["$","div",null,{"className":"DeliveryPerformanceFigures_chartLegend__ulvw2","children":[["$","span",null,{"children":[["$","i",null,{"className":"$undefined","aria-hidden":"true"}],"Generation capacity"]}],["$","span",null,{"children":[["$","i",null,{"className":"DeliveryPerformanceFigures_verificationKey__ikrxl","aria-hidden":"true"}],"Verification capacity"]}]]}],["$","p",null,{"className":"DeliveryPerformanceFigures_axisLabel__71LQz","children":"Engineering capacity ↑"}],["$","div",null,{"className":"DeliveryPerformanceFigures_gapPlot__Eh_jM","role":"img","aria-label":"Conceptual chart. Generation capacity rises faster than verification capacity as AI capabilities advance. The area between them is a potential verification gap. No measured scale or forecast is implied.","children":[["$","svg",null,{"viewBox":"0 0 560 280","aria-hidden":"true","focusable":"false","children":[["$","path",null,{"className":"DeliveryPerformanceFigures_chartAxis__pRVAl","d":"M12 8 V264 H552"}],["$","path",null,{"className":"DeliveryPerformanceFigures_gapArea__A4s3O","d":"M22 248 C160 232 245 162 345 88 S478 27 542 15 L542 171 C385 187 200 222 22 248 Z"}],["$","path",null,{"className":"DeliveryPerformanceFigures_generationLine__3bq9O","d":"M22 248 C160 232 245 162 345 88 S478 27 542 15"}],["$","path",null,{"className":"DeliveryPerformanceFigures_verificationLine__z14Zj","d":"M22 248 C200 222 385 187 542 171"}]]}],["$","span",null,{"className":"DeliveryPerformanceFigures_gapLabel__mJvpe","children":["Potential",["$","br",null,{}],"verification gap"]}]]}],["$","p",null,{"className":"DeliveryPerformanceFigures_axisBottom__IIXKn","children":"Advancement of AI capabilities →"}],["$","p",null,{"className":"DeliveryPerformanceFigures_takeaway__M6Vu3","children":"Invest in verification capacity alongside generation capacity."}],["$","p",null,{"className":"DeliveryPerformanceFigures_note__ptLVl","children":"The curves express a hypothesis. Their shape, slope and gap are not empirical estimates."}]]]}],["$","figcaption",null,{"id":"delivery-figure-6-caption","className":"DeliveryPerformanceFigures_caption__ZLmdv","children":"Figure 6. Conceptual illustration of the verification gap, not measured data or a forecast."}]]}]
+47:T1299,
+<p>Leadership must therefore move beyond the question of which AI tool produces the most code.</p>
+<p>The more important questions concern organisational capability.</p>
+<p>Can the engineering system absorb greater implementation throughput? Can quality controls scale without creating excessive friction? Can agents operate safely within architectural and governance boundaries? Can engineers reinvest reclaimed capacity into strategically important work?</p>
+<p>These questions require a broader transformation than simply introducing AI assistants into an existing development process.</p>
+<p>They require a continuous cycle of measurement, experimentation and improvement.</p>
+<h2 id="conclusion-measure-what-matters"><a href="#conclusion-measure-what-matters" class="anchor" aria-label="Permalink to Conclusion: Measure what matters"><span aria-hidden="true">#</span></a>Conclusion: Measure what matters</h2>
+<p>The history of technology is filled with innovations that accelerated individual activities long before organisations redesigned themselves to capture their full potential.</p>
+<p>AI-assisted software engineering is likely to follow a similar pattern.</p>
+<p>Generating software is becoming easier. Delivering valuable, trustworthy and sustainable software remains a complex organisational challenge.</p>
+<p>As AI capabilities continue to develop, the distinction between activity and outcomes will become increasingly important.</p>
+<p>Engineering leaders should establish five principles for evaluating AI-assisted delivery:</p>
+<ul>
+<li>Outcome over activity.</li>
+<li>System performance over individual optimisation.</li>
+<li>Verified value over generated output.</li>
+<li>Economics over utilisation.</li>
+<li>Evidence over perception.</li>
+</ul>
+<p>The future of software engineering should not be measured by the number of lines of code generated, the percentage of work performed by AI or the number of agents operating simultaneously.</p>
+<p>It should be measured by how effectively human and artificial intelligence work together to solve meaningful problems.</p>
+<figure class="pull-quote"><p>The defining measure of an AI-native engineering organisation is not how much software it can generate. It is how much trustworthy business value it can deliver sustainably.</p></figure>
+<h2 id="further-reading"><a href="#further-reading" class="anchor" aria-label="Permalink to Further reading"><span aria-hidden="true">#</span></a>Further reading</h2>
+<p>Explore the <a href="/masterclasses/ai-native-sdlc/">AI-native software engineering masterclass</a>, beginning with <a href="/masterclasses/ai-native-sdlc/foundations/">Foundations</a>. This essay complements the course's treatment of delivery economics, production engineering and governance, and enterprise transformation. The course teaches how to implement the practices; the essay argues how leaders should evaluate their results.</p>
+<h2 id="references"><a href="#references" class="anchor" aria-label="Permalink to References"><span aria-hidden="true">#</span></a>References</h2>
+<ol>
+<li>Forsgren, N. et al. (2021). <a href="https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/">The SPACE of Developer Productivity: There's More to It Than You Think</a>.</li>
+<li>Cui, K. Z. et al. (2026). <a href="https://doi.org/10.1287/mnsc.2025.00535">The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers</a>.</li>
+<li>Becker, J. et al. (2025). <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity</a>.</li>
+<li>Becker, J. et al. (2026). <a href="https://metr.org/blog/2026-02-24-uplift-update/">We Are Changing Our Developer Productivity Experiment Design</a>.</li>
+<li>DORA (2025). <a href="https://dora.dev/research/2025/dora-report/">State of AI-assisted Software Development Report</a>.</li>
+<li>DORA. <a href="https://dora.dev/guides/dora-metrics/">Software Delivery Performance Metrics</a>.</li>
+<li>Noda, A. et al. (2023). <a href="https://doi.org/10.1145/3610285">DevEx: What Actually Drives Productivity?</a>. <a href="https://michaelagreiler.com/pages/publications/media/DevEx-WhatDrivesProductivity.pdf">Author-hosted ACM Queue version</a>.</li>
+<li>DORA. <a href="https://dora.dev/ai/roi/calculator/">ROI of AI-assisted Software Development Calculator</a>.</li>
+</ol>
+<p><em>The AI-Native Delivery Performance Model is a proposed conceptual framework, not a validated industry standard. The delivery, attribution, financial and verification-gap examples are illustrative rather than observed organisational results.</em></p>
+32:["$","div","18",{"dangerouslySetInnerHTML":{"__html":"$47"}}]
+34:["$","tr","testing",{"data-highlight":false,"children":[["$","th",null,{"scope":"row","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_swatch__LB3zm","data-phase":"testing","aria-hidden":"true"}],"Testing"]}],["$","td",null,{"children":[2," ","days"]}],["$","td",null,{"children":[2," ","days"]}]]}]
+35:["$","tr","release",{"data-highlight":false,"children":[["$","th",null,{"scope":"row","children":[["$","span",null,{"className":"DeliveryPerformanceFigures_swatch__LB3zm","data-phase":"release","aria-hidden":"true"}],"Release"]}],["$","td",null,{"children":[1," ","day"]}],["$","td",null,{"children":[1," ","day"]}]]}]
+36:["$","tfoot",null,{"children":["$","tr",null,{"children":[["$","th",null,{"scope":"row","children":"Total"}],["$","td",null,{"children":"10 days"}],["$","td",null,{"children":"9 days"}]]}]}]
+37:["$","div",null,{"className":"DeliveryPerformanceFigures_deltaGrid__qCPy9","children":[["$","p",null,{"children":[["$","strong",null,{"children":"−75%"}],["$","span",null,{"children":"Coding time"}]]}],["$","p",null,{"children":[["$","strong",null,{"children":"+200%"}],["$","span",null,{"children":"Review time"}]]}],["$","p",null,{"children":[["$","strong",null,{"children":"−10%"}],["$","span",null,{"children":"Total delivery time"}]]}]]}]
+38:["$","p",null,{"className":"DeliveryPerformanceFigures_note__ptLVl","children":"Assumes sequential stages. Real delivery also includes waiting, parallel work and feedback loops."}]
+39:["$","figcaption",null,{"id":"delivery-figure-2-caption","className":"DeliveryPerformanceFigures_caption__ZLmdv","children":"Figure 2. Illustrative sequential delivery path: faster coding does not guarantee proportionately faster delivery."}]
+3b:["$","span",null,{"className":"DeliveryPerformanceFigures_layerNumber__7Sbk6","aria-hidden":"true","children":"05"}]
+3c:["$","div",null,{"className":"DeliveryPerformanceFigures_layerCopy__RbiZ5","children":[["$","h4",null,{"children":"Business value and economics"}],["$","p",null,{"className":"DeliveryPerformanceFigures_question__zi6p3","children":"Is the organisation receiving greater value?"}],["$","p",null,{"className":"DeliveryPerformanceFigures_measures__n0RUU","children":"Customer outcomes · delivery cost · realised ROI"}]]}]
+3d:["$","div",null,{"className":"DeliveryPerformanceFigures_guardrail__aysaL","children":[["$","p",null,{"className":"DeliveryPerformanceFigures_guardrailLabel__kLw2c","children":"Across all five layers"}],["$","p",null,{"children":"Quality, security, governance and sustainability constrain every improvement."}]]}]
+3e:["$","div",null,{"className":"DeliveryPerformanceFigures_feedback__4fL7j","children":[["$","span",null,{"aria-hidden":"true","children":"↺"}],["$","p",null,{"children":[["$","strong",null,{"children":"Close the feedback loop."}]," Use production and business evidence to improve capabilities, tools and working practices."]}]]}]
+3f:["$","p",null,{"className":"DeliveryPerformanceFigures_note__ptLVl","children":"A measurement framework, not a proven causal chain or a universal numerical index."}]
+40:["$","figcaption",null,{"id":"delivery-figure-3-caption","className":"DeliveryPerformanceFigures_caption__ZLmdv","children":"Figure 3. Proposed five-layer model; quality, security and governance act as cross-cutting guardrails."}]
