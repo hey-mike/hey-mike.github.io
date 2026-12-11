@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 768" role="img" aria-labelledby="03-performance-model-v3-title 03-performance-model-v3-desc" font-family="system-ui,sans-serif">
+<title id="03-performance-model-v3-title">AI-Native Delivery Performance Model</title>
+<desc id="03-performance-model-v3-desc">Five complementary measurement dimensions: AI adoption and capability, engineering efficiency, delivery performance, quality and sustainability, and business value and economics. Quality, security and governance constrain every dimension. Diagnose DORA&#x27;s seven enabling capabilities: clear AI stance, healthy data, AI-accessible internal data, version control, small batches, user focus and quality internal platforms.</desc>
+<rect x="0" y="0" width="400" height="768" rx="6" fill="#f8f5ef" stroke="none"/>
+<text x="24" y="38" font-size="25" font-weight="700" fill="#29231e" text-anchor="start">AI-Native Delivery</text>
+<text x="24" y="70" font-size="25" font-weight="700" fill="#29231e" text-anchor="start">Performance Model</text>
+<rect x="24" y="96" width="352" height="84" rx="4" fill="#eee7dd" stroke="none"/>
+<text x="200" y="130" font-size="22" font-weight="700" fill="#a54122" text-anchor="middle">Verified, valuable outcomes</text>
+<text x="200" y="158" font-size="18" font-weight="400" fill="#65594e" text-anchor="middle">per unit of total delivery cost</text>
+<text x="24" y="214" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">Five dimensions of one delivery system.</text>
+<text x="24" y="254" font-size="19" font-weight="600" fill="#29231e" text-anchor="start">AI adoption</text>
+<text x="24" y="280" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">Assisted work · agent success</text>
+<line x1="24" y1="296" x2="376" y2="296" stroke="#c7bbae"/>
+<text x="24" y="322" font-size="19" font-weight="600" fill="#29231e" text-anchor="start">Engineering efficiency</text>
+<text x="24" y="348" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">Human effort per accepted item</text>
+<line x1="24" y1="364" x2="376" y2="364" stroke="#c7bbae"/>
+<text x="24" y="390" font-size="19" font-weight="600" fill="#29231e" text-anchor="start">Delivery performance</text>
+<text x="24" y="416" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">Lead time · throughput</text>
+<line x1="24" y1="432" x2="376" y2="432" stroke="#c7bbae"/>
+<text x="24" y="458" font-size="19" font-weight="600" fill="#29231e" text-anchor="start">Quality and sustainability</text>
+<text x="24" y="484" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">Failures · rework · developer experience</text>
+<line x1="24" y1="500" x2="376" y2="500" stroke="#c7bbae"/>
+<text x="24" y="526" font-size="19" font-weight="600" fill="#29231e" text-anchor="start">Business value and economics</text>
+<text x="24" y="552" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">Customer outcomes · total cost</text>
+<line x1="24" y1="568" x2="376" y2="568" stroke="#c7bbae"/>
+<text x="24" y="600" font-size="18" font-weight="700" fill="#29231e" text-anchor="start">Diagnose the enabling conditions</text>
+<text x="24" y="630" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">AI policy · data quality · context access</text>
+<text x="24" y="654" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">Version control · small batches</text>
+<text x="24" y="678" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">User focus · internal platforms [5]</text>
+<text x="24" y="718" font-size="17" font-weight="600" fill="#29231e" text-anchor="start">Quality, security and governance</text>
+<text x="24" y="742" font-size="17" font-weight="600" fill="#29231e" text-anchor="start">constrain every dimension.</text>
+</svg>

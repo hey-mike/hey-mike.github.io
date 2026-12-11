@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 622" role="img" aria-labelledby="02-delivery-bottleneck-v3-title 02-delivery-bottleneck-v3-desc" font-family="system-ui,sans-serif">
+<title id="02-delivery-bottleneck-v3-title">Coding saves 3 days. Delivery saves 1 day.</title>
+<desc id="02-delivery-bottleneck-v3-desc">Traditional delivery takes 10 days: planning 2, coding 4, review 1, testing 2, release 1. AI-assisted delivery takes 9: planning 2, coding 1, review 3, testing 2, release 1. Coding time falls 75%, review time increases 200%, and total delivery time falls 10%.</desc>
+<rect x="0" y="0" width="400" height="622" rx="6" fill="#f8f5ef" stroke="none"/>
+<text x="24" y="38" font-size="25" font-weight="700" fill="#29231e" text-anchor="start">Coding saves 3 days.</text>
+<text x="24" y="70" font-size="25" font-weight="700" fill="#29231e" text-anchor="start">Delivery saves 1 day.</text>
+<text x="24" y="108" font-size="17" font-weight="400" fill="#65594e" text-anchor="start">Time in each stage · days</text>
+<text x="24" y="150" font-size="17" font-weight="600" fill="#65594e" text-anchor="start">Stage</text>
+<text x="266" y="150" font-size="17" font-weight="600" fill="#65594e" text-anchor="middle">Before</text>
+<text x="346" y="150" font-size="16" font-weight="600" fill="#65594e" text-anchor="middle">With AI</text>
+<line x1="24" y1="166" x2="376" y2="166" stroke="#c7bbae"/>
+<text x="24" y="200" font-size="19" font-weight="400" fill="#29231e" text-anchor="start">Planning</text>
+<text x="266" y="200" font-size="21" font-weight="400" fill="#29231e" text-anchor="middle">2</text>
+<text x="346" y="200" font-size="21" font-weight="400" fill="#29231e" text-anchor="middle">2</text>
+<line x1="24" y1="216" x2="376" y2="216" stroke="#c7bbae"/>
+<text x="24" y="244" font-size="19" font-weight="700" fill="#29231e" text-anchor="start">Coding</text>
+<text x="266" y="244" font-size="21" font-weight="700" fill="#29231e" text-anchor="middle">4</text>
+<text x="346" y="244" font-size="21" font-weight="700" fill="#29231e" text-anchor="middle">1</text>
+<line x1="24" y1="260" x2="376" y2="260" stroke="#c7bbae"/>
+<text x="24" y="288" font-size="19" font-weight="700" fill="#29231e" text-anchor="start">Review</text>
+<text x="266" y="288" font-size="21" font-weight="700" fill="#29231e" text-anchor="middle">1</text>
+<text x="346" y="288" font-size="21" font-weight="700" fill="#29231e" text-anchor="middle">3</text>
+<line x1="24" y1="304" x2="376" y2="304" stroke="#c7bbae"/>
+<text x="24" y="332" font-size="19" font-weight="400" fill="#29231e" text-anchor="start">Testing</text>
+<text x="266" y="332" font-size="21" font-weight="400" fill="#29231e" text-anchor="middle">2</text>
+<text x="346" y="332" font-size="21" font-weight="400" fill="#29231e" text-anchor="middle">2</text>
+<line x1="24" y1="348" x2="376" y2="348" stroke="#c7bbae"/>
+<text x="24" y="376" font-size="19" font-weight="400" fill="#29231e" text-anchor="start">Release</text>
+<text x="266" y="376" font-size="21" font-weight="400" fill="#29231e" text-anchor="middle">1</text>
+<text x="346" y="376" font-size="21" font-weight="400" fill="#29231e" text-anchor="middle">1</text>
+<line x1="24" y1="392" x2="376" y2="392" stroke="#c7bbae"/>
+<text x="24" y="424" font-size="20" font-weight="700" fill="#29231e" text-anchor="start">Total</text>
+<text x="266" y="424" font-size="25" font-weight="700" fill="#29231e" text-anchor="middle">10</text>
+<text x="346" y="424" font-size="25" font-weight="700" fill="#29231e" text-anchor="middle">9</text>
+<line x1="24" y1="444" x2="376" y2="444" stroke="#c7bbae"/>
+<text x="24" y="478" font-size="20" font-weight="400" fill="#29231e" text-anchor="start">Review adds 2 days, leaving a</text>
+<text x="24" y="506" font-size="22" font-weight="700" fill="#a54122" text-anchor="start">10% reduction overall.</text>
+<text x="24" y="548" font-size="16" font-weight="400" fill="#65594e" text-anchor="start">Illustrative sequential stages.</text>
+<text x="24" y="572" font-size="16" font-weight="400" fill="#65594e" text-anchor="start">Excludes waiting, parallel work</text>
+<text x="24" y="596" font-size="16" font-weight="400" fill="#65594e" text-anchor="start">and feedback loops.</text>
+</svg>
