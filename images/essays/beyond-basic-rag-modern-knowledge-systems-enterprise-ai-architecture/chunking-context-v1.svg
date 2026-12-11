@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 1334" role="img" aria-labelledby="title description">
+<title id="title">A missing exception changes the answer.</title>
+<desc id="description">Fictional ABC-472 v4 section 3.2 requires privileged-access reviews every 90 days and emergency-account reviews within 24 hours of use. A retrieval path that misses the exception can produce a wrong 90-day answer for emergency accounts. Preserving the complete clause supplies evidence for the 24-hour answer, which still needs checking.</desc>
+<defs><marker id="arrow" viewBox="0 0 9 9" markerWidth="7" markerHeight="7" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l7 3.5L1 8Z" fill="#829e84"/></marker></defs>
+<rect width="320" height="1334" fill="#0c0b0a"/>
+<text x="16" y="29" font-family="Instrument Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#dd7048">FIG. 2</text>
+<text x="16" y="62" font-family="Newsreader, Georgia, serif" font-size="22" font-weight="400" fill="#efebe6">A missing exception</text>
+<text x="16" y="95" font-family="Newsreader, Georgia, serif" font-size="22" font-weight="400" fill="#efebe6">changes the answer.</text>
+<line x1="16" y1="145" x2="304" y2="145" stroke="#514942"/>
+<text x="16" y="172" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Question</text>
+<text x="16" y="203" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#efebe6">When should an emergency</text>
+<text x="16" y="230" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#efebe6">account be reviewed?</text>
+<text x="16" y="272" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Fictional source: ABC-472 v4 §3.2</text>
+<text x="16" y="303" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Review privileged access every</text>
+<text x="16" y="330" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">90 days. Review emergency</text>
+<text x="16" y="357" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">accounts within 24 hours of</text>
+<text x="16" y="384" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">use.</text>
+<line x1="16" y1="426" x2="304" y2="426" stroke="#514942"/>
+<text x="16" y="453" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Exception missed</text>
+<text x="16" y="484" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">Only the first chunk is retrieved.</text>
+<text x="16" y="525" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#efebe6">Retrieved: Review privileged</text>
+<text x="16" y="552" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#efebe6">access every 90 days.</text>
+<text x="16" y="594" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Not retrieved: Review</text>
+<text x="16" y="621" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">emergency accounts within 24</text>
+<text x="16" y="648" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">hours of use.</text>
+<path d="M160 675v20" stroke="#829e84" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="16" y="720" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Possible wrong answer</text>
+<text x="16" y="751" font-family="Instrument Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#efebe6">“Every 90 days.”</text>
+<line x1="16" y1="796" x2="304" y2="796" stroke="#514942"/>
+<text x="16" y="823" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Context preserved</text>
+<text x="16" y="854" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">The complete clause is retrieved:</text>
+<text x="16" y="895" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#efebe6">Review privileged access every</text>
+<text x="16" y="922" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#efebe6">90 days. Review emergency</text>
+<text x="16" y="949" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#efebe6">accounts within 24 hours of</text>
+<text x="16" y="976" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#efebe6">use.</text>
+<path d="M160 1003v20" stroke="#829e84" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="16" y="1048" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Answer supported by the clause</text>
+<text x="16" y="1079" font-family="Instrument Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#efebe6">“Within 24 hours of use.”</text>
+<text x="16" y="1109" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">ABC-472 v4 §3.2</text>
+<line x1="16" y1="1150" x2="304" y2="1150" stroke="#514942"/>
+<text x="16" y="1177" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">This comparison isolates a</text>
+<text x="16" y="1203" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">retrieval failure. Preserving</text>
+<text x="16" y="1229" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">context makes the exception</text>
+<text x="16" y="1255" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">available; generation and citation</text>
+<text x="16" y="1281" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">support still need checking.</text>
+<line x1="16" y1="1314" x2="304" y2="1314" stroke="#514942"/>
+</svg>

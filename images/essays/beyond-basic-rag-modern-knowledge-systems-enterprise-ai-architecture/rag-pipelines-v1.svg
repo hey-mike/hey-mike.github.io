@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 1608" role="img" aria-labelledby="title description">
+<title id="title">Prepare knowledge first. Retrieve evidence when asked.</title>
+<desc id="description">Preparation preserves source structure, version and access metadata in a search index. At request time the application retrieves permitted and applicable evidence, supplies it with the question and references to the LLM, then checks the proposed answer. Missing evidence produces an explanation of the gap.</desc>
+<defs><marker id="arrow" viewBox="0 0 9 9" markerWidth="7" markerHeight="7" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l7 3.5L1 8Z" fill="#829e84"/></marker></defs>
+<rect width="320" height="1608" fill="#0c0b0a"/>
+<text x="16" y="29" font-family="Instrument Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#dd7048">FIG. 1</text>
+<text x="16" y="62" font-family="Newsreader, Georgia, serif" font-size="22" font-weight="400" fill="#efebe6">Prepare knowledge first.</text>
+<text x="16" y="95" font-family="Newsreader, Georgia, serif" font-size="22" font-weight="400" fill="#efebe6">Retrieve evidence when</text>
+<text x="16" y="128" font-family="Newsreader, Georgia, serif" font-size="22" font-weight="400" fill="#efebe6">asked.</text>
+<line x1="16" y1="178" x2="304" y2="178" stroke="#514942"/>
+<text x="16" y="205" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Before a question arrives</text>
+<text x="16" y="236" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Approved sources</text>
+<text x="16" y="267" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Policy clauses, source versions</text>
+<text x="16" y="294" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">and owners.</text>
+<path d="M160 321v20" stroke="#829e84" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="16" y="366" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Prepare passages</text>
+<text x="16" y="397" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Preserve rules, exceptions and</text>
+<text x="16" y="424" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">access metadata.</text>
+<path d="M160 451v20" stroke="#829e84" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="16" y="496" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Search index</text>
+<text x="16" y="527" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Store passages or references;</text>
+<text x="16" y="554" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">optionally add embeddings.</text>
+<line x1="16" y1="596" x2="304" y2="596" stroke="#514942"/>
+<text x="16" y="623" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Indexed evidence feeds retrieval</text>
+<text x="16" y="654" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Refresh the index when sources</text>
+<text x="16" y="681" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">or permissions change.</text>
+<path d="M160 708v20" stroke="#829e84" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="16" y="753" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">When a question arrives</text>
+<text x="16" y="784" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Input: the full question and the</text>
+<text x="16" y="811" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">reader’s identity.</text>
+<text x="16" y="853" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Application: search and select</text>
+<text x="16" y="884" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Search permitted, applicable</text>
+<text x="16" y="911" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">sources; optionally rerank.</text>
+<path d="M160 938v20" stroke="#829e84" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="16" y="983" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Application: assemble context</text>
+<text x="16" y="1014" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Supply the question, selected</text>
+<text x="16" y="1041" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">passages and source</text>
+<text x="16" y="1068" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">references.</text>
+<path d="M160 1095v20" stroke="#829e84" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="16" y="1140" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">LLM: draft an answer</text>
+<text x="16" y="1171" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Generate from the supplied</text>
+<text x="16" y="1198" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">context.</text>
+<path d="M160 1225v20" stroke="#829e84" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="16" y="1270" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#efebe6">Application: check the result</text>
+<text x="16" y="1301" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">Check that cited passages</text>
+<text x="16" y="1328" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">support the claims. Return a</text>
+<text x="16" y="1355" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">supported answer, or explain</text>
+<text x="16" y="1382" font-family="Instrument Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#c0b7ad">what evidence is missing.</text>
+<line x1="16" y1="1424" x2="304" y2="1424" stroke="#514942"/>
+<text x="16" y="1451" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">Embeddings, reranking and</text>
+<text x="16" y="1477" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">graph retrieval are optional</text>
+<text x="16" y="1503" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">design choices. The boxes</text>
+<text x="16" y="1529" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">describe responsibilities, not</text>
+<text x="16" y="1555" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#c0b7ad">mandatory services.</text>
+<line x1="16" y1="1588" x2="304" y2="1588" stroke="#514942"/>
+</svg>
