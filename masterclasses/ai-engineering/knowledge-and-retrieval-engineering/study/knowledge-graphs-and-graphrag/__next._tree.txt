@@ -1,7 +1,7 @@
 :HL["/_next/static/media/26d0ba92e140f0dc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/84adbee2f2a7cb50-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/8edf6d3506a17285-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/4a56176463abedef.css","style"]
+:HL["/_next/static/css/e0b1c36f60f97347.css","style"]
 :HL["/_next/static/css/7e5dd25ac50e3b70.css","style"]
 :HL["/_next/static/css/3a88cb1ff274107c.css","style"]
 :HL["/_next/static/css/e617f9f7011cf03e.css","style"]
@@ -9,4 +9,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"path","t":"oc","k":"ai-engineering/knowledge-and-retrieval-engineering/study/knowledge-graphs-and-graphrag","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"masterclasses","h":131168,"c":"$Q2"}]]
-0:{"b":"yMKqiD1p5Pkl-iZS1wuCv","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"pFJ7H-Vh9Qn9AhGLPpU2m","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
