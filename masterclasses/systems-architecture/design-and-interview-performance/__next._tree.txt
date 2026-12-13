@@ -1,7 +1,7 @@
 :HL["/_next/static/media/26d0ba92e140f0dc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/84adbee2f2a7cb50-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/8edf6d3506a17285-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/4eafcf36a0df91e1.css","style"]
+:HL["/_next/static/css/dad479193dd9bcc5.css","style"]
 :HL["/_next/static/css/7e5dd25ac50e3b70.css","style"]
 :HL["/_next/static/css/0d2e5b66e000c9d3.css","style"]
 :HL["/_next/static/css/e617f9f7011cf03e.css","style"]
@@ -9,4 +9,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"path","t":"oc","k":"systems-architecture/design-and-interview-performance","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"masterclasses","h":131168,"c":"$Q2"}]]
-0:{"b":"00CBBwNf4PGMM66-YKnlh","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"YlJYLzfqvxidulvjA9o8k","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
