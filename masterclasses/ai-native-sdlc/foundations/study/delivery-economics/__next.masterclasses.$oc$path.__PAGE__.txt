@@ -1,26 +1,26 @@
 1:"$Sreact.fragment"
-2:"static/chunks/109-ae7c5d0aa962b8e2.js"
-3:"static/chunks/682-2091105a67ded784.js"
-4:"static/chunks/240-7facd650c842b58f.js"
-5:"static/chunks/890-a4a2829ea65f6919.js"
-6:"static/chunks/app/layout-76423ec87772ba59.js"
-7:I[6897,["109","$2","682","$3","240","$4","890","$5","177","$6"],"default"]
-8:I[3487,["109","$2","682","$3","240","$4","890","$5","177","$6"],"default"]
-9:I[444,[],""]
-a:"static/chunks/app/error-63573f13a97c2a60.js"
-b:I[9550,["109","$2","39","$a"],"default"]
+2:"static/chunks/209-ab610e2db68a8316.js"
+3:"static/chunks/585-a908aef2fe5f8c7f.js"
+4:"static/chunks/716-660797063bf25be3.js"
+5:"static/chunks/791-d015f5498e8ee7db.js"
+6:"static/chunks/app/layout-7d84e87f4017625d.js"
+7:I[2632,["209","$2","585","$3","716","$4","791","$5","177","$6"],"default"]
+8:I[4566,["209","$2","585","$3","716","$4","791","$5","177","$6"],"default"]
+9:I[8760,[],""]
+a:"static/chunks/app/error-ab77b9761480bdd3.js"
+b:I[8566,["209","$2","39","$a"],"default"]
 c:"$Sreact.view_transition"
-d:I[9562,[],""]
-e:"static/chunks/app/not-found-61c4ddf0bf318bd7.js"
-f:I[1734,["109","$2","345","$e"],"default"]
-10:I[3064,["109","$2","682","$3","240","$4","890","$5","177","$6"],""]
-19:"static/chunks/app/masterclasses/%5B%5B...path%5D%5D/page-b1a633865c1444f4.js"
+d:I[7790,[],""]
+e:"static/chunks/app/not-found-30565b724a39314f.js"
+f:I[2590,["209","$2","345","$e"],"default"]
+10:I[9908,["209","$2","585","$3","716","$4","791","$5","177","$6"],""]
+19:"static/chunks/app/masterclasses/%5B%5B...path%5D%5D/page-ae563e57102ff219.js"
 1a:"MasterclassReadingProgress"
-1b:I[3574,["109","$2","349","$19"],"$1a"]
+1b:I[2974,["209","$2","349","$19"],"$1a"]
 24:"ViewportBoundary"
-25:I[5385,[],"$24"]
+25:I[9013,[],"$24"]
 26:"MetadataBoundary"
-27:I[5385,[],"$26"]
+27:I[9013,[],"$26"]
 28:"$Sreact.suspense"
 :HL["/_next/static/css/5623495ab16acc22.css","style"]
 :HL["/_next/static/css/7e5dd25ac50e3b70.css","style"]
@@ -30,10 +30,10 @@ f:I[1734,["109","$2","345","$e"],"default"]
 18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L1b",null,{}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"lesson-page content-layer mx-auto px-6 pb-24 wrap-anywhere sm:px-8 md:px-12 lg:px-8 pt-[clamp(84px,8.5vw,132px)]","children":["$L1c","$L1d"]}]],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$12"}}]]
 16:[["children",{"s":{"n":"path","t":"oc","k":"ai-native-sdlc/foundations/study/delivery-economics","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@17","v":"$15","s":"$12"},"c":"$Q18"}]]
 13:[["children",{"s":"masterclasses","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@14","v":"$15","s":"$12"},"c":"$Q16"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5623495ab16acc22.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7e5dd25ac50e3b70.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add(\"rail-motion\")}catch(e){}try{var k=[\"home\",\"work\",\"essays\",\"seam\",\"learn\",\"about\",\"contact\"],s=(sessionStorage.getItem(\"rail-trail\")||'').split(' '),t=k.filter(function(i){return s.indexOf(i)>-1});if(t.length)d.setAttribute(\"data-trail\",t.join(' '))}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"html[data-trail~=\"home\"] [data-rail-station=\"home\"],html[data-trail~=\"work\"] [data-rail-station=\"work\"],html[data-trail~=\"essays\"] [data-rail-station=\"essays\"],html[data-trail~=\"seam\"] [data-rail-station=\"seam\"],html[data-trail~=\"learn\"] [data-rail-station=\"learn\"],html[data-trail~=\"about\"] [data-rail-station=\"about\"],html[data-trail~=\"contact\"] [data-rail-station=\"contact\"]{--rail-visited:1}"}}]]}],["$","body",null,{"className":"__variable_3f4a4b __variable_a4d3ee font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L7",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L8",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":null,"template":["$","$c",null,{"enter":"rail-page-in","exit":"rail-page-out","default":"none","children":["$","div",null,{"className":"content-layer","children":["$","$Ld",null,{}]}]}],"templateStyles":[],"templateScripts":null,"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$Lf",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]]}],["$","$L10",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Why faster coding does not mean faster delivery | Michael Luo"}],["$","meta","1",{"name":"description","content":"Calculate the end-to-end effect of accelerating one delivery stage and identify the next constraint."}],"$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c"]}]}],null]}],"$L3d"]}],"p":"$@3e","v":null,"s":"$12"}},"a":"$@3f","u":"$@40","b":"nWdl4n3_yWE_Tu-vPlP_q"}
-41:I[109,["109","$2","349","$19"],""]
-48:I[5385,[],"OutletBoundary"]
-4a:I[2828,[],"IconMark"]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5623495ab16acc22.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7e5dd25ac50e3b70.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add(\"rail-motion\")}catch(e){}try{var k=[\"home\",\"work\",\"essays\",\"seam\",\"learn\",\"about\",\"contact\"],s=(sessionStorage.getItem(\"rail-trail\")||'').split(' '),t=k.filter(function(i){return s.indexOf(i)>-1});if(t.length)d.setAttribute(\"data-trail\",t.join(' '))}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"html[data-trail~=\"home\"] [data-rail-station=\"home\"],html[data-trail~=\"work\"] [data-rail-station=\"work\"],html[data-trail~=\"essays\"] [data-rail-station=\"essays\"],html[data-trail~=\"seam\"] [data-rail-station=\"seam\"],html[data-trail~=\"learn\"] [data-rail-station=\"learn\"],html[data-trail~=\"about\"] [data-rail-station=\"about\"],html[data-trail~=\"contact\"] [data-rail-station=\"contact\"]{--rail-visited:1}"}}]]}],["$","body",null,{"className":"__variable_3f4a4b __variable_a4d3ee font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L7",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L8",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":null,"template":["$","$c",null,{"enter":"rail-page-in","exit":"rail-page-out","default":"none","children":["$","div",null,{"className":"content-layer","children":["$","$Ld",null,{}]}]}],"templateStyles":[],"templateScripts":null,"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$Lf",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]]}],["$","$L10",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Why faster coding does not mean faster delivery | Michael Luo"}],["$","meta","1",{"name":"description","content":"Calculate the end-to-end effect of accelerating one delivery stage and identify the next constraint."}],"$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c"]}]}],null]}],"$L3d"]}],"p":"$@3e","v":null,"s":"$12"}},"a":"$@3f","u":"$@40","b":"mX0d8CMrFHLywJHZd_hDr"}
+41:I[7209,["209","$2","349","$19"],""]
+48:I[9013,[],"OutletBoundary"]
+4a:I[1264,[],"IconMark"]
 :HL["/_next/static/css/0e9a828d968b6479.css","style"]
 :HL["/_next/static/css/b2870e18460ebc8e.css","style"]
 :HL["/_next/static/css/dbf8a2f1217671bb.css","style"]
@@ -47,7 +47,7 @@ f:I[1734,["109","$2","345","$e"],"default"]
 22:["$","$L48",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@49"}]}]
 29:["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}]
 2a:["$","meta","3",{"name":"robots","content":"noindex, nofollow"}]
-2b:["$","meta","4",{"name":"build-sha","content":"1fd11992b3566e733e0e7b04c1bf50e8a4343c4d"}]
+2b:["$","meta","4",{"name":"build-sha","content":"b0fed4fab298bc2f00d012a47d70f95dfdef49e1"}]
 2c:["$","meta","5",{"name":"build-version","content":"0.2.13"}]
 2d:["$","link","6",{"rel":"canonical","href":"https://michael-luo.com/masterclasses/ai-native-sdlc/foundations/study/delivery-economics/"}]
 2e:["$","meta","7",{"property":"og:title","content":"Michael Luo | Strategic Technology Leader"}]
@@ -66,9 +66,9 @@ f:I[1734,["109","$2","345","$e"],"default"]
 3b:["$","link","20",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}]
 3c:["$","$L4a","21",{}]
 3d:["$","meta",null,{"name":"next-size-adjust","content":""}]
-4b:I[2107,["109","$2","349","$19"],"default"]
+4b:I[5491,["209","$2","349","$19"],"default"]
 4c:"StudyUnitCompletion"
-4d:I[6992,["109","$2","349","$19"],"$4c"]
+4d:I[2280,["209","$2","349","$19"],"$4c"]
 12:300
 42:["$","span",null,{"className":"font-display tabular-nums text-ink-tertiary","children":"05"}]
 43:["$","span",null,{"children":"Agent Orchestration, Multi-Agent Systems and Software Factories"}]
@@ -85,9 +85,9 @@ f:I[1734,["109","$2","345","$e"],"default"]
 <span class="katex-display" role="region" aria-label="Equation" tabindex="0"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>S</mi><mi>max</mi><mo>⁡</mo></msub><mo>=</mo><mfrac><mn>10</mn><mn>6</mn></mfrac><mo>≈</mo><mn>1.67</mn></mrow><annotation encoding="application/x-tex">S_{\max} = \frac{10}{6} \approx 1.67</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mtight">m</span><span class="mtight">a</span><span class="mtight">x</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em"><span style="top:-2.314em"><span class="pstrut" style="height:3em"></span><span class="mord"><span class="mord">6</span></span></span><span style="top:-3.23em"><span class="pstrut" style="height:3em"></span><span class="frac-line" style="border-bottom-width:0.04em"></span></span><span style="top:-3.677em"><span class="pstrut" style="height:3em"></span><span class="mord"><span class="mord">10</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em"></span><span class="mord">1.67</span></span></span></span></span>47:["$","article",null,{"className":"min-w-0 space-y-9 text-body leading-[1.75] text-ink-secondary","children":[[["$","section","delivery-economics",{"className":"min-w-0 scroll-mt-28 space-y-5 ","children":[["$","h2",null,{"id":"delivery-economics","className":"max-w-prose scroll-mt-28 font-display text-h2 leading-tight text-ink-primary","children":"Delivery economics: faster coding moves the bottleneck"}],null,[["$","div","0",{"className":"lesson-prose prose prose-invert","dangerouslySetInnerHTML":{"__html":"$55"}}],"$L56","$L57","$L58","$L59"],"$undefined"]}]],false,false,false,"$L5a","$L5b","$L5c","$L5d","$L5e"]}]
 49:null
 40:true
-5f:I[4767,["109","$2","349","$19"],"default"]
-66:I[243,["109","$2","349","$19"],"default"]
-68:I[6992,["109","$2","349","$19"],"default"]
+5f:I[4247,["209","$2","349","$19"],"default"]
+66:I[6783,["209","$2","349","$19"],"default"]
+68:I[2280,["209","$2","349","$19"],"default"]
 12:C
 4e:["$","$L4d",null,{"storageKey":"masterclass-study:ai-native-sdlc:foundations:foundations-study-v2","slug":"worked-example-planning"}]
 4f:["$","span",null,{"className":"text-caption tabular-nums text-ink-body","children":[12," min"]}]
