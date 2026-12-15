@@ -1,26 +1,26 @@
 1:"$Sreact.fragment"
-2:"static/chunks/917-338b36656dc7579e.js"
-3:"static/chunks/387-970a682139b69835.js"
-4:"static/chunks/150-22605a72ec684dbe.js"
-5:"static/chunks/374-15d1d8d5bd50d7b5.js"
-6:"static/chunks/app/layout-d0cd4c56c6594867.js"
-7:I[7119,["917","$2","387","$3","150","$4","374","$5","177","$6"],"default"]
-8:I[8916,["917","$2","387","$3","150","$4","374","$5","177","$6"],"default"]
-9:I[8188,[],""]
-a:"static/chunks/app/error-e8d174438c6a8bd3.js"
-b:I[1432,["917","$2","39","$a"],"default"]
+2:"static/chunks/109-ae7c5d0aa962b8e2.js"
+3:"static/chunks/682-2091105a67ded784.js"
+4:"static/chunks/240-7facd650c842b58f.js"
+5:"static/chunks/890-a4a2829ea65f6919.js"
+6:"static/chunks/app/layout-a3cc4de0d9cd39fd.js"
+7:I[6897,["109","$2","682","$3","240","$4","890","$5","177","$6"],"default"]
+8:I[3487,["109","$2","682","$3","240","$4","890","$5","177","$6"],"default"]
+9:I[444,[],""]
+a:"static/chunks/app/error-63573f13a97c2a60.js"
+b:I[9550,["109","$2","39","$a"],"default"]
 c:"$Sreact.view_transition"
-d:I[330,[],""]
-e:"static/chunks/app/not-found-dfddea50d3d6b37a.js"
-f:I[9892,["917","$2","345","$e"],"default"]
-10:I[7048,["917","$2","387","$3","150","$4","374","$5","177","$6"],""]
-19:"static/chunks/app/masterclasses/%5B%5B...path%5D%5D/page-ac715466a6fc1b4e.js"
+d:I[9562,[],""]
+e:"static/chunks/app/not-found-61c4ddf0bf318bd7.js"
+f:I[1734,["109","$2","345","$e"],"default"]
+10:I[3064,["109","$2","682","$3","240","$4","890","$5","177","$6"],""]
+19:"static/chunks/app/masterclasses/%5B%5B...path%5D%5D/page-b1a633865c1444f4.js"
 1a:"MasterclassReadingProgress"
-1b:I[9880,["917","$2","349","$19"],"$1a"]
+1b:I[3574,["109","$2","349","$19"],"$1a"]
 24:"ViewportBoundary"
-25:I[3433,[],"$24"]
+25:I[5385,[],"$24"]
 26:"MetadataBoundary"
-27:I[3433,[],"$26"]
+27:I[5385,[],"$26"]
 28:"$Sreact.suspense"
 :HL["/_next/static/css/5623495ab16acc22.css","style"]
 :HL["/_next/static/css/7e5dd25ac50e3b70.css","style"]
@@ -30,10 +30,10 @@ f:I[9892,["917","$2","345","$e"],"default"]
 18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L1b",null,{}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"lesson-page content-layer mx-auto px-6 pb-24 wrap-anywhere sm:px-8 md:px-12 lg:px-8 pt-[clamp(84px,8.5vw,132px)]","children":["$L1c","$L1d"]}]],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$12"}}]]
 16:[["children",{"s":{"n":"path","t":"oc","k":"ai-engineering/ai-and-llm-foundations/study/module-review","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@17","v":"$15","s":"$12"},"c":"$Q18"}]]
 13:[["children",{"s":"masterclasses","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@14","v":"$15","s":"$12"},"c":"$Q16"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5623495ab16acc22.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7e5dd25ac50e3b70.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add(\"rail-motion\")}catch(e){}try{var k=[\"home\",\"work\",\"essays\",\"seam\",\"learn\",\"about\",\"contact\"],s=(sessionStorage.getItem(\"rail-trail\")||'').split(' '),t=k.filter(function(i){return s.indexOf(i)>-1});if(t.length)d.setAttribute(\"data-trail\",t.join(' '))}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"html[data-trail~=\"home\"] [data-rail-station=\"home\"],html[data-trail~=\"work\"] [data-rail-station=\"work\"],html[data-trail~=\"essays\"] [data-rail-station=\"essays\"],html[data-trail~=\"seam\"] [data-rail-station=\"seam\"],html[data-trail~=\"learn\"] [data-rail-station=\"learn\"],html[data-trail~=\"about\"] [data-rail-station=\"about\"],html[data-trail~=\"contact\"] [data-rail-station=\"contact\"]{--rail-visited:1}"}}]]}],["$","body",null,{"className":"__variable_3f4a4b __variable_a4d3ee font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L7",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L8",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":null,"template":["$","$c",null,{"enter":"rail-page-in","exit":"rail-page-out","default":"none","children":["$","div",null,{"className":"content-layer","children":["$","$Ld",null,{}]}]}],"templateStyles":[],"templateScripts":null,"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$Lf",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]]}],["$","$L10",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Review and primary sources | Michael Luo"}],["$","meta","1",{"name":"description","content":"Recall the complete model lifecycle and transfer it to an application decision."}],"$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c"]}]}],null]}],"$L3d"]}],"p":"$@3e","v":null,"s":"$12"}},"a":"$@3f","u":"$@40","b":"MZVo7nOP0Kunotainm05m"}
-41:I[7917,["917","$2","349","$19"],""]
-49:I[3433,[],"OutletBoundary"]
-4b:I[9420,[],"IconMark"]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5623495ab16acc22.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7e5dd25ac50e3b70.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add(\"rail-motion\")}catch(e){}try{var k=[\"home\",\"work\",\"essays\",\"seam\",\"learn\",\"about\",\"contact\"],s=(sessionStorage.getItem(\"rail-trail\")||'').split(' '),t=k.filter(function(i){return s.indexOf(i)>-1});if(t.length)d.setAttribute(\"data-trail\",t.join(' '))}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"html[data-trail~=\"home\"] [data-rail-station=\"home\"],html[data-trail~=\"work\"] [data-rail-station=\"work\"],html[data-trail~=\"essays\"] [data-rail-station=\"essays\"],html[data-trail~=\"seam\"] [data-rail-station=\"seam\"],html[data-trail~=\"learn\"] [data-rail-station=\"learn\"],html[data-trail~=\"about\"] [data-rail-station=\"about\"],html[data-trail~=\"contact\"] [data-rail-station=\"contact\"]{--rail-visited:1}"}}]]}],["$","body",null,{"className":"__variable_3f4a4b __variable_a4d3ee font-sans antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-300 focus:rounded focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-solid focus:outline-2 focus:outline-accent-terra","children":"Skip to content"}],["$","$L7",null,{}],["$","div",null,{"className":"atmosphere","aria-hidden":"true"}],["$","$L8",null,{}],["$","div",null,{"className":"grain-overlay","aria-hidden":"true"}],["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":null,"template":["$","$c",null,{"enter":"rail-page-in","exit":"rail-page-out","default":"none","children":["$","div",null,{"className":"content-layer","children":["$","$Ld",null,{}]}]}],"templateStyles":[],"templateScripts":null,"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"content-layer mx-auto max-w-2xl px-6 pb-24 pt-28 md:pt-36","children":[["$","p",null,{"className":"mb-6 text-[9px] tracking-[0.38em] uppercase text-foreground/55","children":"404"}],["$","h1",null,{"className":"font-display text-4xl font-normal leading-tight text-foreground/90","children":"This page doesn't exist."}],["$","div",null,{"className":"mt-10 space-y-5 text-sm leading-relaxed text-foreground/60","children":[["$","p",null,{"children":"The URL you tried doesn't match anything on this site. It may have been moved, deleted, or you may have arrived from a stale link."}],["$","p",null,{"children":"The homepage has everything: work, essays, and a contact form for hard problems."}]]}],["$","$Lf",null,{"href":"/","className":"group inline-flex items-center gap-3 mt-10 min-h-[44px] py-3 -my-3 rounded-sm text-[10px] tracking-[0.25em] uppercase text-accent-terra/90 transition-colors hover:text-accent-terra focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-foreground/20","children":[["$","span",null,{"className":"block h-px w-5 bg-current transition-all duration-300 group-hover:w-8","aria-hidden":true}],"Home"]}]]}],[]]}],["$","$L10",null,{"src":"https://cloud.umami.is/script.js","data-website-id":"5b22736f-b840-4c5a-857f-0eab58e13124","strategy":"afterInteractive"}]]}]]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Review and primary sources | Michael Luo"}],["$","meta","1",{"name":"description","content":"Recall the complete model lifecycle and transfer it to an application decision."}],"$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c"]}]}],null]}],"$L3d"]}],"p":"$@3e","v":null,"s":"$12"}},"a":"$@3f","u":"$@40","b":"AO316NMRW1_5-ftaTWotl"}
+41:I[109,["109","$2","349","$19"],""]
+49:I[5385,[],"OutletBoundary"]
+4b:I[2828,[],"IconMark"]
 :HL["/_next/static/css/0e9a828d968b6479.css","style"]
 :HL["/_next/static/css/b2870e18460ebc8e.css","style"]
 :HL["/_next/static/css/dbf8a2f1217671bb.css","style"]
@@ -47,7 +47,7 @@ f:I[9892,["917","$2","345","$e"],"default"]
 22:["$","$L49",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@4a"}]}]
 29:["$","meta","2",{"name":"keywords","content":"Michael Luo,Engineering Leadership,Platform Strategy,Technical Leadership,AI-Assisted"}]
 2a:["$","meta","3",{"name":"robots","content":"noindex, nofollow"}]
-2b:["$","meta","4",{"name":"build-sha","content":"1a351ef071e6ef57bd9bdd303ae1f2c272626776"}]
+2b:["$","meta","4",{"name":"build-sha","content":"d3762a766ad999b8a6898fa81e7475a910d2b50d"}]
 2c:["$","meta","5",{"name":"build-version","content":"0.2.13"}]
 2d:["$","link","6",{"rel":"canonical","href":"https://michael-luo.com/masterclasses/ai-engineering/ai-and-llm-foundations/study/module-review/"}]
 2e:["$","meta","7",{"property":"og:title","content":"Michael Luo | Strategic Technology Leader"}]
@@ -66,9 +66,9 @@ f:I[9892,["917","$2","345","$e"],"default"]
 3b:["$","link","20",{"rel":"icon","href":"/icon.svg?f20d96bbaf68d47b","type":"image/svg+xml","sizes":"any"}]
 3c:["$","$L4b","21",{}]
 3d:["$","meta",null,{"name":"next-size-adjust","content":""}]
-4c:I[6513,["917","$2","349","$19"],"default"]
+4c:I[2107,["109","$2","349","$19"],"default"]
 4d:"StudyUnitCompletion"
-4e:I[3454,["917","$2","349","$19"],"$4d"]
+4e:I[6992,["109","$2","349","$19"],"$4d"]
 12:300
 42:["$","span",null,{"className":"font-display tabular-nums","children":"05"}]
 43:["$","span",null,{"children":["Agent Engineering and Frameworks",["$","span",null,{"className":"ml-2 text-eyebrow uppercase tracking-[0.14em] text-ink-tertiary/70","children":"Planned"}]]}]
@@ -81,7 +81,7 @@ f:I[9892,["917","$2","345","$e"],"default"]
 <p>Next: <a href="/masterclasses/ai-engineering/llm-application-engineering/">LLM Application Engineering</a> turns this model mental model into a native application.</p>48:["$","article",null,{"className":"min-w-0 space-y-9 text-body leading-[1.75] text-ink-secondary","children":[[["$","section","module-review",{"id":"module-review","className":"min-w-0 scroll-mt-28 space-y-5 ","children":[false,null,[["$","div","0",{"className":"lesson-prose prose prose-invert","dangerouslySetInnerHTML":{"__html":"$55"}}],["$","div","primary-references",{"className":"min-w-0","children":["$","ul",null,{"id":"exhibit-primary-references","className":"max-w-prose scroll-mt-28 space-y-4 text-small","children":[["$","li","ml-course",{"id":"reference-ml-course","className":"scroll-mt-28","children":[["$","a",null,{"href":"https://developers.google.com/machine-learning/crash-course","className":"text-accent-terra underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-accent-terra","children":"Google — Machine Learning Crash Course"}],["$","p",null,{"className":"mt-1 text-ink-body","children":"Regression, classification, training loss, datasets and generalisation. Optional deeper exercises."}]]}],["$","li","tokenizers",{"id":"reference-tokenizers","className":"scroll-mt-28","children":[["$","a",null,{"href":"https://huggingface.co/docs/course/en/chapter6/5","className":"text-accent-terra underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-accent-terra","children":"Hugging Face — Byte-Pair Encoding tokenization"}],["$","p",null,{"className":"mt-1 text-ink-body","children":"Learned merge rules, vocabulary and encoding. Real tokenizers use additional model-specific processing."}]]}],["$","li","transformer",{"id":"reference-transformer","className":"scroll-mt-28","children":[["$","a",null,{"href":"https://arxiv.org/abs/1706.03762","className":"text-accent-terra underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-accent-terra","children":"Vaswani et al. — Attention Is All You Need (2017)"}],["$","p",null,{"className":"mt-1 text-ink-body","children":"Original encoder-decoder transformer; scaled dot-product and multi-head attention. Modern decoder-only models adapt this architecture."}]]}],["$","li","instruction-tuning",{"id":"reference-instruction-tuning","className":"scroll-mt-28","children":[["$","a",null,{"href":"https://arxiv.org/abs/2203.02155","className":"text-accent-terra underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-accent-terra","children":"Ouyang et al. — Training language models to follow instructions with human feedback (2022)"}],["$","p",null,{"className":"mt-1 text-ink-body","children":"One historical post-training approach; not a universal recipe for all models."}]]}]]}]}]],"$undefined"]}]],false,false,false,"$L56","$L57","$L58",false,"$L59"]}]
 4a:null
 40:true
-5a:I[6357,["917","$2","349","$19"],"default"]
+5a:I[4767,["109","$2","349","$19"],"default"]
 12:C
 4f:["$","span",null,{"className":"text-ink-primary","children":[["$","span",null,{"className":"block text-caption text-ink-body","children":["1.5",["$","$L4e",null,{"storageKey":"masterclass-study:ai-engineering:ai-and-llm-foundations:ae-1-study-v5","slug":"training-adaptation-and-inference"}]]}],"From training a language model to generating an answer"]}]
 50:["$","span",null,{"className":"text-caption tabular-nums text-ink-body","children":[12," min"]}]
