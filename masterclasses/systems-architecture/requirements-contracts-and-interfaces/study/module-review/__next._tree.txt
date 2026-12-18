@@ -1,7 +1,7 @@
 :HL["/_next/static/media/26d0ba92e140f0dc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/84adbee2f2a7cb50-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/8edf6d3506a17285-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/4f064d2684df4681.css","style"]
+:HL["/_next/static/css/08630f3fe4150b7a.css","style"]
 :HL["/_next/static/css/7e5dd25ac50e3b70.css","style"]
 :HL["/_next/static/css/48feff85f1063a5c.css","style"]
 :HL["/_next/static/css/a3ce33ea510753fb.css","style"]
@@ -9,4 +9,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"path","t":"oc","k":"systems-architecture/requirements-contracts-and-interfaces/study/module-review","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"masterclasses","h":131136,"c":"$Q2"}]]
-0:{"b":"Wo_RRZybMn_kW34YBKSrP","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"kQG1X1Gljley0TQKdkigy","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
